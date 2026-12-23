@@ -1,77 +1,195 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="pt-BR" data-l="pt">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Observatório das Conjecturas — verificar 270 hipóteses</title>
-<meta name="description" content="A Anthropic publicou 270 conjecturas de biologia geradas por IA. Gerar custa centavo. Verificar é caro. Nós verificamos.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Observatório das Conjecturas: 270 hipóteses de IA, verificadas uma por uma</title>
+<meta name="description" content="A Anthropic publicou 270 conjecturas de biologia geradas por IA. Gerar custa centavo, verificar é caro. Nós verificamos: triagem barata, teste decisivo, parceiro de bancada.">
+<meta property="og:title" content="Observatório das Conjecturas">
+<meta property="og:description" content="270 hipóteses geradas por IA. Máquina contra ilusão, inclusive a nossa.">
+<meta property="og:type" content="website">
 <style>
-:root{--bg:#0b0e14;--card:#141a26;--line:#26314a;--txt:#eef2f8;--mut:#a7b3c7;--acc:#ffb454;--acc2:#6ee7c8}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:17px/1.55 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
-.wrap{max-width:980px;margin:0 auto;padding:28px 20px 64px}
-.kicker{color:var(--acc);font-weight:700;letter-spacing:.08em;text-transform:uppercase;font-size:13px}
-h1{font-size:clamp(34px,6vw,58px);line-height:1.05;margin:12px 0}
-h1 .hl{color:var(--acc)}
-.lead{font-size:clamp(18px,2.6vw,22px);color:var(--mut);max-width:760px}
-.en{border-left:3px solid var(--acc2);padding:6px 14px;color:var(--mut);margin:22px 0}
-.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:28px 0}
-.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
-.stat b{display:block;font-size:34px;color:var(--acc)}
-.stat span{color:var(--mut);font-size:14px}
-h2{margin:40px 0 10px;font-size:26px}
-.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
-.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
-.step b{color:var(--acc2)}
-.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
-.case{display:block;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;color:var(--txt);text-decoration:none}
-.case:hover{border-color:var(--acc)}
-.case b{color:var(--acc)}
-.case p{color:var(--mut);margin:6px 0 0;font-size:15px}
-.cta{display:inline-block;background:var(--acc);color:#14100a;font-weight:700;padding:12px 20px;border-radius:999px;text-decoration:none;margin:8px 8px 0 0}
-.cta.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
-footer{color:var(--mut);font-size:14px;margin-top:48px;border-top:1px solid var(--line);padding-top:16px}
+:root{--bg:#0b1118;--panel:#111d28;--panel2:#162633;--ink:#e9f1f7;--muted:#9eb0bd;--cyan:#70d6e8;--gold:#e4bd72;--line:#294252;--green:#8dd6a6;--red:#ed9a9a}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:var(--cyan);text-decoration:none;border-bottom:1px solid #356273}
+a:hover{color:#fff}
+.wrap{max-width:1120px;margin:auto;padding:0 22px}
+html[data-l=pt] [lang=en],html[data-l=en] [lang=pt]{display:none!important}
+nav.top{position:sticky;top:0;z-index:5;background:#0b1118ee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;gap:14px;align-items:center;padding-top:12px;padding-bottom:12px;flex-wrap:wrap}
+nav.top b{margin-right:auto;font-size:15px;letter-spacing:.02em}
+nav.top .links{display:flex;gap:18px;order:3;flex-basis:100%;justify-content:space-between;font-size:14px}
+nav.top .links a{border:0;color:var(--muted)}
+nav.top .links a:hover{color:#fff}
+.sw{display:flex;gap:4px;order:2}
+.sw button{background:transparent;border:1px solid var(--line);color:var(--muted);border-radius:99px;padding:4px 11px;font:inherit;font-size:12px;font-weight:700;cursor:pointer}
+.sw button.on{background:var(--cyan);color:#06222b;border-color:var(--cyan)}
+header{position:relative;overflow:hidden;padding:76px 0 60px;border-bottom:1px solid var(--line);background:radial-gradient(circle at 82% 8%,#193846 0,transparent 46%),radial-gradient(circle at 8% 92%,#2a2113 0,transparent 40%)}
+#sky{position:absolute;inset:0;width:100%;height:100%;opacity:.85}
+header .wrap{position:relative;z-index:1}
+.eyebrow{color:var(--cyan);text-transform:uppercase;letter-spacing:.16em;font-size:12px;font-weight:700;margin:0}
+h1{font-size:clamp(42px,8.5vw,84px);line-height:1.0;max-width:880px;margin:18px 0;letter-spacing:-.015em}
+h1 .accent{background:linear-gradient(90deg,var(--cyan),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:clamp(18px,2.6vw,22px);line-height:1.45;color:#d8e6ed;max-width:800px}
+.lead strong{color:#fff}
+.btn{display:inline-block;padding:13px 24px;border-radius:99px;background:var(--cyan);color:#06222b;font-weight:800;border:0;margin:10px 10px 0 0;font-size:15px}
+.btn:hover{color:#000;background:#9be7f4}
+.btn.gold{background:var(--gold)}
+.btn.gold:hover{background:#f0d194}
+.btn.ghost{background:transparent;color:var(--cyan);border:1px solid var(--cyan)}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin:40px 0 6px}
+.stat{background:linear-gradient(160deg,#142a38,#0f1b26);border:1px solid var(--line);border-radius:14px;padding:18px 16px}
+.stat b{display:block;font-size:clamp(32px,6vw,46px);line-height:1;color:var(--gold);letter-spacing:-.02em}
+.stat span{display:block;margin-top:8px;color:var(--muted);font-size:13px;line-height:1.35}
+section{padding:64px 0;border-bottom:1px solid var(--line);scroll-margin-top:56px}
+h2{font-size:clamp(26px,4.5vw,34px);line-height:1.15;margin:0 0 14px;color:var(--cyan)}
+h3{color:var(--gold);margin:0 0 8px;font-size:18px}
+p{max-width:800px}
+.mut{color:var(--muted)}
+blockquote{border-left:3px solid var(--gold);padding:6px 0 6px 22px;color:#eef4f8;font-size:clamp(24px,4.6vw,36px);line-height:1.3;font-weight:700;margin:10px 0 22px;max-width:900px}
+blockquote .accent{background:linear-gradient(90deg,var(--cyan),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.funnel{display:grid;gap:10px;margin:30px 0 8px}
+.frow{display:flex;align-items:center;gap:14px}
+.fbar{height:44px;border-radius:10px;display:flex;align-items:center;padding:0 16px;font-weight:800;color:#06222b;white-space:nowrap;overflow:hidden;font-size:15px}
+.f1{width:100%;background:linear-gradient(90deg,#356273,var(--cyan))}
+.f2{width:62%;background:linear-gradient(90deg,#4d8ea3,#8fe0ef)}
+.f3{width:42%;background:linear-gradient(90deg,#a98a4e,var(--gold))}
+.f4{width:30%;background:linear-gradient(90deg,#5d9c74,var(--green))}
+.flab{color:var(--muted);font-size:14px}
+.cycle{display:grid;grid-template-columns:1fr;gap:10px;margin:28px 0}
+.step{background:var(--panel2);border:1px solid var(--line);padding:20px;border-radius:12px}
+.step .n{color:var(--gold);font-weight:800;font-size:13px;letter-spacing:.12em;text-transform:uppercase}
+.step b{display:block;color:var(--cyan);font-size:19px;margin:4px 0 6px}
+.step p{color:var(--muted);font-size:15px;margin:0}
+.grid{display:grid;grid-template-columns:1fr;gap:16px;margin-top:26px}
+.card{display:block;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:22px;color:var(--ink);transition:transform .18s,border-color .18s}
+a.card:hover{transform:translateY(-3px);border-color:var(--cyan);color:var(--ink)}
+.card .num{font-size:34px;font-weight:800;color:var(--gold);line-height:1;letter-spacing:-.02em}
+.card p{color:var(--muted);font-size:15px;margin:8px 0 0}
+.tag{display:inline-block;padding:3px 10px;border-radius:99px;background:#183b45;color:var(--cyan);font-size:12px;font-weight:700;margin:10px 4px 0 0}
+.tag.gold{background:#44371d;color:var(--gold)}
+.tag.green{background:#193c2a;color:var(--green)}
+.big{font-size:clamp(19px,3vw,23px);line-height:1.5;color:#d8e6ed;max-width:840px}
+footer{padding:44px 0 54px;color:var(--muted);font-size:14px}
+footer a{color:var(--muted)}
+@media(min-width:680px){
+  .stats{grid-template-columns:repeat(4,1fr)}
+  .cycle{grid-template-columns:repeat(4,1fr)}
+  .grid{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+  nav.top .links{order:2;flex-basis:auto;justify-content:flex-start}
+  nav.top .sw{order:3}
+  header{padding:96px 0 72px}
+  section{padding:76px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
 </style>
 </head>
 <body>
+<nav class="top"><div class="wrap">
+<b><span lang="pt">Observatório das Conjecturas</span><span lang="en">Conjectures Observatory</span></b>
+<div class="sw"><button id="bpt" class="on" onclick="setL('pt')">PT</button><button id="ben" onclick="setL('en')">EN</button></div>
+<div class="links">
+<a href="#missao"><span lang="pt">Missão</span><span lang="en">Mission</span></a>
+<a href="#rota"><span lang="pt">A rota</span><span lang="en">The route</span></a>
+<a href="#casos"><span lang="pt">Casos</span><span lang="en">Cases</span></a>
+<a href="#prova"><span lang="pt">Prova aberta</span><span lang="en">Open proof</span></a>
+<a href="#contato"><span lang="pt">Contato</span><span lang="en">Contact</span></a>
+</div>
+</div></nav>
+
+<header>
+<canvas id="sky" aria-hidden="true"></canvas>
 <div class="wrap">
-<p class="kicker">Observatório das Conjecturas</p>
-<h1>Gerar hipótese custa centavo.<br><span class="hl">Verificar é caro.</span><br>Nós verificamos.</h1>
-<p class="lead">A Anthropic publicou <strong>270 conjecturas de biologia</strong> geradas por IA, com financiamento para quem testar. A maioria não sobrevive ao contato com dado real. Descobrir isso barato e rápido é o valor. A que sobrevive vira rota: dado, teste decisivo, parceiro de bancada.</p>
-<div class="en"><strong>EN:</strong> Anthropic published 270 AI-generated biology conjectures. Generating is cheap, verifying is expensive. We verify: cheap triage kills illusion early, survivors become a route from public data to a decisive test with a bench partner.</div>
-
+<p class="eyebrow"><span lang="pt">270 pontos no céu. Cada um é uma hipótese.</span><span lang="en">270 points in the sky. Each one is a hypothesis.</span></p>
+<h1><span lang="pt">A IA gerou 270 hipóteses de biologia. <span class="accent">Nós verificamos.</span></span><span lang="en">AI generated 270 biology hypotheses. <span class="accent">We verify them.</span></span></h1>
+<p class="lead"><span lang="pt">A Anthropic publicou o catálogo Claude Conjectures e abriu financiamento para quem testar: <strong>US$ 120 mil por projeto</strong>, pagos à instituição. Gerar hipótese custa centavo. Verificar é a parte cara. <strong>É essa parte que a gente faz.</strong></span><span lang="en">Anthropic published the Claude Conjectures catalog and opened funding for whoever tests them: <strong>US$120k per project</strong>, paid to the institution. Generating a hypothesis costs pennies. Verifying is the expensive part. <strong>That is the part we do.</strong></span></p>
+<a class="btn gold" href="#casos"><span lang="pt">Ver os casos públicos</span><span lang="en">See the public cases</span></a>
+<a class="btn ghost" href="https://github.com/viniburilux/conjectures-observatory"><span lang="pt">Repositório aberto</span><span lang="en">Open repository</span></a>
 <div class="stats">
-<div class="stat"><b>270</b><span>conjecturas no catálogo</span></div>
-<div class="stat"><b>12</b><span>no piloto estratificado</span></div>
-<div class="stat"><b>6</b><span>casos com teste decisivo desenhado e público</span></div>
-<div class="stat"><b>US$ 120 mil</b><span>por projeto selecionado, pagos à instituição</span></div>
+<div class="stat"><b data-count="270">270</b><span><span lang="pt">conjecturas no catálogo</span><span lang="en">conjectures in the catalog</span></span></div>
+<div class="stat"><b data-count="12">12</b><span><span lang="pt">no piloto estratificado</span><span lang="en">in the stratified pilot</span></span></div>
+<div class="stat"><b data-count="6">6</b><span><span lang="pt">casos com teste decisivo desenhado e público</span><span lang="en">cases with a public decisive-test design</span></span></div>
+<div class="stat"><b>US$ 120 mil</b><span><span lang="pt">por projeto selecionado, à instituição</span><span lang="en">per selected project, to the institution</span></span></div>
 </div>
-
-<h2>Como funciona</h2>
-<div class="flow">
-<div class="step"><b>1. Triagem</b><p>Menor afirmação testável, explicação rival e dado público nomeado. Sem dado, sem promessa.</p></div>
-<div class="step"><b>2. Reanálise</b><p>Rodamos o que o dado público já decide, com controle negativo. Ilusão morre cedo e barato.</p></div>
-<div class="step"><b>3. Teste decisivo</b><p>Experimento mínimo que separa a conjectura da rival, com critério de sucesso e de fracasso definido antes.</p></div>
-<div class="step"><b>4. Parceiro</b><p>Quem tem bancada, amostra e instituição entra com o desenho pronto. Ninguém vende ilusão.</p></div>
 </div>
+</header>
 
-<h2>Casos públicos</h2>
-<div class="cases">
-<a class="case" href="https://github.com/viniburilux/conjectures-observatory/blob/main/casos/281-sarcalumenin-decisive-test.md"><b>281 · Sarcalumenina</b><p>Proteína prevista que ninguém mediu. Teste em músculo humano genotipado.</p></a>
-<a class="case" href="https://github.com/viniburilux/conjectures-observatory/blob/main/casos/144-hsp70-trans-splicing-decisive-test.md"><b>144 · HSP70</b><p>RNA existe, função é a pergunta. Edição sinônima que destrói o doador.</p></a>
-<a class="case" href="https://github.com/viniburilux/conjectures-observatory/blob/main/casos/233-neuronal-field-mri-phase-sleep.md"><b>233 · Campo neuronal e MRI</b><p>Fase do MRI no sono profundo, com controle de fluxo e movimento.</p></a>
-<a class="case" href="https://github.com/viniburilux/conjectures-observatory/blob/main/casos/239-telomere-tipped-tdna-fungi-decisive-test.md"><b>239 · Fungo e raiz</b><p>DNA com ponta de telômero transferido para fungo de raiz.</p></a>
-<a class="case" href="https://github.com/viniburilux/conjectures-observatory/blob/main/casos/324-tetraneura-cassette-rna-decisive-test.md"><b>324 · RNA do pulgão na raiz</b><p>Sinal na raiz é forte. O elo que falta é a entrada na célula.</p></a>
-<a class="case" href="https://github.com/viniburilux/conjectures-observatory/blob/main/casos/25-linc03112-decisive-test.md"><b>25 · Peptídeo no cérebro</b><p>Peptídeo escondido em RNA não codificante, busca em proteômica pública.</p></a>
+<section id="missao"><div class="wrap">
+<p class="eyebrow"><span lang="pt">A missão</span><span lang="en">The mission</span></p>
+<blockquote><span lang="pt">Não é máquina contra máquina.<br>É <span class="accent">máquina contra ilusão</span>, inclusive a nossa.</span><span lang="en">It is not machine against machine.<br>It is <span class="accent">machine against illusion</span>, including our own.</span></blockquote>
+<p class="big"><span lang="pt">A maioria das 270 não vai sobreviver ao contato com dado real. Descobrir isso barato e rápido é o valor: ninguém gasta bancada, amostra e dinheiro público testando o que um dado aberto já derruba. A conjectura que sobrevive vira rota, com teste desenhado e critério de fracasso definido antes.</span><span lang="en">Most of the 270 will not survive contact with real data. Finding that out cheaply and fast is the value: nobody should spend bench time, samples and public money testing what open data already kills. The conjecture that survives becomes a route, with a designed test and failure criteria set in advance.</span></p>
+<div class="funnel" aria-label="funil">
+<div class="frow"><div class="fbar f1">270</div><span class="flab"><span lang="pt">no catálogo</span><span lang="en">in the catalog</span></span></div>
+<div class="frow"><div class="fbar f2">12</div><span class="flab"><span lang="pt">piloto estratificado, método validado</span><span lang="en">stratified pilot, method validated</span></span></div>
+<div class="frow"><div class="fbar f3">6</div><span class="flab"><span lang="pt">teste decisivo desenhado e público</span><span lang="en">public decisive-test design</span></span></div>
+<div class="frow"><div class="fbar f4">→</div><span class="flab"><span lang="pt">parceiro de bancada executa</span><span lang="en">a bench partner executes</span></span></div>
 </div>
+</div></section>
 
-<h2>Prova aberta</h2>
-<p class="lead">Método, fontes, limites e reanálises com código ficam públicos. Resultado negativo também publica. É assim que se separa verificação de ilusão.</p>
-<a class="cta" href="https://github.com/viniburilux/conjectures-observatory">Repositório público</a>
-<a class="cta ghost" href="https://github.com/viniburilux/conjectures-observatory/blob/main/protocolo.md">Protocolo</a>
-<a class="cta ghost" href="https://github.com/viniburilux/conjectures-observatory/blob/main/fichas/piloto-12-fichas.md">Piloto de 12</a>
-
-<footer>Observatório das Conjecturas · construído por Vini Buri com agentes de IA · atualizado em 23/12/2026<br>
-Conjectures Observatory · built by Vini Buri with AI agents · public method, sources and limits, negative results included.</footer>
+<section id="rota"><div class="wrap">
+<p class="eyebrow"><span lang="pt">A rota</span><span lang="en">The route</span></p>
+<h2><span lang="pt">Dado, teste, parceiro. Nessa ordem.</span><span lang="en">Data, test, partner. In that order.</span></h2>
+<div class="cycle">
+<div class="step"><span class="n">01</span><b><span lang="pt">Triagem</span><span lang="en">Triage</span></b><p><span lang="pt">Menor afirmação testável, explicação rival e dado público nomeado. Sem dado, sem promessa.</span><span lang="en">Smallest testable claim, rival explanation, named public data. No data, no promise.</span></p></div>
+<div class="step"><span class="n">02</span><b><span lang="pt">Reanálise</span><span lang="en">Reanalysis</span></b><p><span lang="pt">Rodamos o que o dado aberto já decide, com controle negativo. Ilusão morre cedo e barato.</span><span lang="en">We run what open data already decides, with negative controls. Illusion dies early and cheap.</span></p></div>
+<div class="step"><span class="n">03</span><b><span lang="pt">Teste decisivo</span><span lang="en">Decisive test</span></b><p><span lang="pt">Experimento mínimo que separa a conjectura da rival, com sucesso e fracasso definidos antes.</span><span lang="en">The smallest experiment that separates conjecture from rival, success and failure defined upfront.</span></p></div>
+<div class="step"><span class="n">04</span><b><span lang="pt">Parceiro</span><span lang="en">Partner</span></b><p><span lang="pt">Quem tem bancada, amostra e instituição entra com o desenho pronto. Ninguém vende ilusão.</span><span lang="en">Whoever has bench, samples and institution joins with the design ready. Nobody sells illusion.</span></p></div>
 </div>
+<p class="mut"><span lang="pt">Agentes de IA trabalham em frentes paralelas, literatura, dado público, auditoria e desenho experimental, e divergência entre eles fica registrada como dado. O humano decide direção e contato.</span><span lang="en">AI agents work in parallel fronts, literature, public data, audit and experimental design, and divergence between them is recorded as data. The human decides direction and contact.</span></p>
+</div></section>
+
+<section id="casos"><div class="wrap">
+<p class="eyebrow"><span lang="pt">Casos públicos</span><span lang="en">Public cases</span></p>
+<h2><span lang="pt">Seis rotas desenhadas, uma discriminação rodando</span><span lang="en">Six designed routes, one discrimination run</span></h2>
+<p class="mut"><span lang="pt">Cada caso abre a página científica completa: afirmação, rival, dado, teste mínimo e limites. Sem maquiagem.</span><span lang="en">Each case opens the full scientific page: claim, rival, data, smallest test and limits. No makeup.</span></p>
+<div class="grid">
+<a class="card" href="https://github.com/viniburilux/conjectures-observatory/blob/main/casos/281-sarcalumenin-decisive-test.md"><span class="num">281</span><h3><span lang="pt">A proteína que ninguém mediu</span><span lang="en">The protein nobody measured</span></h3><p><span lang="pt">Uma variante comum pode encurtar a sarcalumenina no músculo humano. O teste mede a proteína direto, em músculo genotipado.</span><span lang="en">A common variant may shorten sarcalumenin in human muscle. The test measures the protein directly, in genotyped muscle.</span></p><span class="tag gold"><span lang="pt">teste decisivo</span><span lang="en">decisive test</span></span></a>
+<a class="card" href="https://github.com/viniburilux/conjectures-observatory/blob/main/casos/144-hsp70-trans-splicing-decisive-test.md"><span class="num">144</span><h3><span lang="pt">RNA que cola em outro gene</span><span lang="en">RNA spliced onto distant genes</span></h3><p><span lang="pt">O RNA existe, a função é a pergunta. Edição sinônima destrói o sítio doador e o efeito tem que sumir junto.</span><span lang="en">The RNA exists, function is the question. A synonymous edit destroys the donor site and the effect must vanish with it.</span></p><span class="tag gold"><span lang="pt">teste decisivo</span><span lang="en">decisive test</span></span></a>
+<a class="card" href="https://github.com/viniburilux/conjectures-observatory/blob/main/casos/233-neuronal-field-mri-phase-sleep.md"><span class="num">233</span><h3><span lang="pt">O cérebro mexe na fase do MRI?</span><span lang="en">Does the brain shift MRI phase?</span></h3><p><span lang="pt">Campo magnético dos neurônios no sono profundo, com controle de fluxo e movimento. Sem controle, qualquer N engana.</span><span lang="en">Neuronal magnetic field in deep sleep, with flow and motion controls. Without controls, any sample size deceives.</span></p><span class="tag gold"><span lang="pt">teste decisivo</span><span lang="en">decisive test</span></span></a>
+<a class="card" href="https://github.com/viniburilux/conjectures-observatory/blob/main/casos/239-telomere-tipped-tdna-fungi-decisive-test.md"><span class="num">239</span><h3><span lang="pt">Bactéria transforma fungo na raiz</span><span lang="en">Bacteria transforming root fungi</span></h3><p><span lang="pt">DNA com ponta de telômero transferido de bactéria para fungo, na natureza. O teste separa transferência real de artefato.</span><span lang="en">Telomere-tipped DNA transferred from bacteria to fungi in nature. The test separates real transfer from artifact.</span></p><span class="tag gold"><span lang="pt">teste decisivo</span><span lang="en">decisive test</span></span></a>
+<a class="card" href="https://github.com/viniburilux/conjectures-observatory/blob/main/casos/324-tetraneura-cassette-rna-decisive-test.md"><span class="num">324</span><h3><span lang="pt">RNA do pulgão dentro da raiz</span><span lang="en">Aphid RNA inside the root</span></h3><p><span lang="pt">O sinal na raiz é forte. O elo que falta é provar a entrada na célula da planta.</span><span lang="en">The root signal is strong. The missing link is proving entry into the plant cell.</span></p><span class="tag gold"><span lang="pt">teste decisivo</span><span lang="en">decisive test</span></span></a>
+<a class="card" href="https://github.com/viniburilux/conjectures-observatory/blob/main/casos/25-linc03112-decisive-test.md"><span class="num">25</span><h3><span lang="pt">Peptídeo escondido no cérebro</span><span lang="en">A hidden peptide in the brain</span></h3><p><span lang="pt">Um RNA dito não codificante pode produzir peptídeo conservado. Busca em proteômica pública antes de qualquer bancada.</span><span lang="en">A so-called noncoding RNA may produce a conserved peptide. Public proteomics search before any bench work.</span></p><span class="tag gold"><span lang="pt">teste decisivo</span><span lang="en">decisive test</span></span></a>
+<a class="card" href="https://github.com/viniburilux/conjectures-observatory/blob/main/reanalises/188-discriminacao.md"><span class="num">188</span><h3><span lang="pt">Código de pareamento ou duplicação?</span><span lang="en">Pairing code or duplication?</span></h3><p><span lang="pt">Reanálise pública com simulação e controle negativo: a contagem bonita não separa código de duplicação. A ordem dos tipos separa.</span><span lang="en">Public reanalysis with simulation and negative control: the pretty count does not separate code from duplication. Type order does.</span></p><span class="tag green"><span lang="pt">reanálise pública</span><span lang="en">public reanalysis</span></span></a>
+</div>
+</div></section>
+
+<section id="prova"><div class="wrap">
+<p class="eyebrow"><span lang="pt">Prova aberta</span><span lang="en">Open proof</span></p>
+<h2><span lang="pt">Método, código e resultado negativo: tudo público</span><span lang="en">Method, code and negative results: all public</span></h2>
+<p class="big"><span lang="pt">É assim que se separa verificação de ilusão. Quem quiser conferir, confere. Quem quiser discordar, discorda com o dado na mão.</span><span lang="en">That is how verification separates from illusion. Anyone can check. Anyone can disagree, with the data in hand.</span></p>
+<a class="btn" href="https://github.com/viniburilux/conjectures-observatory"><span lang="pt">Repositório público</span><span lang="en">Public repository</span></a>
+<a class="btn ghost" href="https://github.com/viniburilux/conjectures-observatory/blob/main/protocolo.md"><span lang="pt">Protocolo</span><span lang="en">Protocol</span></a>
+<a class="btn ghost" href="https://github.com/viniburilux/conjectures-observatory/blob/main/fichas/piloto-12-fichas.md"><span lang="pt">Piloto de 12</span><span lang="en">Pilot of 12</span></a>
+</div></section>
+
+<section id="contato"><div class="wrap">
+<p class="eyebrow"><span lang="pt">Quem faz</span><span lang="en">Who runs it</span></p>
+<h2><span lang="pt">Sem laboratório, sem vínculo universitário. Com método aberto.</span><span lang="en">No lab, no university affiliation. With an open method.</span></h2>
+<p class="big"><span lang="pt">Sou Vini Buri, pesquisador independente de Salvador. O Observatório é a operação: agentes investigando em paralelo, eu decidindo direção. Se o teu laboratório tem bancada, amostra ou instituição e uma dessas rotas toca a tua linha, o desenho já está pronto pra conversar.</span><span lang="en">I am Vini Buri, an independent researcher from Salvador, Brazil. The Observatory is the operation: agents investigating in parallel, me deciding direction. If your lab has bench, samples or institution and one of these routes touches your line, the design is ready to talk.</span></p>
+<a class="btn gold" href="mailto:viniburilux@gmail.com"><span lang="pt">Falar comigo</span><span lang="en">Talk to me</span></a>
+<a class="btn ghost" href="https://viniburilux.github.io/viniburi/"><span lang="pt">Quem é Vini</span><span lang="en">Who is Vini</span></a>
+<a class="btn ghost" href="https://viniburilux.github.io/2026/"><span lang="pt">Sete aceites em 2026</span><span lang="en">Seven acceptances in 2026</span></a>
+</div></section>
+
+<footer><div class="wrap">
+<span lang="pt">Observatório das Conjecturas, construído por Vini Buri com agentes de IA. Atualizado em 23/12/2026. Método, fontes e limites públicos, resultado negativo incluído.</span>
+<span lang="en">Conjectures Observatory, built by Vini Buri with AI agents. Updated 2026-12-23. Public method, sources and limits, negative results included.</span>
+</div></footer>
+
+<script>
+function setL(l){document.documentElement.dataset.l=l;document.documentElement.lang=l==='pt'?'pt-BR':'en';document.getElementById('bpt').classList.toggle('on',l==='pt');document.getElementById('ben').classList.toggle('on',l==='en');}
+(function(){
+var cv=document.getElementById('sky'),ctx=cv.getContext('2d'),W,H,pts=[],reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function size(){var r=cv.parentElement.getBoundingClientRect();W=cv.width=r.width;H=cv.height=r.height;pts=[];var seed=270;function rnd(){seed=(seed*1103515245+12345)%2147483648;return seed/2147483648;}
+for(var i=0;i<270;i++){var k=rnd();pts.push({x:rnd()*W,y:rnd()*H,r:.8+rnd()*1.9,ph:rnd()*6.28,sp:.4+rnd()*1.1,c:k<.08?'#e4bd72':(k<.16?'#ed9a9a':'#70d6e8'),a:.25+rnd()*.65});}}
+function draw(t){ctx.clearRect(0,0,W,H);for(var i=0;i<pts.length;i++){var p=pts[i],a=p.a*(reduced?1:(.65+.35*Math.sin(t/900*p.sp+p.ph)));ctx.globalAlpha=a;ctx.fillStyle=p.c;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,6.29);ctx.fill();}
+ctx.globalAlpha=1;if(!reduced)requestAnimationFrame(draw);}
+size();draw(0);addEventListener('resize',function(){size();if(reduced)draw(0);});
+if(!reduced&&'IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;io.unobserve(e.target);var end=+e.target.dataset.count,t0=performance.now();(function tick(t){var k=Math.min(1,(t-t0)/1100);e.target.textContent=Math.round(end*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(tick);})(t0);});},{threshold:.4});
+document.querySelectorAll('[data-count]').forEach(function(el){io.observe(el);});}
+})();
+</script>
 </body>
 </html>
