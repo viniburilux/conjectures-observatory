@@ -176,7 +176,7 @@ function render(){
   if(n.casos_vivos)document.getElementById('n-casos').textContent=n.casos_vivos;
   if(n.canais_abordados)document.getElementById('n-canais').textContent=n.canais_abordados;
   document.getElementById('feed').innerHTML=(DADOS.movimentos||[]).map(function(m){
-    return '<div class="mov"><time>'+esc(m.data)+'</time><p>'+esc(l==='pt'?m.pt:m.en)+'</p></div>';}).join('');
+    var t=esc(l==='pt'?m.pt:m.en);if(m.link)t='<a href="'+esc(m.link)+'">'+t+'</a>';return '<div class="mov"><time>'+esc(m.data)+'</time><p>'+t+'</p></div>';}).join('');
   document.getElementById('casos-grid').innerHTML=(DADOS.casos||[]).map(function(c){
     return '<a class="card" href="'+esc(c.link)+'"><span class="num">'+esc(c.id)+'</span><h3>'+esc(l==='pt'?c.titulo_pt:c.titulo_en)+'</h3><p>'+esc(l==='pt'?c.resumo_pt:c.resumo_en)+'</p><span class="tag">'+esc(l==='pt'?c.status_pt:c.status_en)+'</span></a>';}).join('');
 }
@@ -186,6 +186,21 @@ function setL(l){document.documentElement.dataset.l=l;document.documentElement.l
 render();
 fetch('dados.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();})
   .then(function(d){DADOS=d;render();}).catch(function(){});
+
+fetch('https://api.github.com/repos/viniburilux/conjectures-observatory/contents/reanalises')
+  .then(function(r){if(!r.ok)throw 0;return r.json();})
+  .then(function(files){
+    var notas=files.filter(function(f){return f.type==='file'&&/\.md$/.test(f.name);});
+    if(DADOS.numeros)DADOS.numeros.notas_publicas_repo=notas.length;
+    var known={};(DADOS.movimentos||[]).forEach(function(m){if(m.link)known[m.link.split('/').pop()]=1;});
+    var novas=notas.filter(function(f){return !known[f.name];}).map(function(f){
+      var id=(f.name.match(/^(\d+)/)||[])[1]||'';
+      var titulo=f.name.replace(/\.md$/,'').replace(/-/g,' ');
+      return {data:'repo',link:f.html_url,
+        pt:'Nota pública no repositório: '+titulo+'. Entrou sozinha neste feed quando foi publicada.',
+        en:'Public note in the repository: '+titulo+'. It entered this feed by itself when published.'};});
+    if(novas.length){DADOS.movimentos=novas.concat(DADOS.movimentos||[]);render();}
+  }).catch(function(){});
 fetch('https://api.github.com/repos/viniburilux/conjectures-observatory/commits/main')
   .then(function(r){if(!r.ok)throw 0;return r.json();})
   .then(function(c){var d=(c.commit.author.date||'').slice(0,10),msg=(c.commit.message||'').split('\n')[0];

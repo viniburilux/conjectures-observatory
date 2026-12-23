@@ -2,18 +2,19 @@
  "atualizado": "2026-12-23",
  "_sync": {
   "state_hash": "99ca6d3a76ce9b10",
-  "gerado_em": "2026-12-23T08:18:02Z",
+  "gerado_em": "2026-12-23T14:06:42Z",
   "fonte": "spine/state.json"
  },
  "numeros": {
   "aceites_2026": 7,
-  "canais_abordados": 8,
+  "canais_abordados": 29,
   "casos_vivos": 21,
   "conjecturas": 270,
   "premio_por_projeto_usd": 120000,
   "testes_decisivos_publicos": 6,
   "decisoes_publicas": 13,
-  "casos_executados": 17
+  "casos_executados": 17,
+  "notas_publicas_repo": 16
  },
  "casos": [
   {
@@ -102,6 +103,35 @@
   }
  ],
  "movimentos": [
+  {
+   "data": "2026-12-23",
+   "pt": "Caso 152: método publicado, lista exata das 2.785 regiões não aparece em fonte nenhuma. Sem o arquivo, ninguém reproduz o mapa. Destrava pedindo o arquivo versionado, sem bancada.",
+   "en": "Case 152: method published, exact list of 2,785 regions appears in no source. Without the file, nobody reproduces the map. Unblocked by requesting the versioned file, no bench needed.",
+   "link": "https://github.com/viniburilux/conjectures-observatory/blob/main/reanalises/152-hotspot-map-manifest.md"
+  },
+  {
+   "data": "2026-12-23",
+   "pt": "Caso 292: plasma e urina medem analitos com identidades diferentes. Não dá para comparar as matrizes nem contar como efeito nulo. Bloqueado até documento provar que é o mesmo analito.",
+   "en": "Case 292: plasma and urine measure analytes with different identities. Matrices cannot be compared nor counted as null. Blocked until a document proves same analyte.",
+   "link": "https://github.com/viniburilux/conjectures-observatory/blob/main/reanalises/292-foxred2-gckd-matrix-coverage.md"
+  },
+  {
+   "data": "2026-12-23",
+   "pt": "Caso 75: o clone Hawaii junta bibliotecas mistas, dois clones e referência do Panamá. Procedência suja, decisão nenhuma sai daí. Bloqueado até evidência física limpa.",
+   "en": "Case 75: the Hawaii clone mixes libraries, two clones and a Panama reference. Dirty provenance, no decision comes out. Blocked until clean physical evidence.",
+   "link": "https://github.com/viniburilux/conjectures-observatory/blob/main/reanalises/75-trichoplax-sample-provenance.md"
+  },
+  {
+   "data": "2026-12-23",
+   "pt": "Caso 35: genes da via da histidina existem e são transcritos. Potencial não é prova de produção. Reabre com teste de atividade de verdade.",
+   "en": "Case 35: histidine pathway genes exist and are transcribed. Potential is not proof of production. Reopens with a real activity test.",
+   "link": "https://github.com/viniburilux/conjectures-observatory/blob/main/reanalises/35-histidine-evidence.md"
+  },
+  {
+   "data": "2026-12-23",
+   "pt": "Onda de abordagens disparada: 21 emails para laboratórios e instituições em cinco casos, somando 29 canais abordados com os 8 da 281.",
+   "en": "Approach wave sent: 21 emails to laboratories and institutions across five cases, 29 channels approached including the 8 from case 281."
+  },
   {
    "data": "2026-12-23",
    "en": "Cases 36 and 292 closed the night with verified decisions published. 21 live cases, 13 with public science.",
