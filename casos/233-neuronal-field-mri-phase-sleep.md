@@ -97,6 +97,76 @@ replicate it") and strengthen the design below: alignment reconstruction,
 a frozen spatial pattern, and physiological controls are prerequisites,
 not refinements.
 
+## Computational update, 23 December 2026: full alignment, conditional power, and the mimic limit
+
+Two independent alignment reconstructions now cover all 234 sleep runs
+from 16 participants in ds005127 v2.0.3. They agree on the universe, on
+the 73-run FAQ whitelist, on the same 16 buffer-overflow runs, on the 8
+runs without complex data, and on sleep-scoring epochs starting at
+t = +30 s in EEG time (first scanner pulse about 30 s after the nominal
+MRIon start), which rules out naive 30 s binning of volume times. The
+extra terminal pulse is the expected pattern (manual stop after a
+trigger), not a pairing error, provided it is discarded by rule.
+
+The two headline counts measure different things and reconcile exactly.
+By run-level alignment quality, 195 runs are clean (complex data,
+pulses = volumes + 1, contiguous 3 s grid, no buffer overflow, locked
+sync, staging present), holding 65.4 hours of N2/N3 by volume centre.
+By per-volume eligibility (complex data, usable corrected EEG, N2/N3
+covering the whole repetition interval, consistent timing metadata),
+80,214 volumes across 157 runs remain. Of the 195 clean runs, 149
+contribute eligible volumes (75,531 volumes, about 62.9 hours); 42 have
+no N2/N3 at all, 3 lack usable corrected EEG for all mapped volumes,
+and 1 has an unverified scoring clock. The eligibility count also
+includes 5 runs with a terminal pulse-count ambiguity, 2 partial runs
+and 1 sync-off run that a conservative primary analysis excludes. The
+intersection, clean runs with eligible volumes, is the defensible
+primary set for a pre-registered reanalysis. Neither reconstruction
+remeasured phase; there is no new slope.
+
+Power was simulated two ways. Anchoring on the published slope standard
+error, a four-echo design detects the nominal effect easily and about
+20 sleepers completing two nights gives reasonable equivalence power
+against a bound of a quarter of the prediction, if residual bias is
+zero. A participant-level Monte Carlo with realistic N2/N3 yield,
+dropout, time split between two phase-encoding polarities, a working
+equivalence margin of \u00b110 pT (half the conjecture's roughly 20 pT
+reference effect) and confidence intervals expanded by a 3 pT
+residual-bias bound needs far more: for 80% power, 76 recruited
+participants in a central scenario (68 for support at a true +20 pT)
+and 264 in an adverse scenario (240 for support). Without the bias
+bound the central counts are 36 and 40. The 3 pT bound is a sensitivity
+assumption, not a measured property, and the archive's single echo time
+cannot calibrate multi-echo noise. Sample size is therefore conditional
+on a phantom calibration and an independent multi-echo pilot, not a
+fixed recruitment target.
+
+The sharper limit is identifiability. In a four-component model
+(TE-linear encoding-even field, TE-independent intercept, TE-linear
+encoding-odd flow, and a measured physiological projection), three echo
+times with two encoding polarities identify all four components; one
+polarity or one echo time does not. But a physiological source that
+generates exactly the predicted signature, TE-linear, encoding-even,
+same spatial map and same slow-wave timing, is indistinguishable from
+the neuronal field at any sample size: apparent support is then equally
+likely for artefact and effect. Magnitude, swapped-EEG and intercept
+controls do not catch such a mimic, because it is locked to the slow
+wave itself. A decisive experiment needs a measurement or contrast that
+separates the sources, such as a validated flow control, field
+monitoring, or measured physiological regressors with a distinct
+projection. Without a demonstrated residual-bias bound and validated
+controls, the result is inconclusive by rule, however narrow the
+interval.
+
+Decision rule, updated accordingly: expand both confidence intervals by
+a justified residual-bias bound on each side. With controls validated,
+call equivalence only if the expanded 90% interval lies strictly inside
+(\u221210, +10) pT; call support for the predicted component only if the
+expanded 95% interval lies entirely above +10 pT; report a relevant
+opposite effect if it lies entirely below \u221210 pT; otherwise call it
+inconclusive. This rule has been tested in simulation, not on human
+multi-echo data.
+
 ## Competing explanations, with divergent predictions
 
 1. **Neuronal magnetic field (conjecture).** Phase component at zero delay
@@ -160,10 +230,14 @@ echo times with phase-encoding direction alternated across runs, plus
 ECG/pulse, respiratory belt, and head-motion tracking (and field
 monitoring where available). Sleep staging blinded to the phase analysis.
 The conjecture page estimates roughly ten sleepers for two whole nights
-each to detect the shift at the original noise level; splitting time
-across echo times and encoding directions reduces per-condition hours,
-so the final n must come from a simulation using ds005127 noise levels
-before submission, not from that headline number.
+each to detect the shift at the original noise level, but that is a
+detection estimate without a residual-bias bound. The simulations above
+put a decisive equivalence test at 76 recruited participants in a
+central scenario with a 3 pT bias bound, and 264 in an adverse one, so
+the final n must come from phantom calibration and an independent
+multi-echo pilot that demonstrate the noise profile and the bias bound,
+not from the headline number. Improving the acquisition and the flow
+control beats inflating the sample.
 
 **Primary readout, named in advance:** the TE-scaling component of the
 phase slope on the frozen predicted field — i.e. slope estimated jointly
@@ -212,10 +286,12 @@ assumed to offer it.
   direction, MR-compatible EEG with scanner-pulse recording, and
   physiological/motion monitoring, at a noise level where the Phase 0
   simulation says the design decides.
-- **Size reachable — open until simulated.** The ten-sleepers-two-nights
-  estimate is for detecting the original single-TE slope; the decisive
-  TE-scaling readout needs its own power/precision simulation, including
-  dropout and unusable sleep.
+- **Size reachable — simulated, conditional.** Detection is cheap;
+  equivalence with a demonstrated bias bound is not: 76 recruited
+  (central) to 264 (adverse) in the participant-level simulation. The
+  open question is whether a partner site's sequence, flow control and
+  pilot data can demonstrate the central profile and a bias bound well
+  under the \u00b110 pT margin.
 
 Human sleep recording sits under the collaborating institution's ethics
 approval. No pathogen or dual-use concern. Results — support, null,

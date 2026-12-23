@@ -6,8 +6,8 @@ use T-DNAs tipped with telomere repeats to transform fungi in nature."
 
 This page states the question, the competing explanations, the smallest
 staged experiment that separates them, the decision criteria fixed in
-advance, and the current feasibility state. It is a design summary, not a
-result.
+advance, and the current feasibility state, including a first computational
+reanalysis (Stage 1, partial) executed on 2026-12-23.
 
 ## The decisive question
 
@@ -139,6 +139,64 @@ for at least five rounds measures loss rate, tip versus scrambled
 control. A final unmarked arm co-cultures the wild-type donor and screens
 purified clones for native T-DNA genes, the arm that speaks to nature
 rather than to a marked construct.
+
+## Stage 1 reanalysis, executed 2026-12-23 (partial)
+
+Pre-registered definitions, code and results were produced before any bench
+work. What ran, and what it gave:
+
+- **Donor catalog confirmed at assembly level.** All 32 assemblies listed on
+  the conjecture page were re-audited with the page's own method (border core
+  CAGGATATAT with at most one mismatch, array of at least three repeats within
+  160 nucleotides, both strands). Result: 42 border-plus-array loci, at least
+  one in every assembly, repeat counts 3-17 as reported. The 32 assemblies are
+  30 unique strains (two duplicates). Negative controls were all zero: plant
+  repeat TTTAGGG/CCTAAA arrays, reversed arrays, and 20 shuffled-genome
+  replicates of the primary donor. One listed accession, GCF_040719245.2, is
+  absent from NCBI's current lists (as the page notes); its GenBank counterpart
+  GCA_040719245.2, the complete genome of the type strain Agrobacterium
+  arsenijevicii NCPPB 4602, was used instead.
+- **Primary donor locus confirmed in raw reads.** In a partial prefix of the
+  NCPPB 4602 Illumina run SRR29474887 (258,737 reads), 23 reads contained exact
+  31-mers spanning the border-array junction and 57 contained locus-flank
+  k-mers, against 23 for a random control locus of the same length and 0 for
+  shuffled k-mers. The telomere array in this donor is not an assembly
+  artifact. A new structural detail: the locus sits on plasmid CP166109.1
+  (134 kb), which annotates only part of a vir system, while the complete vir
+  system sits on the Ti plasmid CP166107.1 — transfer of this T-DNA, if it
+  occurs, likely depends on vir functions in trans, and a delta-vir control
+  must target both replicons.
+- **Reported fungal inserts survive assembly-level audit, with one caveat.**
+  Butyriboletus roseoflavus contig JAHRGV010000001.1 has GC 49.0% against
+  49.02% genome-wide, a 16-repeat TTAGGG telomere at the contig end and five
+  short 3-repeat arrays clustered in the preceding ~20 kb, consistent with the
+  reported insert; no bacterial housekeeping genes. Fusarium piperis contig
+  RZGM01000183.1 ends in a 4-repeat TTAGGG array 3 bp from the contig end,
+  with a fungal-GC central segment flanked by AT-rich subtelomeric sequence;
+  that assembly carries no annotation, so gene-level audit was not possible
+  there. Coverage and junction checks in long reads, and the broad scan of
+  fungal genomes, did not run: the scan requires the set of 226 T-DNA proteins
+  used on the conjecture page, which the page does not enumerate, and no
+  silent proxy was substituted.
+- **Rapeseed RNA: metadata confirmed, recount blocked.** PRJEB39308 holds 80
+  runs in ENA and the eight cited runs exist; an exact spliced/unspliced
+  recount needs the 48-nucleotide intron sequence, which the page does not
+  enumerate. By design this evidence supports and never decides the organism.
+- **Selectable marker closed in silico.** A real hph coding sequence
+  (K01193.1, 341 aa) interrupted after codon 100 by a synthetic 48-nucleotide
+  fungal intron (GT-AG ends, branchpoint, in-frame stops): after splicing the
+  sequence is identical to the original; without splicing translation stops
+  at codon 103, so the bacterium cannot express a functional marker. Four
+  primers (intron flanks, splice junction, intron-internal) have zero exact
+  matches on both strands of the primary donor and of the Trichoderma
+  atroviride and Aspergillus nidulans reference genomes.
+
+Against the pre-registered Stage 1 gate: an obtainable confirmed donor, yes;
+marker design closed, yes; a new clean insert or both reported inserts
+surviving with read-level checks, not yet evaluated. The bench stage is
+therefore not yet unlocked by the stated criterion, and the next computational
+steps are the long-read junction checks and a broad fungal scan with a
+reconstructed, pre-registered T-DNA protein set.
 
 ## Primary readout and decision criteria, fixed in advance
 

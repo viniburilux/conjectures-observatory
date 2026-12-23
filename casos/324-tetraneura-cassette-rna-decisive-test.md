@@ -7,14 +7,23 @@ foxtail millet."
 
 This page states the question, the competing explanations, the staged
 test that separates them, the decision criteria fixed in advance, and
-the current feasibility state. It is a design summary, not a result.
-No new reanalysis or bench work is claimed here.
+the current feasibility state. It is a design summary with one partial
+computational run reported honestly below, not a result. No bench
+work is claimed here, and the partial Stage 0 run does not yet
+validate its own screening method.
 
 ## The decisive question
 
 When Tetraneura root aphids feed on a grass root under controlled
 conditions, does cassette RNA appear **inside living root cells**, or
 only on and around the root surface?
+
+Organism and host, stated once to avoid substitution errors: the
+aphids are Tetraneura root aphids; the reference assembly is
+*T. akinire* under the name *T. nigriabdominalis*; the primary host
+is foxtail millet, *Setaria italica* (painço), not pearl millet,
+*Pennisetum glaucum* (the "milheto" of Brazilian agriculture).
+Maize and rice are acceptable substitute hosts.
 
 That intracellular step is the missing link. Presence in or on roots
 is already strong in public data. In the richest foxtail millet
@@ -117,6 +126,40 @@ before looking:
   data. Small-RNA 24-nt peaks and CHG/CHH methylation over cassettes
   are secondary signs of plant processing, not primary readouts.
 
+### Stage 0 executed, partial: method not yet validated
+
+A first partial run of the screen has been executed, and its honest
+reading is that the method, as run, is not yet validated. No
+replication is claimed, and no conclusion about presence or absence
+of cassette RNA follows from these numbers.
+
+- **Site count discrepancy, unresolved:** we counted 496 cassette
+  sites against 494 on the conjecture page. Which count is right,
+  and why they differ, is still to be settled before any screen
+  result is interpretable.
+- **Setaria root control libraries, counts per 2 million sampled
+  read pairs:** ERR5518524 gave cassette 19, control 18, reversed
+  control 7. ERR5518542 gave cassette 6, control 10, reversed
+  control 2. In both, the cassette count sits at the level of the
+  control and reversed-control counts, that is, at the background
+  of the screen as run, not above it.
+- **Held-out library:** ERR10129742 gave 0 cassette read pairs in
+  1,197,023 sampled read pairs. At the low unselected prevalence
+  noted above, a single negative library is uninformative on its
+  own, and with an unvalidated screen it decides nothing.
+- **Positive control still missing:** DRR1164434, a discovery
+  library with known cassette signal, still has to be obtained and
+  run through the same screen to calibrate sensitivity and
+  specificity. Until the screen recovers the known positive while
+  keeping controls and reversed controls at background, its counts
+  in new libraries cannot support a presence claim, an absence
+  claim, or a replication claim.
+
+Next computational gate, in order: obtain and run DRR1164434 as the
+positive control, resolve the 496 versus 494 site count, recalibrate
+thresholds against control and reversed-control background, and only
+then screen at index scale or in single-cell data as designed above.
+
 Stage 0 also selects the bench targets: the two or three cassette
 loci most abundant in root reads, with probe and primer sequences
 unique against the host genomes and against non-cassette aphid
@@ -190,6 +233,16 @@ per plant, analysed hierarchically.
 
 ## Feasibility state, honestly
 
+- **Computational screen — executed partially, not validated.** The
+  partial Stage 0 run reported above put cassette counts at control
+  and reversed-control background in two *Setaria* root control
+  libraries (ERR5518524: 19/18/7 per 2 million sampled pairs;
+  ERR5518542: 6/10/2), found 0 cassette pairs in 1,197,023 sampled
+  pairs in held-out ERR10129742, and left a 496 versus 494 cassette
+  site discrepancy unresolved. The positive control DRR1164434
+  still has to be obtained and run. Until then the screen supports
+  no presence, absence or replication conclusion, and bench target
+  selection from root-read abundance remains provisional.
 - **Sample exists — open, partner-dependent.** The organism is the
   bottleneck, not sequencing. *T. nigriabdominalis* is recorded in
   Brazil (including Paraná, São Paulo, Santa Catarina and Minas
@@ -205,7 +258,8 @@ per plant, analysed hierarchically.
   permit, never informally imported.
 - **Readout works — design closed, validation partner-dependent.**
   Target loci, uniqueness checks and probe design are computational
-  and can be finished before approaching a laboratory. FISH in root
+  and can be finished before approaching a laboratory, once the
+  Stage 0 screen is validated against its positive control. FISH in root
   tissue, protoplast isolation from grass roots, and ddPCR are
   standard capacities, but each needs validation in the actual host:
   probe specificity against host transcriptome, RNase-protection
@@ -227,6 +281,9 @@ This design came out of a systematic reading of the conjectures
 catalog: smallest testable claim first, strongest rival with a
 divergent prediction, computational replication out of sample before
 bench work, then the smallest experiment that decides the rest. The
+partial Stage 0 run is reported above with its controls because a
+screen that has not yet recovered its own positive control is a
+method problem to fix, not evidence for either side. The
 two corrections that shaped it: presence in roots is not entry into
 cells, so the primary readout is protection inside washed
 protoplasts plus intracellular imaging, not another bulk RNA-seq;

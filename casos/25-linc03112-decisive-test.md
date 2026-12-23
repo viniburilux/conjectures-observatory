@@ -7,7 +7,10 @@ LINC03112 may encode a peptide conserved across jawed vertebrates."
 This page states the smallest claim, the competing explanations, what public
 data can still settle, the smallest bench experiment that decides the rest,
 and the decision criteria fixed in advance. It is a design summary with one
-computational reanalysis round, not a result.
+computational reanalysis round and a partial stage 0 re-search executed on
+2026-12-23. Stage 0 found no peptide evidence, and that absence does not
+refute the claim, for the digest and sensitivity reasons stated below. The
+endogenous tag plus PRM bench test remains the decisive step.
 
 ## The smallest claim
 
@@ -45,9 +48,9 @@ Code and results are kept with the observatory reanalyses. Findings:
   not just detect "translation at the locus".
 - Tryptic digestion is the analytical bottleneck. Only three peptides:
   `MQSLISPVTK` (aa 1–10, the one good observable), a 24 aa ultra-hydrophobic
-  membrane stretch (aa 11–34), and `DVDCDHGI` (aa 35–42, 8 aa, two
-  cysteines). Standard shotgun proteomics therefore has essentially one
-  peptide to find. Absence in public datasets is weak evidence by design.
+  membrane stretch (aa 11–34), and `DVDCDHGI` (aa 35–42, 8 aa, one
+  cysteine; corrected 2026-12-23, an earlier draft said two). Standard
+  shotgun proteomics therefore has essentially one peptide to find. Absence in public datasets is weak evidence by design.
 - Uniqueness is closed: exact and Ile/Leu-equivalent substring search across
   the full UniProt human proteome with isoforms (349,203 entries) finds zero
   hits for the full peptide, all three tryptic peptides, the Met-cleaved
@@ -82,28 +85,42 @@ Code and results are kept with the observatory reanalyses. Findings:
    element changes exon inclusion or DHRSX, while peptide-frame mutations
    that preserve the element do nothing; no peptide is detected.
 
-## Stage 0 — what public data can still settle (no bench)
+## Stage 0 executed (partial, 2026-12-23)
 
-1. **Proteomics re-search.** Re-search PXD007160, PXD010138, PXD034525,
-   PXD001242 and PXD008462 with a custom FASTA (human canonical plus the
-   42 aa peptide, the 73 aa overlapping product, decoys and entrapment
-   sequences), peptide-level FDR, and small membrane proteins of similar
-   RNA abundance as detection controls. Positive requires `MQSLISPVTK`
-   (or its Met-cleaved form) in at least two independent datasets with
-   spectrum-level validation of PepQuery type; a second fragment upgrades
-   it. A single-dataset single-peptide hit is provisional. Absence does not
-   refute, for the digest reason above — it only bounds abundance relative
-   to the detection controls.
-2. **Human Ribo-seq reprocessing** for 3 nt periodicity and initiation
-   signal, scoring the 42 frame against the 73 frame in the same libraries,
-   including H9-derived neuron data where the whole ORF is present in spliced
-   RNA (7 of 8 runs on the conjecture page).
-3. **Exon junction atlas** across tissues and candidate cell systems, to
-   choose the bench system by measured exon expression, not by convenience.
+Stage 0 is the no-bench re-search of public data. It was executed partially
+on 2026-12-23, and the honest state is: no peptide evidence found, and the
+absence does not bound a plausible microprotein abundance, so it does not
+refute the claim. What was run, and what was not:
 
-If stage 0 finds the peptide in two independent datasets, the existence
-claim is largely closed and the bench work becomes quantification,
-localization and function. If not, the bench test below is decisive.
+- **Retina PXD001242, sample 6939:** 78,144 MS2 spectra re-searched against
+  the pre-defined bar for `MQSLISPVTK` (and its Met-cleaved form). Zero hits.
+- **Aggregators and the second retina dataset:** PeptideAtlas, EBI, ncORF,
+  Panorama Public and PXD008462 all returned zero evidence for the peptide.
+- **Original brain search:** the target peptide was not in the FASTA used by
+  the original brain search, so that search could not have found it either
+  way. DHRSX, the neighbouring gene, also returned zero protein groups
+  there, which marks that dataset as uninformative for a low-abundance
+  membrane peptide rather than evidence of absence.
+- **Not executed:** a full OpenProt check, PepQuery-type spectrum-level
+  validation, and complete RAW re-searches of the brain and retina datasets
+  (PXD007160, PXD010138, PXD034525, PXD001242, PXD008462) were not run, due
+  to access and bandwidth limits. They remain open stage 0 items, together
+  with human Ribo-seq reprocessing scoring the 42-codon frame against the
+  overlapping 73 aa frame, and the exon junction atlas across candidate
+  cell systems.
+- **What the absence means:** with one good tryptic peptide, a short 8 aa
+  second peptide (`DVDCDHGI`, one cysteine) and an ultra-hydrophobic
+  membrane stretch, standard shotgun data are expected to miss a
+  microprotein present at a plausible 10^2 to 10^4 copies per cell. The
+  zero hits above therefore do not limit abundance in that range and do
+  not refute the conjecture. The pre-defined positive bar is unchanged:
+  `MQSLISPVTK` in at least two independent datasets with spectrum-level
+  validation would largely close existence; anything less is provisional.
+
+Conclusion of stage 0 so far: public data have not settled existence in
+either direction. The decisive test is the bench experiment below:
+endogenous tag knock-in with an ATG-mutant control, read out in membrane
+fractions and confirmed by PRM against a heavy standard.
 
 ## Stage 1 — minimum decisive bench experiment
 
@@ -166,8 +183,14 @@ type cannot cleanly separate peptide existence from cis-regulation.
   work and gates everything else.
 - **Readout works — uniqueness closed, detectability open.** Peptides are
   unique across the human proteome; the digest leaves one good tryptic
-  peptide, so PRM with heavy standard and membrane enrichment, plus the
-  tag arm, carry the decision. Spike-in in matrix sets the real limit.
+  peptide (`MQSLISPVTK`), an ultra-hydrophobic 24 aa stretch, and an 8 aa
+  C-terminal peptide with one cysteine (`DVDCDHGI`, corrected 2026-12-23),
+  so PRM with heavy standard and membrane enrichment, plus the tag arm,
+  carry the decision. Spike-in in matrix sets the real limit. The partial
+  stage 0 re-search (78,144 MS2 spectra in PXD001242 sample 6939, plus
+  aggregator checks, all zero hits) does not bound a plausible abundance
+  of 10^2 to 10^4 copies per cell and does not refute the peptide; it only
+  confirms that shotgun absence was the expected outcome.
 - **Size reachable — closed.** The predicted effect is signal versus
   background, not a small ratio; three clones per genotype across three
   differentiations separate clone effects from genotype. The null is a
@@ -185,4 +208,8 @@ computational reanalysis of what public data can close, then the smallest
 bench experiment that decides the rest. Round 1 changed the design in one
 place: the digest analysis demoted public proteomics absence from evidence
 against the peptide to a bounded, expected outcome, and promoted the
-ATG-controlled endogenous tag to the decisive readout.
+ATG-controlled endogenous tag to the decisive readout. The partial stage 0
+execution on 2026-12-23 confirmed that expectation empirically: zero hits
+where the search could see the target, one brain search that never
+contained the target in its FASTA, and the full RAW, OpenProt and PepQuery
+checks still open for access and bandwidth reasons.
