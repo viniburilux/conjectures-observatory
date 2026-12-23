@@ -1,0 +1,10 @@
+design,profile,rank,rank_if_exact_TE_even_alias,noise_scale_neuronal,diagnostic_estimable_jointly
+tres_TE_PE_duplo,favoravel,4,3,1.4682,1
+tres_TE_PE_unico,favoravel,3,2,,0
+TE_unico_PE_duplo,favoravel,3,2,,0
+tres_TE_PE_duplo,central,4,3,1.4316,1
+tres_TE_PE_unico,central,3,2,,0
+TE_unico_PE_duplo,central,3,2,,0
+tres_TE_PE_duplo,adverso,4,3,1.8273,1
+tres_TE_PE_unico,adverso,3,2,,0
+TE_unico_PE_duplo,adverso,3,2,,0

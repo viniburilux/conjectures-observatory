@@ -1,0 +1,159 @@
+{
+  "replicates": 5000,
+  "seed": 2331223,
+  "range_recruited": [
+    12,
+    400,
+    4
+  ],
+  "target": 0.8,
+  "min_retained": 8,
+  "median_metadata_only_n23": 0.3786370925039816,
+  "treat_true_effects_pt_equivalent": {
+    "nulo": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "neuronal_5": [
+      5.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "neuronal_10": [
+      10.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "neuronal_15": [
+      15.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "neuronal_20": [
+      20.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "neuronal_30": [
+      30.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "TE0_20": [
+      0.0,
+      20.0,
+      0.0,
+      0.0
+    ],
+    "fluxo_PE_impar_20": [
+      0.0,
+      0.0,
+      20.0,
+      0.0
+    ],
+    "fisio_PE_par_mensurada_20": [
+      0.0,
+      0.0,
+      0.0,
+      20.0
+    ],
+    "misto_neural20_fisio20_fluxo20": [
+      20.0,
+      0.0,
+      20.0,
+      20.0
+    ],
+    "artefato_perfeitamente_aliasado_20": [
+      20.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "profiles": {
+    "favoravel": {
+      "t2star_ms": 55.0,
+      "noise_ref": 5.0,
+      "between_sd": 8.0,
+      "phys_between_sd": 6.0,
+      "echo_corr": 0.35,
+      "phys_corr": 0.35,
+      "administrative_loss": 0.08,
+      "min_n23": 0.1
+    },
+    "central": {
+      "t2star_ms": 42.0,
+      "noise_ref": 8.0,
+      "between_sd": 12.0,
+      "phys_between_sd": 10.0,
+      "echo_corr": 0.55,
+      "phys_corr": 0.65,
+      "administrative_loss": 0.15,
+      "min_n23": 0.15
+    },
+    "adverso": {
+      "t2star_ms": 35.0,
+      "noise_ref": 13.0,
+      "between_sd": 18.0,
+      "phys_between_sd": 16.0,
+      "echo_corr": 0.7,
+      "phys_corr": 0.85,
+      "administrative_loss": 0.25,
+      "min_n23": 0.2
+    }
+  },
+  "designs": {
+    "tres_TE_PE_duplo": [
+      [
+        12.0,
+        24.0,
+        36.0
+      ],
+      [
+        1.0,
+        -1.0
+      ]
+    ],
+    "tres_TE_PE_unico": [
+      [
+        12.0,
+        24.0,
+        36.0
+      ],
+      [
+        1.0
+      ]
+    ],
+    "TE_unico_PE_duplo": [
+      [
+        36.0
+      ],
+      [
+        1.0,
+        -1.0
+      ]
+    ]
+  },
+  "delta_sensitivity_pt": [
+    5,
+    10,
+    15
+  ],
+  "bias_bound_sensitivity_pt": [
+    0,
+    3,
+    5
+  ],
+  "alpha": 0.05,
+  "gamma_rad_per_s_per_t": 267522187.44,
+  "deg_at_36ms_per_10pt": 0.0055180412159110985,
+  "mode": "Monte Carlo with participant-level projection and parametric Gaussian GLS; NOT fitted to human phase or adequate for an exact mimic",
+  "mc_max_probability_se": 0.007071067811865475
+}
