@@ -16,6 +16,9 @@ Twelve stratified conjectures: 233, 239, 324, 25, 217, 144, 26, 281, 36, 188, 16
 
 Cards in fichas/piloto-12-fichas.md. Protocol in protocolo.md.
 
+Decisive-test design summaries, written to be shared with collaborating
+laboratories: [Conjecture 281, sarcalumenin protein test](casos/281-sarcalumenin-decisive-test.md).
+
 Early pattern: 233, 144, 26, 281 and 25 have named public data that can be reanalyzed now. The rest need bench or new collection to close the smallest claim, with computation refining targets and designing the decisive test. A junction and chimera detector with artifact control serves several conjectures at once. Artifact versus biology is the meta question of half the pilot.
 
 ## Two layers
