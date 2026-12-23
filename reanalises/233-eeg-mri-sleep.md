@@ -42,6 +42,8 @@ The first two columns assume zero residual bias. The 3 pT bound is a sensitivity
 
 **Decision rule.** For the prespecified signed effect, expand both confidence intervals by a justified residual-bias bound on each side. With controls validated, call equivalence only if the expanded 90% interval is strictly inside (−10, +10) pT. Call support for the predicted component if the expanded 95% interval lies entirely above +10 pT; report a relevant effect in the opposite direction if it lies entirely below −10 pT. Otherwise, including when controls or the bias bound are missing, call the result inconclusive. The rule was tested in simulation, not on human multi-echo data. Scanner timing logs and an independent multi-echo pilot are needed before fixing the design and sample size.
 
+[Simulation code, decision rule and aggregate outputs](233-eeg-mri-sleep-v1.0.0/).
+
 Source: Picchioni, Duyn and de Zwart, [OpenNeuro ds005127, version 2.0.3](https://doi.org/10.18112/openneuro.ds005127.v2.0.3), credited under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This update reports derived alignment counts and new simulations; it does not redistribute recordings.
 
 ## Português
@@ -83,5 +85,7 @@ Uma correlação pode aparecer fora do horário previsto. Dois exames, uma medid
 As duas primeiras colunas assumem viés residual zero. O limite de 3 pT é uma análise de sensibilidade, não uma propriedade medida. A base tem um único tempo de eco (36 ms), então esses números mostram como o desenho responde às premissas. Não fixam a amostra de um novo centro. Se uma fonte fisiológica gerar exatamente a assinatura neuronal prevista, os dois modelos produzem as mesmas observações. Recrutar mais gente não separa as explicações. O experimento precisa de uma medida ou contraste que diferencie as fontes, como um controle de fluxo validado.
 
 **Regra de decisão.** Para o efeito com sinal definido de antemão, expandimos os dois intervalos de confiança em cada ponta por um limite justificado de viés residual. Com os controles validados, há equivalência só se o IC de 90% expandido ficar inteiramente dentro de (−10, +10) pT. Há suporte ao componente previsto se o IC de 95% expandido ficar inteiramente acima de +10 pT, e efeito relevante no sentido oposto se ficar inteiramente abaixo de −10 pT. Nos demais casos, inclusive sem controles validados ou sem limite para o viés, o resultado é inconclusivo. A regra foi testada em simulação, não em medidas humanas com múltiplos ecos. Os logs de timing do scanner e um piloto independente com múltiplos ecos ainda são necessários para fechar o desenho e a amostra.
+
+[Código da simulação, regra de decisão e resultados agregados](233-eeg-mri-sleep-v1.0.0/).
 
 Fonte: Picchioni, Duyn e de Zwart, [OpenNeuro ds005127, versão 2.0.3](https://doi.org/10.18112/openneuro.ds005127.v2.0.3), com atribuição sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Esta atualização traz contagens derivadas do alinhamento e novas simulações, sem redistribuir gravações.
