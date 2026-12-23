@@ -1,5 +1,20 @@
 {
  "atualizado": "2026-12-23",
+ "_sync": {
+  "state_hash": "99ca6d3a76ce9b10",
+  "gerado_em": "2026-12-23T08:18:02Z",
+  "fonte": "spine/state.json"
+ },
+ "numeros": {
+  "aceites_2026": 7,
+  "canais_abordados": 8,
+  "casos_vivos": 21,
+  "conjecturas": 270,
+  "premio_por_projeto_usd": 120000,
+  "testes_decisivos_publicos": 6,
+  "decisoes_publicas": 13,
+  "casos_executados": 17
+ },
  "casos": [
   {
    "id": 281,
@@ -9,7 +24,9 @@
    "status_en": "approaching laboratories",
    "status_pt": "abordando laboratórios",
    "titulo_en": "The protein nobody measured",
-   "titulo_pt": "A proteína que ninguém mediu"
+   "titulo_pt": "A proteína que ninguém mediu",
+   "status_spine": "aguardando-parceiro",
+   "parceiro": "abordado-aguardando"
   },
   {
    "id": 144,
@@ -19,7 +36,9 @@
    "status_en": "test designed",
    "status_pt": "teste desenhado",
    "titulo_en": "RNA spliced onto distant genes",
-   "titulo_pt": "RNA que cola em outro gene"
+   "titulo_pt": "RNA que cola em outro gene",
+   "status_spine": "aguardando-vini",
+   "parceiro": "textos-prontos-0-enviados"
   },
   {
    "id": 233,
@@ -29,7 +48,9 @@
    "status_en": "real data aligned",
    "status_pt": "dado real alinhado",
    "titulo_en": "Does the brain shift the scanner phase?",
-   "titulo_pt": "O cérebro mexe na fase do exame?"
+   "titulo_pt": "O cérebro mexe na fase do exame?",
+   "status_spine": "aguardando-vini",
+   "parceiro": "textos-prontos-0-enviados"
   },
   {
    "id": 239,
@@ -39,7 +60,9 @@
    "status_en": "test designed",
    "status_pt": "teste desenhado",
    "titulo_en": "Bacteria transforming root fungi",
-   "titulo_pt": "Bactéria transforma fungo na raiz"
+   "titulo_pt": "Bactéria transforma fungo na raiz",
+   "status_spine": "ativo",
+   "parceiro": "textos-prontos-0-enviados"
   },
   {
    "id": 324,
@@ -49,7 +72,9 @@
    "status_en": "test designed",
    "status_pt": "teste desenhado",
    "titulo_en": "Aphid RNA inside the root",
-   "titulo_pt": "RNA do pulgão dentro da raiz"
+   "titulo_pt": "RNA do pulgão dentro da raiz",
+   "status_spine": "ativo",
+   "parceiro": "textos-prontos-0-enviados"
   },
   {
    "id": 25,
@@ -59,7 +84,9 @@
    "status_en": "public data search done",
    "status_pt": "busca em dado público feita",
    "titulo_en": "A hidden peptide in the brain",
-   "titulo_pt": "Peptídeo escondido no cérebro"
+   "titulo_pt": "Peptídeo escondido no cérebro",
+   "status_spine": "aguardando-vini",
+   "parceiro": "textos-prontos-0-enviados"
   },
   {
    "id": 188,
@@ -69,7 +96,9 @@
    "status_en": "illusion killed in public",
    "status_pt": "ilusão derrubada em público",
    "titulo_en": "Secret code or duplication?",
-   "titulo_pt": "Código secreto ou duplicação?"
+   "titulo_pt": "Código secreto ou duplicação?",
+   "status_spine": "bloqueado-parcial",
+   "parceiro": "fora-de-proposta"
   }
  ],
  "movimentos": [
@@ -113,15 +142,5 @@
    "en": "I'M DONE published. Seven international acceptances, no degree, and the decision to build in public from now on.",
    "pt": "CANSEI publicado. Sete aceites internacionais, nenhum diploma, e a decisão de construir em público a partir de agora."
   }
- ],
- "numeros": {
-  "aceites_2026": 7,
-  "canais_abordados": 8,
-  "casos_vivos": 21,
-  "conjecturas": 270,
-  "premio_por_projeto_usd": 120000,
-  "testes_decisivos_publicos": 6,
-  "decisoes_publicas": 13,
-  "casos_executados": 17
- }
+ ]
 }
