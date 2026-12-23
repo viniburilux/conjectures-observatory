@@ -1,0 +1,28 @@
+# Conjectures Observatory
+
+Systematic, agent-run reading of the Anthropic Claude Conjectures catalog. Discovery and execution first. Verification on demand, when it changes a decision.
+
+## What this is
+
+Each conjecture gets a comparable card: smallest testable claim, evidence and sample, recognized limitation, named public data, alternative explanations, what computation can settle today, and the smallest decisive experiment. Execution capacity (C0 to C5) is scored separately from opportunity.
+
+Agents work by function, Research, Execution and Opportunity, independently and in parallel. Divergence between agents is recorded as data, with the premise that caused it, not audited in a loop.
+
+Each conjecture keeps a persistent investigation state, with provenance on every claim and divergence recorded as data.
+
+## Pilot, 2026-12-22
+
+Twelve stratified conjectures: 233, 239, 324, 25, 217, 144, 26, 281, 36, 188, 166 and 112. Human computational, plant and soil, genetic code, evolution and microbiome.
+
+Cards in fichas/piloto-12-fichas.md. Protocol in protocolo.md.
+
+Early pattern: 233, 144, 26, 281 and 25 have named public data that can be reanalyzed now. The rest need bench or new collection to close the smallest claim, with computation refining targets and designing the decisive test. A junction and chimera detector with artifact control serves several conjectures at once. Artifact versus biology is the meta question of half the pilot.
+
+## Two layers
+
+Public: method, sources, identified data, limitations and relevant scientific results.
+Working notes that are not ready for publication stay out of this repository.
+
+## Status
+
+Local pilot, not yet published. Built 2026-12-22 by Vini Buri with Imperador and independent agents.
