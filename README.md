@@ -25,4 +25,4 @@ Working notes that are not ready for publication stay out of this repository.
 
 ## Status
 
-Local pilot, not yet published. Built 2026-12-22 by Vini Buri with Imperador and independent agents.
+Pilot published 2026-12-22. Built by Vini Buri with Imperador and independent agents. Independent readings by other models are being compared against the pilot cards, with divergence recorded as data.
