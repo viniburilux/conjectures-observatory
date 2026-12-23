@@ -63,9 +63,16 @@ composition cannot manufacture the result:
 - 932-specific peptides inside the 75 aa segment the bypass removes
   (candidates ESPIIVAQEETEDANEEAPLR and AEEPEEGHQGR);
 - shared long-form peptides upstream of both splice sites, for total
-  long-form abundance (candidates YQLYTGAEPTTSEFTVLMHGPK and
-  ADLIFVVFDPTK);
+  long-form abundance (candidates ALYADTAPQDK and DAAGPGEEK, with
+  LLLHYPDGR and NGPPVASALPPGGAK in reserve);
 - the 857 fraction inferred as total long-form minus 932.
+
+Panel correction, 2026-12-22: two earlier shared candidates,
+YQLYTGAEPTTSEFTVLMHGPK and ADLIFVVFDPTK, also occur in the canonical
+473 aa short form, so they measure total SRL, not total long form. They
+are demoted to total-SRL controls and short-form estimation by
+difference. The corrected long-form candidates above are absent from the
+short form.
 
 An audit correction matters here: trypsin cannot yield a usable
 bypass-junction peptide, because the spanning peptide would be 53 aa. A
@@ -124,10 +131,21 @@ attribution ambiguity. It is not needed for the primary decision.
   vary strongly by ancestry. Confirming inventory, consent for rs58255304
   genotyping and aliquot sufficiency is the first feasibility question for
   any collaborating laboratory.
-- **Readout works — mostly closed, two items open.** Peptide sequences are
-  derived and the junction-peptide failure is already designed around.
-  Still to close before ordering standards: proteome-wide uniqueness of
-  each peptide and the exact position of rs9924822 relative to the panel.
+- **Readout works — peptide panel closed computationally, matrix
+  validation partner-dependent.** Exact and Ile/Leu-equivalent substring
+  search across the full UniProt human proteome with isoforms (286,017
+  entries) finds the 932-specific peptides unique to the 932 form, the
+  corrected long-form peptides unique to long SRL entries and absent from
+  the 473 aa short form, and the Asp-N junction peptide compatible only
+  with the 857 form. rs9924822 is mapped as Asn294Ser in the long
+  transcripts; no panel peptide contains position 294, so it causes no
+  analytical interference in the PRM assay. It remains a strong causal
+  rival because linkage disequilibrium with rs58255304 is r² 0.988–1.000
+  across 1000 Genomes populations, so informative discordant donors will
+  be rare and tissue regression alone cannot assign causality. Remaining
+  before ordering standards, with the partner proteomics core: common
+  coding variants inside peptide intervals, near-isobaric peptides,
+  detectability and limit of quantification in muscle matrix by spike-in.
 - **Size reachable — closed.** Power calculation is reproducible, the
   equivalence limit is named, and the variance re-estimation rule is fixed.
 
