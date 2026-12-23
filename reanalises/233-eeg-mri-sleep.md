@@ -27,6 +27,23 @@ We used complex MRI and corrected EEG from [OpenNeuro ds005127](https://github.c
 
 A nonzero correlation can appear away from the proposed timing. Two runs, a frontal EEG proxy and an unsigned tile statistic cannot tell us whether the predicted field is present. This analysis neither confirms nor refutes the conjecture and did not fit a spatial current model or fully control for motion, respiration or cardiac effects. The next test should predefine the expected position, sign and timing of the phase pattern; compare against magnitude and physiologically matched EEG controls as well as time shifts; and check that the result holds in independent recordings with motion and physiological signals accounted for.
 
+### Computational update, 23 December 2026
+
+**Alignment.** We reconstructed an EEG–MRI timing index for all 234 sleep runs from 16 participants in OpenNeuro ds005127 v2.0.3. Every run was at least partly indexed. We placed observed `R128` pulses on each run's own acquisition grid and examined gaps, duplicate markers and clock breaks individually rather than pairing by order. After requiring complex MRI, corrected EEG, N2/N3 across the full repetition interval and consistent timing metadata, 80,214 volumes across 157 runs remained. This count is an eligibility index, not a new phase test or a count of independent observations. The two exploratory runs above were reproduced. For most runs the starting-volume index is supported by metadata, not verified independently against the scanner log.
+
+**Multi-echo power.** We simulated 5,000 repetitions per condition and sample size, using participants as the unit. The candidate design combined echo times of 12, 24 and 36 ms with two phase-encoding polarities. The simulation varied noise, data loss and competing physiological explanations. With a working equivalence margin of ±10 pT, half the conjecture's reference effect, the smallest recruitment counts on the simulation grid to reach 80% were:
+
+| Scenario | Support at true +20 pT | Equivalence at true 0 pT | Support with a 3 pT bias bound | Equivalence with a 3 pT bias bound |
+| --- | ---: | ---: | ---: | ---: |
+| Central | 36 | 40 | 68 | 76 |
+| Adverse | 124 | 136 | 240 | 264 |
+
+The first two columns assume zero residual bias. The 3 pT bound is a sensitivity assumption, not a measured property. The archive has only one echo time (36 ms), so these counts show how the design responds to assumptions. They are not recruitment targets for a new site. If a physiological source generates exactly the predicted neural signature, the two models give the same observations. More participants will not separate them. The experiment needs a measurement or contrast that distinguishes the sources, such as a validated flow control.
+
+**Decision rule.** For the prespecified signed effect, expand both confidence intervals by a justified residual-bias bound on each side. With controls validated, call equivalence only if the expanded 90% interval is strictly inside (−10, +10) pT. Call support for the predicted component if the expanded 95% interval lies entirely above +10 pT; report a relevant effect in the opposite direction if it lies entirely below −10 pT. Otherwise, including when controls or the bias bound are missing, call the result inconclusive. The rule was tested in simulation, not on human multi-echo data. Scanner timing logs and an independent multi-echo pilot are needed before fixing the design and sample size.
+
+Source: Picchioni, Duyn and de Zwart, [OpenNeuro ds005127, version 2.0.3](https://doi.org/10.18112/openneuro.ds005127.v2.0.3), credited under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This update reports derived alignment counts and new simulations; it does not redistribute recordings.
+
 ## Português
 
 **Teste exploratório, 22 de dezembro de 2026.** Alinhamos o EEG ao horário de aquisição de cada fatia da ressonância em dois exames públicos de sono humano. A associação foi maior no atraso zero em um exame e a +0,5 s no outro. O teste avalia a sincronização e o que uma correlação simples consegue distinguir. Não é uma replicação nem um teste do modelo completo de fontes neuronais.
@@ -51,3 +68,20 @@ Usamos imagens complexas e EEG corrigido do [OpenNeuro ds005127](https://github.
 ### O que tornaria o próximo teste decisivo?
 
 Uma correlação pode aparecer fora do horário previsto. Dois exames, uma medida frontal de EEG e uma correlação em valor absoluto por bloco não permitem dizer se o campo previsto está presente. A análise não confirma nem refuta a conjectura: não ajustou um modelo espacial das correntes nem controlou por completo movimento, respiração ou efeitos cardíacos. No próximo teste, vale definir de antemão a posição, o sinal e o horário esperados do padrão de fase; comparar com a magnitude da ressonância e com controles de EEG pareados pela fisiologia, além dos deslocamentos de tempo; e testar se o padrão se mantém em gravações independentes, levando em conta o movimento e os sinais fisiológicos.
+
+### Atualização computacional, 23 de dezembro de 2026
+
+**Alinhamento.** Reconstruímos um índice de sincronização EEG–MRI para as 234 corridas de sono dos 16 participantes de OpenNeuro ds005127 v2.0.3. Todas ficaram pelo menos parcialmente indexadas. Encaixamos os pulsos `R128` observados na grade de aquisição de cada corrida e examinamos faltas, duplicatas e quebras de relógio separadamente, sem parear por ordem. Restaram 80.214 volumes em 157 corridas ao exigir imagem complexa, EEG corrigido, sono N2/N3 ao longo de todo o intervalo de repetição e metadados de sincronização coerentes. Essa contagem é um índice de elegibilidade, não um novo teste de fase nem uma contagem de observações independentes. Reproduzimos os dois exames exploratórios acima. Na maior parte das corridas, a origem do primeiro volume é sustentada pelos metadados, mas não foi verificada de forma independente com os logs do scanner.
+
+**Poder com múltiplos ecos.** Simulamos 5.000 réplicas por condição e tamanho amostral, com o participante como unidade. O desenho candidato combinou tempos de eco de 12, 24 e 36 ms com duas polaridades de codificação de fase. Variamos ruído, perdas e explicações fisiológicas concorrentes. Com margem de equivalência de trabalho de ±10 pT, metade do efeito de referência da conjectura, estes foram os menores números de recrutados na grade para chegar a 80%:
+
+| Cenário | Suporte com efeito real de +20 pT | Equivalência com efeito real de 0 pT | Suporte com limite de 3 pT para o viés | Equivalência com limite de 3 pT para o viés |
+| --- | ---: | ---: | ---: | ---: |
+| Central | 36 | 40 | 68 | 76 |
+| Adverso | 124 | 136 | 240 | 264 |
+
+As duas primeiras colunas assumem viés residual zero. O limite de 3 pT é uma análise de sensibilidade, não uma propriedade medida. A base tem um único tempo de eco (36 ms), então esses números mostram como o desenho responde às premissas. Não fixam a amostra de um novo centro. Se uma fonte fisiológica gerar exatamente a assinatura neuronal prevista, os dois modelos produzem as mesmas observações. Recrutar mais gente não separa as explicações. O experimento precisa de uma medida ou contraste que diferencie as fontes, como um controle de fluxo validado.
+
+**Regra de decisão.** Para o efeito com sinal definido de antemão, expandimos os dois intervalos de confiança em cada ponta por um limite justificado de viés residual. Com os controles validados, há equivalência só se o IC de 90% expandido ficar inteiramente dentro de (−10, +10) pT. Há suporte ao componente previsto se o IC de 95% expandido ficar inteiramente acima de +10 pT, e efeito relevante no sentido oposto se ficar inteiramente abaixo de −10 pT. Nos demais casos, inclusive sem controles validados ou sem limite para o viés, o resultado é inconclusivo. A regra foi testada em simulação, não em medidas humanas com múltiplos ecos. Os logs de timing do scanner e um piloto independente com múltiplos ecos ainda são necessários para fechar o desenho e a amostra.
+
+Fonte: Picchioni, Duyn e de Zwart, [OpenNeuro ds005127, versão 2.0.3](https://doi.org/10.18112/openneuro.ds005127.v2.0.3), com atribuição sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Esta atualização traz contagens derivadas do alinhamento e novas simulações, sem redistribuir gravações.
