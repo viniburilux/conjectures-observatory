@@ -1,22 +1,27 @@
 {
  "atualizado": "2026-12-24",
  "_sync": {
-  "state_hash": "68d3c61679ba0e54",
-  "gerado_em": "2026-12-24T17:18:15Z",
+  "state_hash": "dfbdf04eca2ff34e",
+  "gerado_em": "2026-12-24T23:29:19Z",
   "fonte": "spine/state.json"
  },
  "numeros": {
   "aceites_2026": 7,
   "canais_abordados": 30,
-  "casos_vivos": 21,
+  "casos_vivos": 46,
   "conjecturas": 270,
   "premio_por_projeto_usd": 120000,
   "testes_decisivos_publicos": 6,
   "decisoes_publicas": 13,
-  "casos_executados": 17,
+  "casos_executados": 22,
   "notas_publicas_repo": 17,
   "casos_triados": 270,
-  "dossies_abordagem_pronta": 8
+  "dossies_abordagem_pronta": 8,
+  "decisoes_registradas": 33,
+  "podas_cientificas": 5,
+  "dossies_prontos": 12,
+  "respostas_substantivas": 0,
+  "propostas_conjuntas": 0
  },
  "casos": [
   {
@@ -36,11 +41,11 @@
    "link": "https://github.com/viniburilux/conjectures-observatory/blob/main/casos/144-hsp70-trans-splicing-decisive-test.md",
    "resumo_en": "The RNA exists. The question is whether it does anything. A silent edit destroys the splice point and the effect must vanish with it.",
    "resumo_pt": "O RNA existe. A pergunta é se ele faz alguma coisa. Uma edição silenciosa destrói o ponto de cola e o efeito tem que sumir junto.",
-   "status_en": "test designed",
-   "status_pt": "teste desenhado",
+   "status_en": "approaching laboratories",
+   "status_pt": "abordando laboratórios",
    "titulo_en": "RNA spliced onto distant genes",
    "titulo_pt": "RNA que cola em outro gene",
-   "status_spine": "ativo",
+   "status_spine": "aguardando-parceiro",
    "parceiro": "abordado-aguardando"
   },
   {
@@ -48,11 +53,11 @@
    "link": "https://github.com/viniburilux/conjectures-observatory/blob/main/casos/233-neuronal-field-mri-phase-sleep.md",
    "resumo_en": "In deep sleep, neuronal current may show up in MRI phase. Flow and motion mimic the signal. The test separates them.",
    "resumo_pt": "No sono profundo, a corrente dos neurônios pode aparecer na fase do MRI. Fluxo e movimento imitam o sinal. O teste separa os dois.",
-   "status_en": "real data aligned",
-   "status_pt": "dado real alinhado",
+   "status_en": "approaching laboratories",
+   "status_pt": "abordando laboratórios",
    "titulo_en": "Does the brain shift the scanner phase?",
    "titulo_pt": "O cérebro mexe na fase do exame?",
-   "status_spine": "ativo",
+   "status_spine": "aguardando-parceiro",
    "parceiro": "abordado-aguardando"
   },
   {
@@ -60,11 +65,11 @@
    "link": "https://github.com/viniburilux/conjectures-observatory/blob/main/casos/239-telomere-tipped-tdna-fungi-decisive-test.md",
    "resumo_en": "Bacterial DNA with telomere tips showing up inside root fungi. Real transfer or lab artifact? The test decides.",
    "resumo_pt": "DNA de bactéria com ponta de telômero aparecendo dentro de fungo de raiz. Transferência real ou artefato de laboratório? O teste decide.",
-   "status_en": "test designed",
-   "status_pt": "teste desenhado",
+   "status_en": "approaching laboratories",
+   "status_pt": "abordando laboratórios",
    "titulo_en": "Bacteria transforming root fungi",
    "titulo_pt": "Bactéria transforma fungo na raiz",
-   "status_spine": "ativo",
+   "status_spine": "aguardando-parceiro",
    "parceiro": "abordado-aguardando"
   },
   {
@@ -72,11 +77,11 @@
    "link": "https://github.com/viniburilux/conjectures-observatory/blob/main/casos/324-tetraneura-cassette-rna-decisive-test.md",
    "resumo_en": "The insect signal in the plant root is strong. What is missing is proof it enters the cell. That is the link the test closes.",
    "resumo_pt": "O sinal do inseto na raiz da planta é forte. Falta provar que ele entra na célula. É esse elo que o teste fecha.",
-   "status_en": "test designed",
-   "status_pt": "teste desenhado",
+   "status_en": "approaching laboratories",
+   "status_pt": "abordando laboratórios",
    "titulo_en": "Aphid RNA inside the root",
    "titulo_pt": "RNA do pulgão dentro da raiz",
-   "status_spine": "ativo",
+   "status_spine": "aguardando-parceiro",
    "parceiro": "abordado-aguardando"
   },
   {
@@ -84,11 +89,11 @@
    "link": "https://github.com/viniburilux/conjectures-observatory/blob/main/casos/25-linc03112-decisive-test.md",
    "resumo_en": "An RNA called useless may produce a conserved peptide in the brain. Before any bench, we swept all public proteomics.",
    "resumo_pt": "Um RNA dito inútil pode produzir um peptídeo conservado no cérebro. Antes de bancada, varremos a proteômica pública inteira.",
-   "status_en": "public data search done",
-   "status_pt": "busca em dado público feita",
+   "status_en": "approaching laboratories",
+   "status_pt": "abordando laboratórios",
    "titulo_en": "A hidden peptide in the brain",
    "titulo_pt": "Peptídeo escondido no cérebro",
-   "status_spine": "ativo",
+   "status_spine": "aguardando-parceiro",
    "parceiro": "abordado-aguardando"
   },
   {
@@ -105,6 +110,26 @@
   }
  ],
  "movimentos": [
+  {
+   "data": "2026-12-24",
+   "pt": "Caso 153: sinal de depleção de TA reproduzido em 35,624% das janelas e associação forte com RNA numa cultura. Falta cultura independente, é aí que parceiro entra.",
+   "en": "Case 153: TA depletion signal reproduced in 35.624% of windows with a strong RNA association in one culture. An independent culture is missing, that is where a partner enters."
+  },
+  {
+   "data": "2026-12-24",
+   "pt": "Caso 143: viés de anotação sustentado, gene 5S marcado em 13 de 120 genomas Asgard contra 3.374 de 3.984 nas outras arqueias. Campo vazio não prova ausência.",
+   "en": "Case 143: annotation bias sustained, 5S marked in 13 of 120 Asgard genomes versus 3,374 of 3,984 in other archaea. An empty field does not prove absence."
+  },
+  {
+   "data": "2026-12-24",
+   "pt": "Casos 22 e 273 decididos em dado público: lamelas não ordenam como área estimada no tubarão, e 4 de 5 alvos preferenciais em células ciliadas nos pools cocleares.",
+   "en": "Cases 22 and 273 decided on public data: lamellae do not rank like estimated area in the shark, and 4 of 5 targets preferential in hair cells in cochlear pools."
+  },
+  {
+   "data": "2026-12-24",
+   "pt": "Estado único reconciliado: 46 casos vivos, 22 com experimento computacional rodado, 30 canais abordados, 0 resposta substantiva ainda. Cada caso com destino, critério de parada e saída de oportunidade.",
+   "en": "Single state reconciled: 46 live cases, 22 with a computational experiment run, 30 channels approached, 0 substantive replies yet. Every case carries a destination, a stop criterion and an opportunity exit."
+  },
   {
    "data": "2026-12-24",
    "pt": "Triagem dos 270 completa e reconciliada: 38 já tinham rota, 20 ganharam veredito documental de proveniência e 8 dossiês novos fecharam ciclo até abordagem pronta. Exclusão de escopo não é poda científica.",
