@@ -1,20 +1,22 @@
 {
- "atualizado": "2026-12-23",
+ "atualizado": "2026-12-24",
  "_sync": {
-  "state_hash": "99ca6d3a76ce9b10",
-  "gerado_em": "2026-12-23T14:06:42Z",
+  "state_hash": "68d3c61679ba0e54",
+  "gerado_em": "2026-12-24T17:18:15Z",
   "fonte": "spine/state.json"
  },
  "numeros": {
   "aceites_2026": 7,
-  "canais_abordados": 29,
+  "canais_abordados": 30,
   "casos_vivos": 21,
   "conjecturas": 270,
   "premio_por_projeto_usd": 120000,
   "testes_decisivos_publicos": 6,
   "decisoes_publicas": 13,
   "casos_executados": 17,
-  "notas_publicas_repo": 16
+  "notas_publicas_repo": 17,
+  "casos_triados": 270,
+  "dossies_abordagem_pronta": 8
  },
  "casos": [
   {
@@ -38,8 +40,8 @@
    "status_pt": "teste desenhado",
    "titulo_en": "RNA spliced onto distant genes",
    "titulo_pt": "RNA que cola em outro gene",
-   "status_spine": "aguardando-vini",
-   "parceiro": "textos-prontos-0-enviados"
+   "status_spine": "ativo",
+   "parceiro": "abordado-aguardando"
   },
   {
    "id": 233,
@@ -50,8 +52,8 @@
    "status_pt": "dado real alinhado",
    "titulo_en": "Does the brain shift the scanner phase?",
    "titulo_pt": "O cérebro mexe na fase do exame?",
-   "status_spine": "aguardando-vini",
-   "parceiro": "textos-prontos-0-enviados"
+   "status_spine": "ativo",
+   "parceiro": "abordado-aguardando"
   },
   {
    "id": 239,
@@ -63,7 +65,7 @@
    "titulo_en": "Bacteria transforming root fungi",
    "titulo_pt": "Bactéria transforma fungo na raiz",
    "status_spine": "ativo",
-   "parceiro": "textos-prontos-0-enviados"
+   "parceiro": "abordado-aguardando"
   },
   {
    "id": 324,
@@ -75,7 +77,7 @@
    "titulo_en": "Aphid RNA inside the root",
    "titulo_pt": "RNA do pulgão dentro da raiz",
    "status_spine": "ativo",
-   "parceiro": "textos-prontos-0-enviados"
+   "parceiro": "abordado-aguardando"
   },
   {
    "id": 25,
@@ -86,8 +88,8 @@
    "status_pt": "busca em dado público feita",
    "titulo_en": "A hidden peptide in the brain",
    "titulo_pt": "Peptídeo escondido no cérebro",
-   "status_spine": "aguardando-vini",
-   "parceiro": "textos-prontos-0-enviados"
+   "status_spine": "ativo",
+   "parceiro": "abordado-aguardando"
   },
   {
    "id": 188,
@@ -103,6 +105,11 @@
   }
  ],
  "movimentos": [
+  {
+   "data": "2026-12-24",
+   "pt": "Triagem dos 270 completa e reconciliada: 38 já tinham rota, 20 ganharam veredito documental de proveniência e 8 dossiês novos fecharam ciclo até abordagem pronta. Exclusão de escopo não é poda científica.",
+   "en": "Triage of all 270 complete and reconciled: 38 already had a route, 20 gained a documentary provenance verdict and 8 new dossiers closed the cycle to a ready approach. Scope exclusion is not a scientific cut."
+  },
   {
    "data": "2026-12-23",
    "pt": "Caso 152: método publicado, lista exata das 2.785 regiões não aparece em fonte nenhuma. Sem o arquivo, ninguém reproduz o mapa. Destrava pedindo o arquivo versionado, sem bancada.",
