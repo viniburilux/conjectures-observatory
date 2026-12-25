@@ -30,6 +30,7 @@ h1{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:14px 0}
 <div class="sw"><button id="bpt" class="on" onclick="setL('pt')">PT</button><button id="ben" onclick="setL('en')">EN</button></div></div></nav>
 <header><div class="wrap"><div class="num">153</div>
 <h1><span lang="pt">Por que somem duas letras do DNA dessa alga?</span><span lang="en">Why do two letters vanish from this alga DNA?</span></h1>
+<p class="mut"><span lang="pt">Vini Buri · fotografia pública de 25 de dezembro de 2026</span><span lang="en">Vini Buri · public snapshot dated 25 December 2026</span></p>
 <p class="lead"><span lang="pt">Numa alga microscópica com carapaça de vidro, o par de letras T e A some de trechos do DNA mais do que o esperado. Alguém ou alguma coisa está apagando esse par.</span><span lang="en">In a microscopic alga with a glass shell, the letter pair T and A vanishes from DNA stretches more than expected. Someone or something is erasing that pair.</span></p>
 <div class="chips"><span class="chip"><b><span lang="pt">pronto para bancada</span><span lang="en">ready for the bench</span></b></span>
 <span class="chip"><span lang="pt">já testamos no computador</span><span lang="en">already tested on the computer</span></span>
@@ -47,8 +48,8 @@ h1{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:14px 0}
 <p><a class="btn" href="https://github.com/viniburilux/conjectures-observatory/blob/main/reanalises/rodada-2026-12-24-noite.md"><span lang="pt">Evidência pública no repositório</span><span lang="en">Public evidence in the repository</span></a><a class="btn ghost" href="https://conjectures.claude.com/genome-gazing/153"><span lang="pt">Hipótese original na Anthropic</span><span lang="en">Original hypothesis at Anthropic</span></a>
 <a class="btn ghost" href="mailto:viniburilux@gmail.com?subject=Conjectures%20Observatory%3A%20case%20153"><span lang="pt">Falar sobre este caso</span><span lang="en">Talk about this case</span></a></p></div>
 </div>
-<div class="pager"><a href="152.html">← Caso 152</a><a href="163.html">Caso 163 →</a></div>
+<div class="pager"><a href="152.html">← <span lang="pt">Caso</span><span lang="en">Case</span> 152</a><a href="163.html"><span lang="pt">Caso</span><span lang="en">Case</span> 163 →</a></div>
 </main>
-<script>function setL(l){document.documentElement.dataset.l=l;document.documentElement.lang=l==='pt'?'pt-BR':'en';document.getElementById('bpt').classList.toggle('on',l==='pt');document.getElementById('ben').classList.toggle('on',l==='en');}
+<script>function setL(l){document.documentElement.dataset.l=l;document.querySelectorAll('.pager a').forEach(function(a){a.href=a.pathname.split('/').pop()+(l==='en'?'?lang=en':'');});document.documentElement.lang=l==='pt'?'pt-BR':'en';document.getElementById('bpt').classList.toggle('on',l==='pt');document.getElementById('ben').classList.toggle('on',l==='en');}
 if(new URLSearchParams(location.search).get('lang')==='en')setL('en');</script>
 </body></html>

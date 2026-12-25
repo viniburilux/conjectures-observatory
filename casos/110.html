@@ -30,6 +30,7 @@ h1{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:14px 0}
 <div class="sw"><button id="bpt" class="on" onclick="setL('pt')">PT</button><button id="ben" onclick="setL('en')">EN</button></div></div></nav>
 <header><div class="wrap"><div class="num">110</div>
 <h1><span lang="pt">A bactéria copia a mensagem de volta para o DNA?</span><span lang="en">Does the bacterium copy the message back into DNA?</span></h1>
+<p class="mut"><span lang="pt">Vini Buri · fotografia pública de 25 de dezembro de 2026</span><span lang="en">Vini Buri · public snapshot dated 25 December 2026</span></p>
 <p class="lead"><span lang="pt">Bactérias do grupo Clostridia, comuns no intestino e no solo, podem copiar uma mensagem de volta para dentro do DNA. Seria colar uma fotocópia no livro original.</span><span lang="en">Bacteria in the Clostridia group, common in gut and soil, may copy a message back into the DNA. It would be pasting a photocopy into the original book.</span></p>
 <div class="chips"><span class="chip"><b><span lang="pt">investigando agora</span><span lang="en">investigating now</span></b></span>
 <span class="chip"><span lang="pt">ainda sem teste no computador</span><span lang="en">no computer test yet</span></span>
@@ -44,11 +45,11 @@ h1{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:14px 0}
 <p><span lang="pt">Obter as sequências guardadas para o teste cego e só então rodar a conferência.</span><span lang="en">Obtain the sequences kept for the blind test and only then run the check.</span></p></div>
 <div class="box wide"><h2><span lang="pt">Quem pode destravar</span><span lang="en">Who can unlock it</span></h2>
 <p><span lang="pt">Um parceiro com dados dessas bactérias e das suas mensagens.</span><span lang="en">A partner with data on these bacteria and their messages.</span></p>
-<p><a class="btn ghost" href="https://conjectures.claude.com/genome-gazing/110"><span lang="pt">Hipótese original na Anthropic</span><span lang="en">Original hypothesis at Anthropic</span></a>
+<p><p class="mut"><span lang="pt">Ainda sem evidência pública clicável nesta fotografia. O limite e o próximo passo acima são o registro público atual.</span><span lang="en">No clickable public evidence yet in this snapshot. The limit and next step above are the current public record.</span></p><a class="btn ghost" href="https://conjectures.claude.com/genome-gazing/110"><span lang="pt">Hipótese original na Anthropic</span><span lang="en">Original hypothesis at Anthropic</span></a>
 <a class="btn ghost" href="mailto:viniburilux@gmail.com?subject=Conjectures%20Observatory%3A%20case%20110"><span lang="pt">Falar sobre este caso</span><span lang="en">Talk about this case</span></a></p></div>
 </div>
-<div class="pager"><a href="109.html">← Caso 109</a><a href="112.html">Caso 112 →</a></div>
+<div class="pager"><a href="109.html">← <span lang="pt">Caso</span><span lang="en">Case</span> 109</a><a href="112.html"><span lang="pt">Caso</span><span lang="en">Case</span> 112 →</a></div>
 </main>
-<script>function setL(l){document.documentElement.dataset.l=l;document.documentElement.lang=l==='pt'?'pt-BR':'en';document.getElementById('bpt').classList.toggle('on',l==='pt');document.getElementById('ben').classList.toggle('on',l==='en');}
+<script>function setL(l){document.documentElement.dataset.l=l;document.querySelectorAll('.pager a').forEach(function(a){a.href=a.pathname.split('/').pop()+(l==='en'?'?lang=en':'');});document.documentElement.lang=l==='pt'?'pt-BR':'en';document.getElementById('bpt').classList.toggle('on',l==='pt');document.getElementById('ben').classList.toggle('on',l==='en');}
 if(new URLSearchParams(location.search).get('lang')==='en')setL('en');</script>
 </body></html>

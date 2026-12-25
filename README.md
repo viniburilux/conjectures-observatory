@@ -1,15 +1,19 @@
 # Conjectures Observatory
 
-Independent public verification of Anthropic's Claude Conjectures catalogue: negative triage against existing public data, named rival explanations, reproducible reanalysis, decisive-test designs for survivors, and documented corrections when our own reading fails.
+**We investigate what science claims, what the data supports, and what we can still discover.**
 
-**Case weak does not go to a laboratory.** That is the product: earlier, cheaper decisions before bench money is spent.
+The 270 Anthropic Claude Conjectures are the test field for a larger scientific investigation capability: examine claims, audit data provenance, test rival explanations, reduce uncertainty, reformulate questions and identify which paths deserve to advance.
+
+**A weak case does not go to a laboratory. I verify before the bench.** That is the hook, not the whole work: the Observatory also finds new evidence, exposes problems in the data, records informative negatives and designs decisive experiments.
 
 ## Auditability first
 
 - [tabela-270.csv](tabela-270.csv): all 270 catalogue IDs, one row each, with coverage, Observatory destination, work route, whether a computational experiment ran, channels approached and links. Explained in [tabela-270.md](tabela-270.md).
-- Coverage is not a scientific verdict for every ID. Of the 270, 38 already had a route or prior work, 20 gained a documentary provenance or literature verdict, and 203 still have no scientific verdict. Scope exclusion in one documentary pass is not pruning, null or refutation.
-- [dados.json](dados.json) is the single source for aggregate numbers used by the narrative page, the institutional page and this README. Current aggregates: 46 live cases, 22 with a computational experiment run, 33 recorded decisions, 5 scientific prunings, 30 laboratory or institution channels approached, 0 substantive replies and 0 joint proposals so far.
-- [casos-vivos.md](casos-vivos.md): one card per live case, destination, next executable step and partner capability required.
+- Coverage is not a scientific verdict for every ID. The coverage partition is 38 route or prior work + 17 provenance + 3 literature + 166 outside the scope of one documentary pass + 46 scope review = 270. Separately, 67 cases have some documented work and 203 still have no scientific verdict. Scope exclusion is not pruning, null or refutation.
+- [dados.json](dados.json) is the single source for aggregate numbers used by the narrative page, the institutional page and this README. Public snapshot dated 25 December 2026: 46 public cases, 22 of those 46 with a recorded computational experiment, 30 experiments marked across the full 270 table including eight dossiers outside the snapshot, 30 laboratory or institution channels approached, 0 substantive replies and 0 joint proposals so far. The public layer is an editorial snapshot, not a real-time mirror of private work.
+- [casos-vivos.md](casos-vivos.md): one card per public snapshot case, destination, next executable step and partner capability required.
+- [reanalises/dossies-laterais-2026-12-24.md](reanalises/dossies-laterais-2026-12-24.md): eight investigated dossiers beyond the 46-case snapshot.
+- Case 233 preprint: https://doi.org/10.5281/zenodo.25621465
 - [o-que-erramos.md](o-que-erramos.md): public corrections, including 188 and 233.
 - [LICENSE](LICENSE) and [CITATION.cff](CITATION.cff): reuse and citation terms.
 

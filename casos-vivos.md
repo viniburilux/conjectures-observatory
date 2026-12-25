@@ -44,7 +44,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 - Destino: proxima-etapa-experimental. Estado: aguardando-parceiro.
 - Experimento computacional rodado: sim.
 - Canais abordados: 4. Respostas substantivas: 0. Propostas conjuntas: 0.
-- Próximo passo: Aguardar resposta sem reenviar. Ao responder: capacidade, liderança institucional, função/remuneração/autoria/dados do Vini antes de proposta.
+- Próximo passo: Aguardar resposta dos laboratórios abordados. Ao responder: capacidade, liderança institucional, função/remuneração/autoria/dados do Vini antes de proposta.
 - Capacidade necessária: laboratório com capacidade e liderança institucional. Saída: colaboracao-financiada.
 - Evidência pública: [casos/25-linc03112-decisive-test.md](casos/25-linc03112-decisive-test.md)
 - Catálogo: https://conjectures.claude.com/genome-gazing/25
@@ -196,7 +196,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 - Destino: proxima-etapa-experimental. Estado: aguardando-parceiro.
 - Experimento computacional rodado: sim.
 - Canais abordados: 2. Respostas substantivas: 0. Propostas conjuntas: 0.
-- Próximo passo: Aguardar resposta sem reenviar. Ao responder: capacidade, liderança institucional, função/remuneração/autoria/dados do Vini antes de proposta.
+- Próximo passo: Aguardar resposta dos laboratórios abordados. Ao responder: capacidade, liderança institucional, função/remuneração/autoria/dados do Vini antes de proposta.
 - Capacidade necessária: laboratório com capacidade e liderança institucional. Saída: colaboracao-financiada.
 - Evidência pública: [casos/144-hsp70-trans-splicing-decisive-test.md](casos/144-hsp70-trans-splicing-decisive-test.md)
 - Catálogo: https://conjectures.claude.com/genome-gazing/144
@@ -293,7 +293,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 - Destino: proxima-etapa-experimental. Estado: aguardando-parceiro.
 - Experimento computacional rodado: sim.
 - Canais abordados: 10. Respostas substantivas: 0. Propostas conjuntas: 0.
-- Próximo passo: Aguardar resposta sem reenviar. Ao responder: capacidade, liderança institucional, função/remuneração/autoria/dados do Vini antes de proposta.
+- Próximo passo: Aguardar resposta dos laboratórios abordados. Ao responder: capacidade, liderança institucional, função/remuneração/autoria/dados do Vini antes de proposta.
 - Capacidade necessária: laboratório com capacidade e liderança institucional. Saída: colaboracao-financiada.
 - Evidência pública: [casos/233-neuronal-field-mri-phase-sleep.md](casos/233-neuronal-field-mri-phase-sleep.md)
 - Catálogo: https://conjectures.claude.com/genome-gazing/233
@@ -313,7 +313,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 - Destino: proxima-etapa-experimental. Estado: aguardando-parceiro.
 - Experimento computacional rodado: sim.
 - Canais abordados: 3. Respostas substantivas: 0. Propostas conjuntas: 0.
-- Próximo passo: Aguardar resposta sem reenviar. Ao responder: capacidade, liderança institucional, função/remuneração/autoria/dados do Vini antes de proposta.
+- Próximo passo: Aguardar resposta dos laboratórios abordados. Ao responder: capacidade, liderança institucional, função/remuneração/autoria/dados do Vini antes de proposta.
 - Capacidade necessária: laboratório com capacidade e liderança institucional. Saída: colaboracao-financiada.
 - Evidência pública: [casos/239-telomere-tipped-tdna-fungi-decisive-test.md](casos/239-telomere-tipped-tdna-fungi-decisive-test.md)
 - Catálogo: https://conjectures.claude.com/genome-gazing/239
@@ -351,7 +351,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 - Destino: proxima-etapa-experimental. Estado: aguardando-parceiro.
 - Experimento computacional rodado: sim.
 - Canais abordados: 8. Respostas substantivas: 0. Propostas conjuntas: 0.
-- Próximo passo: Aguardar resposta sem reenviar. Ao responder: capacidade, liderança institucional, função/remuneração/autoria/dados do Vini antes de proposta.
+- Próximo passo: Aguardar resposta dos laboratórios abordados. Ao responder: capacidade, liderança institucional, função/remuneração/autoria/dados do Vini antes de proposta.
 - Capacidade necessária: laboratório com capacidade e liderança institucional. Saída: colaboracao-financiada.
 - Evidência pública: [casos/281-sarcalumenin-decisive-test.md](casos/281-sarcalumenin-decisive-test.md)
 - Catálogo: https://conjectures.claude.com/genome-gazing/281
@@ -435,7 +435,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 - Destino: proxima-etapa-experimental. Estado: aguardando-parceiro.
 - Experimento computacional rodado: sim.
 - Canais abordados: 3. Respostas substantivas: 0. Propostas conjuntas: 0.
-- Próximo passo: Aguardar resposta sem reenviar. Ao responder: capacidade, liderança institucional, função/remuneração/autoria/dados do Vini antes de proposta.
+- Próximo passo: Aguardar resposta dos laboratórios abordados. Ao responder: capacidade, liderança institucional, função/remuneração/autoria/dados do Vini antes de proposta.
 - Capacidade necessária: laboratório com capacidade e liderança institucional. Saída: colaboracao-financiada.
 - Evidência pública: [casos/324-tetraneura-cassette-rna-decisive-test.md](casos/324-tetraneura-cassette-rna-decisive-test.md)
 - Catálogo: https://conjectures.claude.com/genome-gazing/324

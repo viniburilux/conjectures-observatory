@@ -30,6 +30,7 @@ h1{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:14px 0}
 <div class="sw"><button id="bpt" class="on" onclick="setL('pt')">PT</button><button id="ben" onclick="setL('en')">EN</button></div></div></nav>
 <header><div class="wrap"><div class="num">297</div>
 <h1><span lang="pt">O caranguejo-ferradura cola mensagens?</span><span lang="en">Does the horseshoe crab splice messages?</span></h1>
+<p class="mut"><span lang="pt">Vini Buri · fotografia pública de 25 de dezembro de 2026</span><span lang="en">Vini Buri · public snapshot dated 25 December 2026</span></p>
 <p class="lead"><span lang="pt">No caranguejo-ferradura, bicho mais velho que os dinossauros, mensagens genéticas lidas direto pareciam coladas de um jeito incomum.</span><span lang="en">In the horseshoe crab, an animal older than the dinosaurs, genetic messages read directly looked spliced in an unusual way.</span></p>
 <div class="chips"><span class="chip"><b><span lang="pt">travado num dado que falta</span><span lang="en">stuck on a missing piece</span></b></span>
 <span class="chip"><span lang="pt">ainda sem teste no computador</span><span lang="en">no computer test yet</span></span>
@@ -44,11 +45,11 @@ h1{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:14px 0}
 <p><span lang="pt">Não repetir a corrida. Reabrir só com a lista por leitura e por doador, e manter o mecanismo separado até ter DNA do mesmo doador.</span><span lang="en">Do not repeat the run. Reopen only with the list per read and per donor, and keep the mechanism separate until DNA from the same donor exists.</span></p></div>
 <div class="box wide"><h2><span lang="pt">Quem pode destravar</span><span lang="en">Who can unlock it</span></h2>
 <p><span lang="pt">Quem depositou as leituras do caranguejo-ferradura.</span><span lang="en">Whoever deposited the horseshoe crab reads.</span></p>
-<p><a class="btn ghost" href="https://conjectures.claude.com/genome-gazing/297"><span lang="pt">Hipótese original na Anthropic</span><span lang="en">Original hypothesis at Anthropic</span></a>
+<p><p class="mut"><span lang="pt">Ainda sem evidência pública clicável nesta fotografia. O limite e o próximo passo acima são o registro público atual.</span><span lang="en">No clickable public evidence yet in this snapshot. The limit and next step above are the current public record.</span></p><a class="btn ghost" href="https://conjectures.claude.com/genome-gazing/297"><span lang="pt">Hipótese original na Anthropic</span><span lang="en">Original hypothesis at Anthropic</span></a>
 <a class="btn ghost" href="mailto:viniburilux@gmail.com?subject=Conjectures%20Observatory%3A%20case%20297"><span lang="pt">Falar sobre este caso</span><span lang="en">Talk about this case</span></a></p></div>
 </div>
-<div class="pager"><a href="296.html">← Caso 296</a><a href="305.html">Caso 305 →</a></div>
+<div class="pager"><a href="296.html">← <span lang="pt">Caso</span><span lang="en">Case</span> 296</a><a href="305.html"><span lang="pt">Caso</span><span lang="en">Case</span> 305 →</a></div>
 </main>
-<script>function setL(l){document.documentElement.dataset.l=l;document.documentElement.lang=l==='pt'?'pt-BR':'en';document.getElementById('bpt').classList.toggle('on',l==='pt');document.getElementById('ben').classList.toggle('on',l==='en');}
+<script>function setL(l){document.documentElement.dataset.l=l;document.querySelectorAll('.pager a').forEach(function(a){a.href=a.pathname.split('/').pop()+(l==='en'?'?lang=en':'');});document.documentElement.lang=l==='pt'?'pt-BR':'en';document.getElementById('bpt').classList.toggle('on',l==='pt');document.getElementById('ben').classList.toggle('on',l==='en');}
 if(new URLSearchParams(location.search).get('lang')==='en')setL('en');</script>
 </body></html>

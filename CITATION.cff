@@ -8,6 +8,11 @@ authors:
 repository-code: "https://github.com/viniburilux/conjectures-observatory"
 url: "https://viniburilux.github.io/conjectures-observatory/"
 license: "CC-BY-4.0"
+# Documentation and data: CC BY 4.0. Code: MIT. See LICENSE.
+references:
+  - type: article
+    title: "Case 233 preprint"
+    doi: "10.5281/zenodo.25621465"
 version: "2026-12-25"
 date-released: "2026-12-25"
 keywords:

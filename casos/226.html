@@ -30,6 +30,7 @@ h1{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:14px 0}
 <div class="sw"><button id="bpt" class="on" onclick="setL('pt')">PT</button><button id="ben" onclick="setL('en')">EN</button></div></div></nav>
 <header><div class="wrap"><div class="num">226</div>
 <h1><span lang="pt">A esponja repete sempre a mesma cauda?</span><span lang="en">Does the sponge always repeat the same tail?</span></h1>
+<p class="mut"><span lang="pt">Vini Buri · fotografia pública de 25 de dezembro de 2026</span><span lang="en">Vini Buri · public snapshot dated 25 December 2026</span></p>
 <p class="lead"><span lang="pt">Numa esponja calcária, o fim das mensagens genéticas parecia sempre igual. Constância de verdade ou o mesmo animal contado várias vezes?</span><span lang="en">In a calcareous sponge, the end of the genetic messages always looked the same. Real constancy or the same animal counted many times?</span></p>
 <div class="chips"><span class="chip"><b><span lang="pt">travado num dado que falta</span><span lang="en">stuck on a missing piece</span></b></span>
 <span class="chip"><span lang="pt">ainda sem teste no computador</span><span lang="en">no computer test yet</span></span>
@@ -44,11 +45,11 @@ h1{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:14px 0}
 <p><span lang="pt">Esperar a tabela dos depositantes ligando corrida e animal, ou uma coleta nova confirmada. Contato só com autorização explícita.</span><span lang="en">Wait for the depositors table linking run and animal, or a confirmed new collection. Contact only with explicit authorization.</span></p></div>
 <div class="box wide"><h2><span lang="pt">Quem pode destravar</span><span lang="en">Who can unlock it</span></h2>
 <p><span lang="pt">Quem depositou os dados da esponja.</span><span lang="en">Whoever deposited the sponge data.</span></p>
-<p><a class="btn ghost" href="https://conjectures.claude.com/genome-gazing/226"><span lang="pt">Hipótese original na Anthropic</span><span lang="en">Original hypothesis at Anthropic</span></a>
+<p><p class="mut"><span lang="pt">Ainda sem evidência pública clicável nesta fotografia. O limite e o próximo passo acima são o registro público atual.</span><span lang="en">No clickable public evidence yet in this snapshot. The limit and next step above are the current public record.</span></p><a class="btn ghost" href="https://conjectures.claude.com/genome-gazing/226"><span lang="pt">Hipótese original na Anthropic</span><span lang="en">Original hypothesis at Anthropic</span></a>
 <a class="btn ghost" href="mailto:viniburilux@gmail.com?subject=Conjectures%20Observatory%3A%20case%20226"><span lang="pt">Falar sobre este caso</span><span lang="en">Talk about this case</span></a></p></div>
 </div>
-<div class="pager"><a href="219.html">← Caso 219</a><a href="232.html">Caso 232 →</a></div>
+<div class="pager"><a href="219.html">← <span lang="pt">Caso</span><span lang="en">Case</span> 219</a><a href="232.html"><span lang="pt">Caso</span><span lang="en">Case</span> 232 →</a></div>
 </main>
-<script>function setL(l){document.documentElement.dataset.l=l;document.documentElement.lang=l==='pt'?'pt-BR':'en';document.getElementById('bpt').classList.toggle('on',l==='pt');document.getElementById('ben').classList.toggle('on',l==='en');}
+<script>function setL(l){document.documentElement.dataset.l=l;document.querySelectorAll('.pager a').forEach(function(a){a.href=a.pathname.split('/').pop()+(l==='en'?'?lang=en':'');});document.documentElement.lang=l==='pt'?'pt-BR':'en';document.getElementById('bpt').classList.toggle('on',l==='pt');document.getElementById('ben').classList.toggle('on',l==='en');}
 if(new URLSearchParams(location.search).get('lang')==='en')setL('en');</script>
 </body></html>

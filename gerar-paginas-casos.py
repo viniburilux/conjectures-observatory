@@ -42,10 +42,10 @@ def e(s): return html.escape(str(s))
 for i,c in enumerate(cases):
     prev=cases[i-1] if i>0 else None; nxt=cases[i+1] if i+1<len(cases) else None
     dpt,den=DEST.get(c['destino'],(c['destino'],c['destino']))
-    evlink=''
+    evlink='<p class="mut"><span lang="pt">Ainda sem evidência pública clicável nesta fotografia. O limite e o próximo passo acima são o registro público atual.</span><span lang="en">No clickable public evidence yet in this snapshot. The limit and next step above are the current public record.</span></p>'
     if c['evidencia']:
         href=c['evidencia'] if c['evidencia'].startswith('http') else 'https://github.com/viniburilux/conjectures-observatory/blob/main/'+c['evidencia']
-        evlink=f'<a class="btn" href="{e(href)}"><span lang="pt">Evidência pública no repositório</span><span lang="en">Public evidence in the repository</span></a>'
+        evlink=f'<a class="btn" href="{e(href)}"><span lang="pt">Evidência pública no repositório</span><span lang="en">Public evidence in the repository</span></a>' + ('<a class="btn gold" href="https://doi.org/10.5281/zenodo.25621465"><span lang="pt">Preprint com DOI</span><span lang="en">Preprint with DOI</span></a>' if c['id']==233 else '') + ('<a class="btn ghost" href="https://github.com/viniburilux/conjectures-observatory/blob/main/reanalises/273-coorte-idosa.md"><span lang="pt">Evidência da coorte idosa</span><span lang="en">Aged cohort evidence</span></a>' if c['id']==273 else '') + ('<a class="btn ghost" href="https://github.com/viniburilux/conjectures-observatory/blob/main/reanalises/296-pontas-cromossomos.md"><span lang="pt">Nota do resultado nulo</span><span lang="en">Null result note</span></a>' if c['id']==296 else '')
     resumo=c['gancho_pt'] or c['resumo_pt'] or c['proximo']
     page=f'''<!doctype html><html lang="pt-BR" data-l="pt"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -79,6 +79,7 @@ h1{{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:14px 0}}
 <div class="sw"><button id="bpt" class="on" onclick="setL('pt')">PT</button><button id="ben" onclick="setL('en')">EN</button></div></div></nav>
 <header><div class="wrap"><div class="num">{c['id']}</div>
 <h1><span lang="pt">{e(c['titulo_pt'])}</span><span lang="en">{e(c['titulo_en'])}</span></h1>
+<p class="mut"><span lang="pt">Vini Buri · fotografia pública de 25 de dezembro de 2026</span><span lang="en">Vini Buri · public snapshot dated 25 December 2026</span></p>
 <p class="lead"><span lang="pt">{e(resumo)}</span><span lang="en">{e(c['gancho_en'] or c['resumo_en'] or resumo)}</span></p>
 <div class="chips"><span class="chip"><b><span lang="pt">{e(dpt)}</span><span lang="en">{e(den)}</span></b></span>
 <span class="chip"><span lang="pt">{'já testamos no computador' if c['computacao']=='sim' else 'ainda sem teste no computador'}</span><span lang="en">{'already tested on the computer' if c['computacao']=='sim' else 'no computer test yet'}</span></span>
@@ -96,9 +97,9 @@ h1{{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:14px 0}}
 <p>{evlink}<a class="btn ghost" href="{e(c['catalogo'])}"><span lang="pt">Hipótese original na Anthropic</span><span lang="en">Original hypothesis at Anthropic</span></a>
 <a class="btn ghost" href="mailto:viniburilux@gmail.com?subject=Conjectures%20Observatory%3A%20case%20{c['id']}"><span lang="pt">Falar sobre este caso</span><span lang="en">Talk about this case</span></a></p></div>
 </div>
-<div class="pager">{f'<a href="{prev["id"]}.html">← Caso {prev["id"]}</a>' if prev else '<span></span>'}{f'<a href="{nxt["id"]}.html">Caso {nxt["id"]} →</a>' if nxt else ''}</div>
+<div class="pager">{f'<a href="{prev["id"]}.html">← <span lang="pt">Caso</span><span lang="en">Case</span> {prev["id"]}</a>' if prev else '<span></span>'}{f'<a href="{nxt["id"]}.html"><span lang="pt">Caso</span><span lang="en">Case</span> {nxt["id"]} →</a>' if nxt else ''}</div>
 </main>
-<script>function setL(l){{document.documentElement.dataset.l=l;document.documentElement.lang=l==='pt'?'pt-BR':'en';document.getElementById('bpt').classList.toggle('on',l==='pt');document.getElementById('ben').classList.toggle('on',l==='en');}}
+<script>function setL(l){{document.documentElement.dataset.l=l;document.querySelectorAll('.pager a').forEach(function(a){{a.href=a.pathname.split('/').pop()+(l==='en'?'?lang=en':'');}});document.documentElement.lang=l==='pt'?'pt-BR':'en';document.getElementById('bpt').classList.toggle('on',l==='pt');document.getElementById('ben').classList.toggle('on',l==='en');}}
 if(new URLSearchParams(location.search).get('lang')==='en')setL('en');</script>
 </body></html>'''
     (root/"casos"/f"{c['id']}.html").write_text(page)

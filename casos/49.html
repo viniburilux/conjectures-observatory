@@ -30,6 +30,7 @@ h1{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:14px 0}
 <div class="sw"><button id="bpt" class="on" onclick="setL('pt')">PT</button><button id="ben" onclick="setL('en')">EN</button></div></div></nav>
 <header><div class="wrap"><div class="num">49</div>
 <h1><span lang="pt">A mariposa tem um cromossomo extra de verdade?</span><span lang="en">Does the moth really have an extra chromosome?</span></h1>
+<p class="mut"><span lang="pt">Vini Buri · fotografia pública de 25 de dezembro de 2026</span><span lang="en">Vini Buri · public snapshot dated 25 December 2026</span></p>
 <p class="lead"><span lang="pt">Uma mariposa chamada Eilema pode carregar um cromossomo extra, apelidado de B1. A dúvida é se esse extra existe como peça física ou se é só contagem confusa.</span><span lang="en">A moth called Eilema may carry an extra chromosome nicknamed B1. The doubt is whether this extra exists as a physical piece or is just confusing counting.</span></p>
 <div class="chips"><span class="chip"><b><span lang="pt">travado num dado que falta</span><span lang="en">stuck on a missing piece</span></b></span>
 <span class="chip"><span lang="pt">ainda sem teste no computador</span><span lang="en">no computer test yet</span></span>
@@ -44,11 +45,11 @@ h1{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:14px 0}
 <p><span lang="pt">Reabrir só com espécime rastreável onde dê para contar e localizar o B1 no mesmo animal.</span><span lang="en">Reopen only with a traceable specimen where B1 can be counted and located in the same animal.</span></p></div>
 <div class="box wide"><h2><span lang="pt">Quem pode destravar</span><span lang="en">Who can unlock it</span></h2>
 <p><span lang="pt">Quem depositou o dado ou guarda a coleção dessas mariposas.</span><span lang="en">Whoever deposited the data or keeps the collection of these moths.</span></p>
-<p><a class="btn ghost" href="https://conjectures.claude.com/genome-gazing/49"><span lang="pt">Hipótese original na Anthropic</span><span lang="en">Original hypothesis at Anthropic</span></a>
+<p><p class="mut"><span lang="pt">Ainda sem evidência pública clicável nesta fotografia. O limite e o próximo passo acima são o registro público atual.</span><span lang="en">No clickable public evidence yet in this snapshot. The limit and next step above are the current public record.</span></p><a class="btn ghost" href="https://conjectures.claude.com/genome-gazing/49"><span lang="pt">Hipótese original na Anthropic</span><span lang="en">Original hypothesis at Anthropic</span></a>
 <a class="btn ghost" href="mailto:viniburilux@gmail.com?subject=Conjectures%20Observatory%3A%20case%2049"><span lang="pt">Falar sobre este caso</span><span lang="en">Talk about this case</span></a></p></div>
 </div>
-<div class="pager"><a href="36.html">← Caso 36</a><a href="75.html">Caso 75 →</a></div>
+<div class="pager"><a href="36.html">← <span lang="pt">Caso</span><span lang="en">Case</span> 36</a><a href="75.html"><span lang="pt">Caso</span><span lang="en">Case</span> 75 →</a></div>
 </main>
-<script>function setL(l){document.documentElement.dataset.l=l;document.documentElement.lang=l==='pt'?'pt-BR':'en';document.getElementById('bpt').classList.toggle('on',l==='pt');document.getElementById('ben').classList.toggle('on',l==='en');}
+<script>function setL(l){document.documentElement.dataset.l=l;document.querySelectorAll('.pager a').forEach(function(a){a.href=a.pathname.split('/').pop()+(l==='en'?'?lang=en':'');});document.documentElement.lang=l==='pt'?'pt-BR':'en';document.getElementById('bpt').classList.toggle('on',l==='pt');document.getElementById('ben').classList.toggle('on',l==='en');}
 if(new URLSearchParams(location.search).get('lang')==='en')setL('en');</script>
 </body></html>

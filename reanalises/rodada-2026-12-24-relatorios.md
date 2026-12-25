@@ -68,7 +68,7 @@ Agregado por estágio: taquizoíto curto 0/4963 (0,000), longo 150–300
 
 ## 101 etapa 2 — busca do braço positivo fora do ENA + scan do único candidato (2026-12-24)
 
-Nada enviado a parceiro. Sem push/spine. Pré-registro:
+Nada enviado a parceiro. Pré-registro:
 `PRE-REGISTRO-etapa2-braco-positivo.md` (+ emenda de triagem). Busca registrada:
 `results/etapa2-busca-registrada.json`. Scan: `scan_etapa2.py` →
 `results/etapa2-scan-braco-positivo.json`
@@ -226,7 +226,7 @@ continua sendo deleção + complementação + PRM desenhado na onda anterior.
 
 ## 163 etapa 2 — retry MassIVE + datasets da página no PRIDE (2026-12-24)
 
-Nada enviado a parceiro. Sem push/spine. Pré-registro:
+Nada enviado a parceiro. Pré-registro:
 `PRE-REGISTRO-etapa2-massive.md` (+ emenda de rota). Inventário e alvos:
 `results/etapa2-inventario-e-proteoformas.json`. Código: `etapa2_massive_pride.py`.
 
@@ -460,7 +460,7 @@ só aperta o detector.
 
 ## 26 etapa 2 — conjuntos WT-exclusivos, 6M reads, painel por lab (2026-12-24)
 
-Nada enviado a parceiro. Sem push/spine. Pré-registro: `PRE-REGISTRO-etapa2.md`
+Nada enviado a parceiro. Pré-registro: `PRE-REGISTRO-etapa2.md`
 (+ emenda técnica de fita). Código: `analise_26_etapa2.py`. Resultados:
 `results/etapa2-results.json`
 (sha256 43ec7de3f810f5e43aff7ee5a60cc60b964786e04e5b9ad643a576369d84e27e),
@@ -594,7 +594,7 @@ recall motivo 1269/2000 (63,5%), deleção controle classificada motivo
 
 ## 322 etapa 2 — held-out MITD1 fora do SRP278535: busca registrada + execução (2026-12-24)
 
-Nada enviado a parceiro. Sem push/spine. Pré-registro:
+Nada enviado a parceiro. Pré-registro:
 `PRE-REGISTRO-etapa2-heldout.md` (+ triagem). Busca: `results/etapa2-busca-registrada.json`.
 Execução: `executar_etapa2.py` (detector congelado da etapa 0) →
 `results/etapa2-contagem.json` (sha256 305ef0c83eea448e7bc09247b61cb29f7b74e282ea84fce83a234efef7a1b1ba)

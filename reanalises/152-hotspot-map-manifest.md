@@ -1,15 +1,20 @@
-# Conjecture 152: The published method does not identify the exact hotspot intervals
+# Caso 152 — nota pública de evidência e limite
 
-[English](#english) · [Português](#português)
+Fotografia editorial de 25 de dezembro de 2026. Esta nota registra o que a investigação pública sustenta e o que ainda não sustenta. Não é pacote de reprodução e não apresenta como público material que continua fora deste repositório.
 
-## English
+## Pergunta
+Trechinhos de três ou quatro letras do DNA, vindos da mãe, aparecem repetidos e podem se concentrar nos pontos quentes onde o DNA mais muda. Seria um mapa de onde a herança mais tropeça.
 
-[Conjecture 152](https://conjectures.claude.com/animals-and-humans/152) describes a GRCh38 map built from gnomAD genomes v4.1.1. It reports 2,785 regions covering 6.65 Mb after overlapping windows were merged. The page describes how it selected windows but does not link the final interval list. In the [versioned independent reanalysis](https://github.com/kamenlevi/claude-conjecture-152/commit/a27f3e80668262f3ef9415b192ea0a506a25e29e), the scored sites are points, not the start and end coordinates of the original regions. The [archive record](https://zenodo.org/records/25447359/export/json) identifies a ZIP of that reanalysis; we could not verify its internal file listing.
+## O que já sabemos
+O teste no computador rodou, mas falta o manifesto original dos intervalos e parâmetros, com a versão dos arquivos fixada. Sem isso, confrontar com os mapas reais fica inseguro.
 
-The sources we checked do not establish which positions fall inside the exact original map. This does not show that the interval list does not exist. A versioned interval file with its genome build and coordinate convention would make that comparison possible. We did not recount variants or test the parent-of-origin result.
+## Explicação rival
+Um mapa de pontos quentes desalinhado, ou uma janela de consulta que falhou, pode parecer concentração onde não há.
 
-## Português
+## Consequência e próximo passo
+Obter o manifesto original, fixar a versão dos arquivos e auditar se cada janela foi consultada com sucesso.
 
-A [Conjectura 152](https://conjectures.claude.com/animals-and-humans/152) descreve um mapa em GRCh38 construído com o gnomAD genomes v4.1.1. O relato registra 2.785 regiões, somando 6,65 Mb depois da união das janelas sobrepostas. A página descreve a seleção das janelas, mas não aponta para a lista final de intervalos. Na [versão consultada da reanálise independente](https://github.com/kamenlevi/claude-conjecture-152/commit/a27f3e80668262f3ef9415b192ea0a506a25e29e), as tabelas com escores registram posições pontuais, não o início e o fim das regiões originais. O [registro do depósito](https://zenodo.org/records/25447359/export/json) identifica um ZIP dessa reanálise; não foi possível verificar sua lista interna de arquivos.
+## Quem pode destravar
+Quem guarda o manifesto original dos mapas e dos intervalos.
 
-As fontes consultadas não permitem estabelecer quais posições caem no mapa original exato. Isso não demonstra que a lista de intervalos não exista. Um arquivo versionado com os intervalos, a montagem e a convenção de coordenadas tornaria essa comparação possível. Não recontamos variantes nem testamos o resultado de origem parental.
+[Voltar à história do caso](../casos/152.html) · [Hipótese original](https://conjectures.claude.com/genome-gazing/152)

@@ -30,6 +30,7 @@ h1{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:14px 0}
 <div class="sw"><button id="bpt" class="on" onclick="setL('pt')">PT</button><button id="ben" onclick="setL('en')">EN</button></div></div></nav>
 <header><div class="wrap"><div class="num">310</div>
 <h1><span lang="pt">Quem faz a luz do tubo do mar?</span><span lang="en">Who makes the light of the sea tube?</span></h1>
+<p class="mut"><span lang="pt">Vini Buri · fotografia pública de 25 de dezembro de 2026</span><span lang="en">Vini Buri · public snapshot dated 25 December 2026</span></p>
 <p class="lead"><span lang="pt">Um tubo gelatinoso que flutua no mar acende no escuro. A luz é dele, de um parceiro microscópico, e esse parceiro passa para os filhos?</span><span lang="en">A gelatinous tube floating in the sea lights up in the dark. Is the light its own, from a microscopic partner, and does that partner pass to the offspring?</span></p>
 <div class="chips"><span class="chip"><b><span lang="pt">travado num dado que falta</span><span lang="en">stuck on a missing piece</span></b></span>
 <span class="chip"><span lang="pt">ainda sem teste no computador</span><span lang="en">no computer test yet</span></span>
@@ -44,11 +45,11 @@ h1{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:14px 0}
 <p><span lang="pt">Reabrir só com identidade ligada a genitor e prole, e com medida da origem da luz. Não repetir a matriz de comparação.</span><span lang="en">Reopen only with identity linked to parent and offspring, and with a measurement of the light origin. Do not repeat the comparison matrix.</span></p></div>
 <div class="box wide"><h2><span lang="pt">Quem pode destravar</span><span lang="en">Who can unlock it</span></h2>
 <p><span lang="pt">Quem depositou os dados ou mantém coleção desse animal marinho.</span><span lang="en">Whoever deposited the data or keeps a collection of this marine animal.</span></p>
-<p><a class="btn ghost" href="https://conjectures.claude.com/genome-gazing/310"><span lang="pt">Hipótese original na Anthropic</span><span lang="en">Original hypothesis at Anthropic</span></a>
+<p><p class="mut"><span lang="pt">Ainda sem evidência pública clicável nesta fotografia. O limite e o próximo passo acima são o registro público atual.</span><span lang="en">No clickable public evidence yet in this snapshot. The limit and next step above are the current public record.</span></p><a class="btn ghost" href="https://conjectures.claude.com/genome-gazing/310"><span lang="pt">Hipótese original na Anthropic</span><span lang="en">Original hypothesis at Anthropic</span></a>
 <a class="btn ghost" href="mailto:viniburilux@gmail.com?subject=Conjectures%20Observatory%3A%20case%20310"><span lang="pt">Falar sobre este caso</span><span lang="en">Talk about this case</span></a></p></div>
 </div>
-<div class="pager"><a href="305.html">← Caso 305</a><a href="322.html">Caso 322 →</a></div>
+<div class="pager"><a href="305.html">← <span lang="pt">Caso</span><span lang="en">Case</span> 305</a><a href="322.html"><span lang="pt">Caso</span><span lang="en">Case</span> 322 →</a></div>
 </main>
-<script>function setL(l){document.documentElement.dataset.l=l;document.documentElement.lang=l==='pt'?'pt-BR':'en';document.getElementById('bpt').classList.toggle('on',l==='pt');document.getElementById('ben').classList.toggle('on',l==='en');}
+<script>function setL(l){document.documentElement.dataset.l=l;document.querySelectorAll('.pager a').forEach(function(a){a.href=a.pathname.split('/').pop()+(l==='en'?'?lang=en':'');});document.documentElement.lang=l==='pt'?'pt-BR':'en';document.getElementById('bpt').classList.toggle('on',l==='pt');document.getElementById('ben').classList.toggle('on',l==='en');}
 if(new URLSearchParams(location.search).get('lang')==='en')setL('en');</script>
 </body></html>

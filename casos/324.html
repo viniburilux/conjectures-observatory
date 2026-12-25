@@ -30,6 +30,7 @@ h1{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:14px 0}
 <div class="sw"><button id="bpt" class="on" onclick="setL('pt')">PT</button><button id="ben" onclick="setL('en')">EN</button></div></div></nav>
 <header><div class="wrap"><div class="num">324</div>
 <h1><span lang="pt">RNA do pulgão dentro da raiz</span><span lang="en">Aphid RNA inside the root</span></h1>
+<p class="mut"><span lang="pt">Vini Buri · fotografia pública de 25 de dezembro de 2026</span><span lang="en">Vini Buri · public snapshot dated 25 December 2026</span></p>
 <p class="lead"><span lang="pt">O sinal do inseto na raiz da planta é forte. Um pulgão pode estar mandando mensagem para dentro da planta que ele ataca.</span><span lang="en">The insect signal in the plant root is strong. An aphid may be sending a message into the plant it attacks.</span></p>
 <div class="chips"><span class="chip"><b><span lang="pt">pronto para bancada</span><span lang="en">ready for the bench</span></b></span>
 <span class="chip"><span lang="pt">já testamos no computador</span><span lang="en">already tested on the computer</span></span>
@@ -41,14 +42,14 @@ h1{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:14px 0}
 <div class="box"><h2><span lang="pt">O que pode ser ilusão</span><span lang="en">What could be illusion</span></h2>
 <p><span lang="pt">A mensagem do inseto pode estar só grudada por fora da raiz ou ser sujeira da amostra, sem entrar em célula nenhuma.</span><span lang="en">The insect message may be only stuck on the outside of the root or be sample dirt, without entering any cell.</span></p></div>
 <div class="box"><h2><span lang="pt">Próximo passo</span><span lang="en">Next step</span></h2>
-<p><span lang="pt">Aguardando resposta dos laboratórios abordados, sem reenviar. Se responderem, combinamos papel, pagamento e autoria antes da proposta.</span><span lang="en">Waiting for replies from the labs approached, with no resending. If they reply, we agree on role, pay and authorship before the proposal.</span></p></div>
+<p><span lang="pt">Aguardando resposta dos laboratórios abordados. Se responderem, combinamos papel, pagamento e autoria antes da proposta.</span><span lang="en">Waiting for replies from the labs approached, with no resending. If they reply, we agree on role, pay and authorship before the proposal.</span></p></div>
 <div class="box wide"><h2><span lang="pt">Quem pode destravar</span><span lang="en">Who can unlock it</span></h2>
 <p><span lang="pt">Um laboratório de raiz de planta e pulgão, com liderança institucional.</span><span lang="en">A plant root and aphid lab, with institutional leadership.</span></p>
 <p><a class="btn" href="https://github.com/viniburilux/conjectures-observatory/blob/main/casos/324-tetraneura-cassette-rna-decisive-test.md"><span lang="pt">Evidência pública no repositório</span><span lang="en">Public evidence in the repository</span></a><a class="btn ghost" href="https://conjectures.claude.com/genome-gazing/324"><span lang="pt">Hipótese original na Anthropic</span><span lang="en">Original hypothesis at Anthropic</span></a>
 <a class="btn ghost" href="mailto:viniburilux@gmail.com?subject=Conjectures%20Observatory%3A%20case%20324"><span lang="pt">Falar sobre este caso</span><span lang="en">Talk about this case</span></a></p></div>
 </div>
-<div class="pager"><a href="322.html">← Caso 322</a></div>
+<div class="pager"><a href="322.html">← <span lang="pt">Caso</span><span lang="en">Case</span> 322</a></div>
 </main>
-<script>function setL(l){document.documentElement.dataset.l=l;document.documentElement.lang=l==='pt'?'pt-BR':'en';document.getElementById('bpt').classList.toggle('on',l==='pt');document.getElementById('ben').classList.toggle('on',l==='en');}
+<script>function setL(l){document.documentElement.dataset.l=l;document.querySelectorAll('.pager a').forEach(function(a){a.href=a.pathname.split('/').pop()+(l==='en'?'?lang=en':'');});document.documentElement.lang=l==='pt'?'pt-BR':'en';document.getElementById('bpt').classList.toggle('on',l==='pt');document.getElementById('ben').classList.toggle('on',l==='en');}
 if(new URLSearchParams(location.search).get('lang')==='en')setL('en');</script>
 </body></html>

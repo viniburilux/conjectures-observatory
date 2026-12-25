@@ -30,6 +30,7 @@ h1{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:14px 0}
 <div class="sw"><button id="bpt" class="on" onclick="setL('pt')">PT</button><button id="ben" onclick="setL('en')">EN</button></div></div></nav>
 <header><div class="wrap"><div class="num">233</div>
 <h1><span lang="pt">O cérebro mexe na fase do exame?</span><span lang="en">Does the brain shift the scanner phase?</span></h1>
+<p class="mut"><span lang="pt">Vini Buri · fotografia pública de 25 de dezembro de 2026</span><span lang="en">Vini Buri · public snapshot dated 25 December 2026</span></p>
 <p class="lead"><span lang="pt">No sono profundo, a corrente dos neurônios pode aparecer no exame de ressonância. Se aparecer, dá para ouvir o cérebro sem abrir a cabeça.</span><span lang="en">In deep sleep, the current from neurons may show up in the MRI scan. If it does, we can listen to the brain without opening the head.</span></p>
 <div class="chips"><span class="chip"><b><span lang="pt">pronto para bancada</span><span lang="en">ready for the bench</span></b></span>
 <span class="chip"><span lang="pt">já testamos no computador</span><span lang="en">already tested on the computer</span></span>
@@ -41,14 +42,14 @@ h1{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:14px 0}
 <div class="box"><h2><span lang="pt">O que pode ser ilusão</span><span lang="en">What could be illusion</span></h2>
 <p><span lang="pt">O que parece corrente de neurônio pode ser só sangue andando e cabeça mexendo durante o sono.</span><span lang="en">What looks like neuron current may be just blood moving and the head shifting during sleep.</span></p></div>
 <div class="box"><h2><span lang="pt">Próximo passo</span><span lang="en">Next step</span></h2>
-<p><span lang="pt">Aguardando resposta dos laboratórios abordados, sem reenviar. Se responderem, combinamos papel, pagamento e autoria antes de qualquer proposta.</span><span lang="en">Waiting for replies from the labs approached, with no resending. If they reply, we agree on role, pay and authorship before any proposal.</span></p></div>
+<p><span lang="pt">Aguardando resposta dos laboratórios abordados. Se responderem, combinamos papel, pagamento e autoria antes de qualquer proposta.</span><span lang="en">Waiting for replies from the labs approached, with no resending. If they reply, we agree on role, pay and authorship before any proposal.</span></p></div>
 <div class="box wide"><h2><span lang="pt">Quem pode destravar</span><span lang="en">Who can unlock it</span></h2>
 <p><span lang="pt">Um laboratório com exame de ressonância, estudo do sono e liderança institucional para assinar a proposta.</span><span lang="en">A lab with MRI scanning, sleep study capacity and institutional leadership to sign the proposal.</span></p>
-<p><a class="btn" href="https://github.com/viniburilux/conjectures-observatory/blob/main/casos/233-neuronal-field-mri-phase-sleep.md"><span lang="pt">Evidência pública no repositório</span><span lang="en">Public evidence in the repository</span></a><a class="btn ghost" href="https://conjectures.claude.com/genome-gazing/233"><span lang="pt">Hipótese original na Anthropic</span><span lang="en">Original hypothesis at Anthropic</span></a>
+<p><a class="btn" href="https://github.com/viniburilux/conjectures-observatory/blob/main/casos/233-neuronal-field-mri-phase-sleep.md"><span lang="pt">Evidência pública no repositório</span><span lang="en">Public evidence in the repository</span></a><a class="btn gold" href="https://doi.org/10.5281/zenodo.25621465"><span lang="pt">Preprint com DOI</span><span lang="en">Preprint with DOI</span></a><a class="btn ghost" href="https://conjectures.claude.com/genome-gazing/233"><span lang="pt">Hipótese original na Anthropic</span><span lang="en">Original hypothesis at Anthropic</span></a>
 <a class="btn ghost" href="mailto:viniburilux@gmail.com?subject=Conjectures%20Observatory%3A%20case%20233"><span lang="pt">Falar sobre este caso</span><span lang="en">Talk about this case</span></a></p></div>
 </div>
-<div class="pager"><a href="232.html">← Caso 232</a><a href="235.html">Caso 235 →</a></div>
+<div class="pager"><a href="232.html">← <span lang="pt">Caso</span><span lang="en">Case</span> 232</a><a href="235.html"><span lang="pt">Caso</span><span lang="en">Case</span> 235 →</a></div>
 </main>
-<script>function setL(l){document.documentElement.dataset.l=l;document.documentElement.lang=l==='pt'?'pt-BR':'en';document.getElementById('bpt').classList.toggle('on',l==='pt');document.getElementById('ben').classList.toggle('on',l==='en');}
+<script>function setL(l){document.documentElement.dataset.l=l;document.querySelectorAll('.pager a').forEach(function(a){a.href=a.pathname.split('/').pop()+(l==='en'?'?lang=en':'');});document.documentElement.lang=l==='pt'?'pt-BR':'en';document.getElementById('bpt').classList.toggle('on',l==='pt');document.getElementById('ben').classList.toggle('on',l==='en');}
 if(new URLSearchParams(location.search).get('lang')==='en')setL('en');</script>
 </body></html>

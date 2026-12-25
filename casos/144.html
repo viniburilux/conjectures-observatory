@@ -30,6 +30,7 @@ h1{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:14px 0}
 <div class="sw"><button id="bpt" class="on" onclick="setL('pt')">PT</button><button id="ben" onclick="setL('en')">EN</button></div></div></nav>
 <header><div class="wrap"><div class="num">144</div>
 <h1><span lang="pt">RNA que cola em outro gene</span><span lang="en">RNA spliced onto distant genes</span></h1>
+<p class="mut"><span lang="pt">Vini Buri · fotografia pública de 25 de dezembro de 2026</span><span lang="en">Vini Buri · public snapshot dated 25 December 2026</span></p>
 <p class="lead"><span lang="pt">Um RNA de defesa contra calor cola em genes distantes. O RNA existe, a pergunta é se ele faz alguma coisa ou só passa de carona.</span><span lang="en">A heat defense RNA glues onto distant genes. The RNA exists, the question is whether it does anything or just rides along.</span></p>
 <div class="chips"><span class="chip"><b><span lang="pt">pronto para bancada</span><span lang="en">ready for the bench</span></b></span>
 <span class="chip"><span lang="pt">já testamos no computador</span><span lang="en">already tested on the computer</span></span>
@@ -41,14 +42,14 @@ h1{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:14px 0}
 <div class="box"><h2><span lang="pt">O que pode ser ilusão</span><span lang="en">What could be illusion</span></h2>
 <p><span lang="pt">A colagem pode ser ruído do preparo da amostra, sem efeito nenhum na célula viva.</span><span lang="en">The gluing could be noise from sample preparation, with no effect at all in the living cell.</span></p></div>
 <div class="box"><h2><span lang="pt">Próximo passo</span><span lang="en">Next step</span></h2>
-<p><span lang="pt">Uma edição silenciosa destrói o ponto de cola. Se o efeito sumir junto, o RNA fazia algo. Aguardar resposta sem reenviar.</span><span lang="en">A silent edit destroys the glue point. If the effect vanishes with it, the RNA was doing something. Wait for a reply without resending.</span></p></div>
+<p><span lang="pt">Uma edição silenciosa destrói o ponto de cola. Se o efeito sumir junto, o RNA fazia algo. Aguardar resposta dos laboratórios abordados.</span><span lang="en">A silent edit destroys the glue point. If the effect vanishes with it, the RNA was doing something. Wait for a reply from the laboratories approached.</span></p></div>
 <div class="box wide"><h2><span lang="pt">Quem pode destravar</span><span lang="en">Who can unlock it</span></h2>
 <p><span lang="pt">Um laboratório com estrutura e liderança institucional para fazer a edição e medir o efeito.</span><span lang="en">A lab with structure and institutional leadership to make the edit and measure the effect.</span></p>
 <p><a class="btn" href="https://github.com/viniburilux/conjectures-observatory/blob/main/casos/144-hsp70-trans-splicing-decisive-test.md"><span lang="pt">Evidência pública no repositório</span><span lang="en">Public evidence in the repository</span></a><a class="btn ghost" href="https://conjectures.claude.com/genome-gazing/144"><span lang="pt">Hipótese original na Anthropic</span><span lang="en">Original hypothesis at Anthropic</span></a>
 <a class="btn ghost" href="mailto:viniburilux@gmail.com?subject=Conjectures%20Observatory%3A%20case%20144"><span lang="pt">Falar sobre este caso</span><span lang="en">Talk about this case</span></a></p></div>
 </div>
-<div class="pager"><a href="143.html">← Caso 143</a><a href="152.html">Caso 152 →</a></div>
+<div class="pager"><a href="143.html">← <span lang="pt">Caso</span><span lang="en">Case</span> 143</a><a href="152.html"><span lang="pt">Caso</span><span lang="en">Case</span> 152 →</a></div>
 </main>
-<script>function setL(l){document.documentElement.dataset.l=l;document.documentElement.lang=l==='pt'?'pt-BR':'en';document.getElementById('bpt').classList.toggle('on',l==='pt');document.getElementById('ben').classList.toggle('on',l==='en');}
+<script>function setL(l){document.documentElement.dataset.l=l;document.querySelectorAll('.pager a').forEach(function(a){a.href=a.pathname.split('/').pop()+(l==='en'?'?lang=en':'');});document.documentElement.lang=l==='pt'?'pt-BR':'en';document.getElementById('bpt').classList.toggle('on',l==='pt');document.getElementById('ben').classList.toggle('on',l==='en');}
 if(new URLSearchParams(location.search).get('lang')==='en')setL('en');</script>
 </body></html>

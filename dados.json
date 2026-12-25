@@ -1,10 +1,5 @@
 {
  "atualizado": "2026-12-25",
- "_sync": {
-  "state_hash": "dfbdf04eca2ff34e",
-  "gerado_em": "2026-12-24T23:29:19Z",
-  "fonte": "spine/state.json"
- },
  "numeros": {
   "aceites_2026": 7,
   "canais_abordados": 30,
@@ -25,7 +20,10 @@
   "sem_veredito_cientifico": 203,
   "vereditos_documentais": 20,
   "rota_ou_trabalho_anterior": 38,
-  "casos_com_algum_trabalho": 67
+  "casos_com_algum_trabalho": 67,
+  "casos_publicos_fotografia": 46,
+  "experimentos_entre_casos_publicos": 22,
+  "experimentos_tabela_270": 30
  },
  "casos": [
   {
@@ -36,9 +34,7 @@
    "status_en": "approaching laboratories",
    "status_pt": "abordando laboratórios",
    "titulo_en": "The protein nobody measured",
-   "titulo_pt": "A proteína que ninguém mediu",
-   "status_spine": "aguardando-parceiro",
-   "parceiro": "abordado-aguardando"
+   "titulo_pt": "A proteína que ninguém mediu"
   },
   {
    "id": 144,
@@ -48,9 +44,7 @@
    "status_en": "approaching laboratories",
    "status_pt": "abordando laboratórios",
    "titulo_en": "RNA spliced onto distant genes",
-   "titulo_pt": "RNA que cola em outro gene",
-   "status_spine": "aguardando-parceiro",
-   "parceiro": "abordado-aguardando"
+   "titulo_pt": "RNA que cola em outro gene"
   },
   {
    "id": 233,
@@ -60,9 +54,7 @@
    "status_en": "approaching laboratories",
    "status_pt": "abordando laboratórios",
    "titulo_en": "Does the brain shift the scanner phase?",
-   "titulo_pt": "O cérebro mexe na fase do exame?",
-   "status_spine": "aguardando-parceiro",
-   "parceiro": "abordado-aguardando"
+   "titulo_pt": "O cérebro mexe na fase do exame?"
   },
   {
    "id": 239,
@@ -72,9 +64,7 @@
    "status_en": "approaching laboratories",
    "status_pt": "abordando laboratórios",
    "titulo_en": "Bacteria transforming root fungi",
-   "titulo_pt": "Bactéria transforma fungo na raiz",
-   "status_spine": "aguardando-parceiro",
-   "parceiro": "abordado-aguardando"
+   "titulo_pt": "Bactéria transforma fungo na raiz"
   },
   {
    "id": 324,
@@ -84,9 +74,7 @@
    "status_en": "approaching laboratories",
    "status_pt": "abordando laboratórios",
    "titulo_en": "Aphid RNA inside the root",
-   "titulo_pt": "RNA do pulgão dentro da raiz",
-   "status_spine": "aguardando-parceiro",
-   "parceiro": "abordado-aguardando"
+   "titulo_pt": "RNA do pulgão dentro da raiz"
   },
   {
    "id": 25,
@@ -96,9 +84,7 @@
    "status_en": "approaching laboratories",
    "status_pt": "abordando laboratórios",
    "titulo_en": "A hidden peptide in the brain",
-   "titulo_pt": "Peptídeo escondido no cérebro",
-   "status_spine": "aguardando-parceiro",
-   "parceiro": "abordado-aguardando"
+   "titulo_pt": "Peptídeo escondido no cérebro"
   },
   {
    "id": 188,
@@ -108,12 +94,16 @@
    "status_en": "illusion killed in public",
    "status_pt": "ilusão derrubada em público",
    "titulo_en": "Secret code or duplication?",
-   "titulo_pt": "Código secreto ou duplicação?",
-   "status_spine": "bloqueado-parcial",
-   "parceiro": "fora-de-proposta"
+   "titulo_pt": "Código secreto ou duplicação?"
   }
  ],
  "movimentos": [
+  {
+   "data": "2026-12-25",
+   "pt": "Caso 229: dois trechos rotulados como gene de rã eram DNA humano. Caso 273 ganhou evidência em coorte idosa nova. Caso 296 produziu um nulo informativo. Três jeitos diferentes de reduzir incerteza.",
+   "en": "Case 229: two stretches labelled as frog genes were human DNA. Case 273 gained evidence in a new aged cohort. Case 296 produced an informative null. Three different ways to reduce uncertainty.",
+   "link": "https://github.com/viniburilux/conjectures-observatory/blob/main/reanalises/229-contigs-humanos.md"
+  },
   {
    "data": "2026-12-25",
    "pt": "Publicamos a lista completa das 270 hipóteses, uma por uma. Dá para conferir o que já foi investigado e o que ainda não tem resposta: 203 seguem sem veredito.",
@@ -171,8 +161,8 @@
   },
   {
    "data": "2026-12-23",
-   "pt": "Mandamos 21 emails para laboratórios em cinco casos. Somando os anteriores, são 30 portas batidas. Agora é esperar resposta, sem reenviar.",
-   "en": "We sent 21 emails to laboratories across five cases. With the earlier ones, that is 30 doors knocked. Now we wait for replies, without resending."
+   "pt": "Mandamos 21 emails para laboratórios em cinco casos. Somando os anteriores, são 30 portas batidas. Agora é esperar resposta.",
+   "en": "We sent 21 emails to laboratories across five cases. With the earlier ones, that is 30 doors knocked. Now we wait for replies."
   },
   {
    "data": "2026-12-23",
@@ -204,5 +194,6 @@
    "pt": "CANSEI publicado. Sete aceites internacionais, nenhum diploma, e a decisão de construir em público a partir de agora.",
    "en": "I'M DONE published. Seven international acceptances, no degree, and the decision to build in public from now on."
   }
- ]
+ ],
+ "fotografia_publica": "2026-12-25"
 }

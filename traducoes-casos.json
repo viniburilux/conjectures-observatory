@@ -69,8 +69,8 @@
   "sabemos_en": "Before any bench work, we swept public protein data from around the world. The case moved to the next experimental stage and four channels were approached, with no reply yet.",
   "ilusao_pt": "A pecinha pode ser só leitura errada de outra proteína parecida, aparecendo nos dados sem nunca existir no cérebro.",
   "ilusao_en": "The small piece could be a misreading of another similar protein, showing up in the data without ever existing in the brain.",
-  "proximo_pt": "Aguardar resposta sem reenviar. Se alguém responder, fechar capacidade, liderança e o papel do Vini antes de qualquer proposta.",
-  "proximo_en": "Wait for a reply without resending. If someone answers, settle capacity, leadership, and Vini role before any proposal.",
+  "proximo_pt": "Aguardar resposta dos laboratórios abordados. Se alguém responder, fechar capacidade, liderança e o papel do Vini antes de qualquer proposta.",
+  "proximo_en": "Wait for a reply from the laboratories approached. If someone answers, settle capacity, leadership, and Vini role before any proposal.",
   "quem_pt": "Um laboratório com estrutura e liderança institucional para tocar o teste no cérebro.",
   "quem_en": "A lab with the structure and institutional leadership to run the brain test."
  },
@@ -309,8 +309,8 @@
   "sabemos_en": "The computer test ran, the case moved to the next experimental stage, and two channels were approached, with no reply yet. The decisive test is already designed.",
   "ilusao_pt": "A colagem pode ser ruído do preparo da amostra, sem efeito nenhum na célula viva.",
   "ilusao_en": "The gluing could be noise from sample preparation, with no effect at all in the living cell.",
-  "proximo_pt": "Uma edição silenciosa destrói o ponto de cola. Se o efeito sumir junto, o RNA fazia algo. Aguardar resposta sem reenviar.",
-  "proximo_en": "A silent edit destroys the glue point. If the effect vanishes with it, the RNA was doing something. Wait for a reply without resending.",
+  "proximo_pt": "Uma edição silenciosa destrói o ponto de cola. Se o efeito sumir junto, o RNA fazia algo. Aguardar resposta dos laboratórios abordados.",
+  "proximo_en": "A silent edit destroys the glue point. If the effect vanishes with it, the RNA was doing something. Wait for a reply from the laboratories approached.",
   "quem_pt": "Um laboratório com estrutura e liderança institucional para fazer a edição e medir o efeito.",
   "quem_en": "A lab with structure and institutional leadership to make the edit and measure the effect."
  },
@@ -459,7 +459,7 @@
   "sabemos_en": "The signal may be there, but blood flow and body motion mimic the same signal. The test we designed separates them.",
   "ilusao_pt": "O que parece corrente de neurônio pode ser só sangue andando e cabeça mexendo durante o sono.",
   "ilusao_en": "What looks like neuron current may be just blood moving and the head shifting during sleep.",
-  "proximo_pt": "Aguardando resposta dos laboratórios abordados, sem reenviar. Se responderem, combinamos papel, pagamento e autoria antes de qualquer proposta.",
+  "proximo_pt": "Aguardando resposta dos laboratórios abordados. Se responderem, combinamos papel, pagamento e autoria antes de qualquer proposta.",
   "proximo_en": "Waiting for replies from the labs approached, with no resending. If they reply, we agree on role, pay and authorship before any proposal.",
   "quem_pt": "Um laboratório com exame de ressonância, estudo do sono e liderança institucional para assinar a proposta.",
   "quem_en": "A lab with MRI scanning, sleep study capacity and institutional leadership to sign the proposal."
@@ -489,7 +489,7 @@
   "sabemos_en": "The signal appeared in the data and we designed the test that decides. Bench confirmation is still missing.",
   "ilusao_pt": "Pode ser artefato de laboratório, DNA de bactéria grudado na amostra sem nunca ter entrado no fungo.",
   "ilusao_en": "It could be a lab artifact, bacterial DNA stuck to the sample without ever entering the fungus.",
-  "proximo_pt": "Aguardando resposta dos laboratórios abordados, sem reenviar. Se responderem, combinamos papel, pagamento e autoria antes da proposta.",
+  "proximo_pt": "Aguardando resposta dos laboratórios abordados. Se responderem, combinamos papel, pagamento e autoria antes da proposta.",
   "proximo_en": "Waiting for replies from the labs approached, with no resending. If they reply, we agree on role, pay and authorship before the proposal.",
   "quem_pt": "Um laboratório que cultiva fungo de raiz e bactéria, com liderança institucional.",
   "quem_en": "A lab that grows root fungi and bacteria, with institutional leadership."
@@ -549,7 +549,7 @@
   "sabemos_en": "The variant exists and is common. What is missing is measuring the actual protein in muscle from people with known DNA.",
   "ilusao_pt": "A célula pode descartar a mensagem defeituosa antes de virar proteína curta, e aí nada muda no músculo.",
   "ilusao_en": "The cell may throw away the faulty message before it becomes a short protein, and then nothing changes in the muscle.",
-  "proximo_pt": "Aguardando resposta dos laboratórios abordados, sem reenviar. Se responderem, combinamos papel, pagamento e autoria antes da proposta.",
+  "proximo_pt": "Aguardando resposta dos laboratórios abordados. Se responderem, combinamos papel, pagamento e autoria antes da proposta.",
   "proximo_en": "Waiting for replies from the labs approached, with no resending. If they reply, we agree on role, pay and authorship before the proposal.",
   "quem_pt": "Um laboratório que mede proteína de músculo humano, com liderança institucional.",
   "quem_en": "A lab that measures human muscle protein, with institutional leadership."
@@ -684,7 +684,7 @@
   "sabemos_en": "The signal in the root is strong and the test is designed. Proof that the message enters the plant cell is missing.",
   "ilusao_pt": "A mensagem do inseto pode estar só grudada por fora da raiz ou ser sujeira da amostra, sem entrar em célula nenhuma.",
   "ilusao_en": "The insect message may be only stuck on the outside of the root or be sample dirt, without entering any cell.",
-  "proximo_pt": "Aguardando resposta dos laboratórios abordados, sem reenviar. Se responderem, combinamos papel, pagamento e autoria antes da proposta.",
+  "proximo_pt": "Aguardando resposta dos laboratórios abordados. Se responderem, combinamos papel, pagamento e autoria antes da proposta.",
   "proximo_en": "Waiting for replies from the labs approached, with no resending. If they reply, we agree on role, pay and authorship before the proposal.",
   "quem_pt": "Um laboratório de raiz de planta e pulgão, com liderança institucional.",
   "quem_en": "A plant root and aphid lab, with institutional leadership."

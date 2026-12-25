@@ -1,15 +1,20 @@
-# Conjecture 35: Genes for histidine biosynthesis are evidence of potential, not proof of activity
+# Caso 35 — nota pública de evidência e limite
 
-[English](#english) · [Português](#português)
+Fotografia editorial de 25 de dezembro de 2026. Esta nota registra o que a investigação pública sustenta e o que ainda não sustenta. Não é pacote de reprodução e não apresenta como público material que continua fora deste repositório.
 
-## English
+## Pergunta
+Esponjas e corais podem fabricar sozinhos um tijolo básico das proteínas chamado histidina. Normalmente animal recebe esse tijolo pronto na comida.
 
-[Ying et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6214176/) reported homologs of all seven gene products in two sampled robust corals. [Liu et al.](https://link.springer.com/article/10.1186/s12864-025-11962-7) reported pathway annotations in three sponge species. The [public conjecture](https://conjectures.claude.com/genome-gazing/35) also reports animal genes next to 102 of 111 candidate loci and spliced transcripts in both phyla. Genomic context supports host attribution for many loci. Annotation and RNA do not show that the host makes histidine.
+## O que já sabemos
+O dado público não amarra a pergunta. Não dá para separar se a receita foi herdada, recebida de outro ser, ou se quem fabrica é um micróbio morando dentro do animal.
 
-The studies ask different questions. [Richter et al.](https://elifesciences.org/articles/34226) inferred a loss of gene families on the animal stem from comparative gene catalogs. The conjecture's shared introns and trees are consistent with inheritance from a common ancestor, but they do not exclude ancient transfer or a mix of histories across genes. [Gault et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC8457658/) reconstructed the history of photosymbiosis; their discussion of histidine cites Ying et al. and is not independent confirmation. The public conjecture lists enzyme testing as underway, with no activity result shown. This was a literature review, not a sequence reanalysis.
+## Explicação rival
+A enzima achada solta pode ser do micróbio parceiro, e não do corpo da esponja ou do coral.
 
-## Português
+## Consequência e próximo passo
+Esperar prova independente que separe herança de transferência e que mostre o próprio animal fabricando, não só uma peça solta.
 
-[Ying et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC6214176/) relataram homólogos dos sete produtos gênicos em dois corais robustos amostrados. [Liu et al.](https://link.springer.com/article/10.1186/s12864-025-11962-7) relataram anotações da via em três espécies de esponja. A [conjectura pública](https://conjectures.claude.com/genome-gazing/35) também relata genes animais vizinhos a 102 de 111 loci candidatos e transcritos processados nos dois filos. O contexto genômico sustenta a atribuição de muitos loci ao hospedeiro. Anotação e RNA não mostram que o hospedeiro produz histidina.
+## Quem pode destravar
+Quem depositou o dado ou guarda as coleções de esponjas e corais.
 
-Os estudos respondem a perguntas diferentes. [Richter et al.](https://elifesciences.org/articles/34226) inferiram a perda de famílias gênicas no ramo animal a partir de catálogos comparativos. Os íntrons compartilhados e as árvores da conjectura são compatíveis com herança de um ancestral comum, mas não descartam transferência antiga ou histórias distintas entre genes. [Gault et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC8457658/) reconstruíram a história da fotossimbiose; a discussão sobre histidina cita Ying et al. e não é uma confirmação independente. A conjectura pública informa que o teste das enzimas está em andamento, sem apresentar resultado de atividade. Foi uma revisão da literatura, sem reanálise de sequências.
+[Voltar à história do caso](../casos/35.html) · [Hipótese original](https://conjectures.claude.com/genome-gazing/35)

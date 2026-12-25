@@ -30,6 +30,7 @@ h1{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:14px 0}
 <div class="sw"><button id="bpt" class="on" onclick="setL('pt')">PT</button><button id="ben" onclick="setL('en')">EN</button></div></div></nav>
 <header><div class="wrap"><div class="num">166</div>
 <h1><span lang="pt">Musgo tem alarme de infecção?</span><span lang="en">Does moss have an infection alarm?</span></h1>
+<p class="mut"><span lang="pt">Vini Buri · fotografia pública de 25 de dezembro de 2026</span><span lang="en">Vini Buri · public snapshot dated 25 December 2026</span></p>
 <p class="lead"><span lang="pt">Animais têm um alarme interno que dispara quando a célula percebe invasão. A pergunta é se musgo, planta simples e antiga, tem uma versão desse alarme.</span><span lang="en">Animals have an internal alarm that fires when a cell senses invasion. The question is whether moss, a simple ancient plant, has a version of that alarm.</span></p>
 <div class="chips"><span class="chip"><b><span lang="pt">investigando agora</span><span lang="en">investigating now</span></b></span>
 <span class="chip"><span lang="pt">já testamos no computador</span><span lang="en">already tested on the computer</span></span>
@@ -47,8 +48,8 @@ h1{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:14px 0}
 <p><a class="btn" href="https://github.com/viniburilux/conjectures-observatory/blob/main/reanalises/rodada-2026-12-24-relatorios.md"><span lang="pt">Evidência pública no repositório</span><span lang="en">Public evidence in the repository</span></a><a class="btn ghost" href="https://conjectures.claude.com/genome-gazing/166"><span lang="pt">Hipótese original na Anthropic</span><span lang="en">Original hypothesis at Anthropic</span></a>
 <a class="btn ghost" href="mailto:viniburilux@gmail.com?subject=Conjectures%20Observatory%3A%20case%20166"><span lang="pt">Falar sobre este caso</span><span lang="en">Talk about this case</span></a></p></div>
 </div>
-<div class="pager"><a href="163.html">← Caso 163</a><a href="188.html">Caso 188 →</a></div>
+<div class="pager"><a href="163.html">← <span lang="pt">Caso</span><span lang="en">Case</span> 163</a><a href="188.html"><span lang="pt">Caso</span><span lang="en">Case</span> 188 →</a></div>
 </main>
-<script>function setL(l){document.documentElement.dataset.l=l;document.documentElement.lang=l==='pt'?'pt-BR':'en';document.getElementById('bpt').classList.toggle('on',l==='pt');document.getElementById('ben').classList.toggle('on',l==='en');}
+<script>function setL(l){document.documentElement.dataset.l=l;document.querySelectorAll('.pager a').forEach(function(a){a.href=a.pathname.split('/').pop()+(l==='en'?'?lang=en':'');});document.documentElement.lang=l==='pt'?'pt-BR':'en';document.getElementById('bpt').classList.toggle('on',l==='pt');document.getElementById('ben').classList.toggle('on',l==='en');}
 if(new URLSearchParams(location.search).get('lang')==='en')setL('en');</script>
 </body></html>

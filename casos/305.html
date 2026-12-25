@@ -30,6 +30,7 @@ h1{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:14px 0}
 <div class="sw"><button id="bpt" class="on" onclick="setL('pt')">PT</button><button id="ben" onclick="setL('en')">EN</button></div></div></nav>
 <header><div class="wrap"><div class="num">305</div>
 <h1><span lang="pt">A formiga herdou cópia da mãe?</span><span lang="en">Did the ant inherit a copy from its mother?</span></h1>
+<p class="mut"><span lang="pt">Vini Buri · fotografia pública de 25 de dezembro de 2026</span><span lang="en">Vini Buri · public snapshot dated 25 December 2026</span></p>
 <p class="lead"><span lang="pt">Numa formiga colhedora, uma mensagem da mãe pode ter virado cópia gravada no DNA dos filhos. Herança de mensagem, não só de gene.</span><span lang="en">In a harvester ant, a message from the mother may have become a copy written into the offspring DNA. Inheritance of a message, not just a gene.</span></p>
 <div class="chips"><span class="chip"><b><span lang="pt">investigando agora</span><span lang="en">investigating now</span></b></span>
 <span class="chip"><span lang="pt">ainda sem teste no computador</span><span lang="en">no computer test yet</span></span>
@@ -44,11 +45,11 @@ h1{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:14px 0}
 <p><span lang="pt">Conseguir a sequência reconstruída e recontar. Bancada só se houver arquivo e colônia disponíveis.</span><span lang="en">Get the reconstructed sequence and recount. Bench work only if archive and colony are available.</span></p></div>
 <div class="box wide"><h2><span lang="pt">Quem pode destravar</span><span lang="en">Who can unlock it</span></h2>
 <p><span lang="pt">Um parceiro com colônia dessa formiga e acesso ao arquivo de dados.</span><span lang="en">A partner with a colony of this ant and access to the data archive.</span></p>
-<p><a class="btn ghost" href="https://conjectures.claude.com/genome-gazing/305"><span lang="pt">Hipótese original na Anthropic</span><span lang="en">Original hypothesis at Anthropic</span></a>
+<p><p class="mut"><span lang="pt">Ainda sem evidência pública clicável nesta fotografia. O limite e o próximo passo acima são o registro público atual.</span><span lang="en">No clickable public evidence yet in this snapshot. The limit and next step above are the current public record.</span></p><a class="btn ghost" href="https://conjectures.claude.com/genome-gazing/305"><span lang="pt">Hipótese original na Anthropic</span><span lang="en">Original hypothesis at Anthropic</span></a>
 <a class="btn ghost" href="mailto:viniburilux@gmail.com?subject=Conjectures%20Observatory%3A%20case%20305"><span lang="pt">Falar sobre este caso</span><span lang="en">Talk about this case</span></a></p></div>
 </div>
-<div class="pager"><a href="297.html">← Caso 297</a><a href="310.html">Caso 310 →</a></div>
+<div class="pager"><a href="297.html">← <span lang="pt">Caso</span><span lang="en">Case</span> 297</a><a href="310.html"><span lang="pt">Caso</span><span lang="en">Case</span> 310 →</a></div>
 </main>
-<script>function setL(l){document.documentElement.dataset.l=l;document.documentElement.lang=l==='pt'?'pt-BR':'en';document.getElementById('bpt').classList.toggle('on',l==='pt');document.getElementById('ben').classList.toggle('on',l==='en');}
+<script>function setL(l){document.documentElement.dataset.l=l;document.querySelectorAll('.pager a').forEach(function(a){a.href=a.pathname.split('/').pop()+(l==='en'?'?lang=en':'');});document.documentElement.lang=l==='pt'?'pt-BR':'en';document.getElementById('bpt').classList.toggle('on',l==='pt');document.getElementById('ben').classList.toggle('on',l==='en');}
 if(new URLSearchParams(location.search).get('lang')==='en')setL('en');</script>
 </body></html>
