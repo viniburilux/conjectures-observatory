@@ -1,6 +1,6 @@
 # Observatório de Conjecturas: protocolo v2
 
-Síntese de 22/12/2026 entre Vini, Imperador e GPT. Ideia do Vini, arquitetura de duas camadas do Imperador, contribuições do GPT incorporadas sem excesso de ressalva.
+Síntese de 22/12/2026 entre Vini e agentes de IA. Ideia do Vini, arquitetura de duas camadas, contribuições do GPT incorporadas sem excesso de ressalva.
 
 ## Princípio
 

@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Conjectures Observatory"
+abstract: "Independent public verification of Anthropic Claude Conjectures: coverage table for all 270 catalogue entries, public-data reanalyses, negative triage, decisive-test designs and documented corrections."
+authors:
+  - family-names: "Buri"
+    given-names: "Vini"
+repository-code: "https://github.com/viniburilux/conjectures-observatory"
+url: "https://viniburilux.github.io/conjectures-observatory/"
+license: "CC-BY-4.0"
+version: "2026-12-25"
+date-released: "2026-12-25"
+keywords:
+  - "Claude Conjectures"
+  - "negative triage"
+  - "public data reanalysis"
+  - "decisive experiment design"

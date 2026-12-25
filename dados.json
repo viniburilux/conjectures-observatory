@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24",
+ "atualizado": "2026-12-25",
  "_sync": {
   "state_hash": "dfbdf04eca2ff34e",
   "gerado_em": "2026-12-24T23:29:19Z",
@@ -14,14 +14,18 @@
   "testes_decisivos_publicos": 6,
   "decisoes_publicas": 13,
   "casos_executados": 22,
-  "notas_publicas_repo": 17,
-  "casos_triados": 270,
   "dossies_abordagem_pronta": 8,
   "decisoes_registradas": 33,
   "podas_cientificas": 5,
   "dossies_prontos": 12,
   "respostas_substantivas": 0,
-  "propostas_conjuntas": 0
+  "propostas_conjuntas": 0,
+  "catalogo_total": 270,
+  "cobertura_ids": 270,
+  "sem_veredito_cientifico": 203,
+  "vereditos_documentais": 20,
+  "rota_ou_trabalho_anterior": 38,
+  "casos_com_algum_trabalho": 67
  },
  "casos": [
   {
@@ -111,6 +115,12 @@
  ],
  "movimentos": [
   {
+   "data": "2026-12-25",
+   "pt": "Correção de auditabilidade: tabela pública dos 270 IDs publicada, separando cobertura de veredito científico. 203 ainda sem veredito científico. Números agregados agora têm fonte única em dados.json.",
+   "en": "Auditability correction: public table of all 270 IDs published, separating coverage from scientific verdict. 203 still have no scientific verdict. Aggregate numbers now have a single source in dados.json.",
+   "link": "https://github.com/viniburilux/conjectures-observatory/blob/main/tabela-270.md"
+  },
+  {
    "data": "2026-12-24",
    "pt": "Caso 153: sinal de depleção de TA reproduzido em 35,624% das janelas e associação forte com RNA numa cultura. Falta cultura independente, é aí que parceiro entra.",
    "en": "Case 153: TA depletion signal reproduced in 35.624% of windows with a strong RNA association in one culture. An independent culture is missing, that is where a partner enters."
@@ -161,8 +171,8 @@
   },
   {
    "data": "2026-12-23",
-   "pt": "Onda de abordagens disparada: 21 emails para laboratórios e instituições em cinco casos, somando 29 canais abordados com os 8 da 281.",
-   "en": "Approach wave sent: 21 emails to laboratories and institutions across five cases, 29 channels approached including the 8 from case 281."
+   "pt": "Onda de abordagens disparada: 21 emails em cinco casos. Somando os 8 da 281 e a abordagem anterior da 233, são 30 canais abordados.",
+   "en": "Approach wave sent: 21 emails across five cases. Including the 8 from case 281 and the earlier case 233 approach, 30 channels have been approached."
   },
   {
    "data": "2026-12-23",

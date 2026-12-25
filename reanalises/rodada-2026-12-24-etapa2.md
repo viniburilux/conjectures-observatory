@@ -18,4 +18,4 @@ PT: Nove casos vivos rodaram computação em dado público em duas etapas seguid
 
 PT: Computação barata matou ou enfraqueceu a maioria antes de qualquer email novo. Sobrevivente de verdade precisa passar critério pré-registrado, controle positivo e held-out. O que não passa vira dependência exata registrada, não narrativa. EN: Cheap computation killed or weakened most cases before any new email. A real survivor must pass a preregistered criterion, a positive control and a held-out. What does not pass becomes a recorded exact dependency, not a narrative.
 
-Método, critérios e limites por caso ficam nos relatórios completos do Observatório. Nenhum parceiro novo foi abordado nesta rodada.
+Método, critérios e limites por caso: [relatórios completos desta rodada](rodada-2026-12-24-relatorios.md). Nenhum parceiro novo foi abordado nesta rodada.

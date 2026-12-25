@@ -1,6 +1,6 @@
 # Observatório de Conjecturas, piloto: fichas de pesquisa (Research Agent)
 
-Data: 2026-12-22. Fonte de cada ficha: página oficial em conjectures.claude.com/genome-gazing/<id>, lida via browser.search/open em 2026-12-22 (crawl da página no mesmo dia). Protocolo: ~/workspace/proactivity/conjectures-observatorio-protocolo-v2-2026-12-22.md. Varredura prévia: ~/workspace/proactivity/anthropic-conjectures-varredura-2026-12-22.md.
+Data: 2026-12-22. Fonte de cada ficha: página oficial em conjectures.claude.com/genome-gazing/<id>, lida via browser.search/open em 2026-12-22 (crawl da página no mesmo dia). Protocolo: [arquivo de trabalho não público] Varredura prévia: [arquivo de trabalho não público]
 
 Nota de status, vale para as 12: nenhuma página exibiu seção "Outcome" (sendo testada / suportada experimentalmente) no texto extraído, ao contrário de entradas já em teste no catálogo. O badge de status não aparece no texto extraído, então "Open" fica marcado como não verificado no texto, a conferir ao vivo na página antes de qualquer envio, porque uma vaga por conjectura fecha rápido. Para a 233, a varredura de 2026-12-22 já registrava Open nessa data.
 
