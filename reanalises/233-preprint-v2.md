@@ -107,7 +107,7 @@ The archive is from one acquisition setting, and the two-run probe was explorato
 | Artifact | What it contains | Stable source or reproduction path |
 |:---|:---|:---|
 | Dataset inputs | Public data and staging/trigger provenance | [OpenNeuro v2.0.3][9] · [dataset DOI][2] · [pinned source snapshot][8] · [dataset FAQ][4] |
-| Alignment and probe | Public methods, eligibility count and two-run result; supplementary acquisition / indexing / replay code | [Pinned case note and results][6] · `233-reproducer.zip`, companion supplement in this repository |
+| Alignment and probe | Public methods, eligibility count and two-run result; supplementary acquisition / indexing / replay code | [Pinned case note and results][6] · [233-reproducer.zip, download reproduction supplement](https://github.com/viniburilux/conjectures-observatory/raw/5054a75aad79ecc011994eaf925e7f7df0f024e6/reanalises/233-reproducer.zip) |
 | Simulation and decisions | Source for the GLS simulation and interval classifier | [Power code][10] · [decision rule code][11] · [dependency pins][12] |
 | Simulation parameters | Profiles, scenarios, seeds, designs and sensitivity settings; no per-person calibration rows | [Parameters JSON][13] · derive the calibration locally via the supplement |
 | Simulation outputs | Diagnostics, bias-sensitivity grid and first recruitment counts meeting the target | [Rank diagnostics][14] · [full bias grid][15] · [power summary][16] · [checksums][17] |
