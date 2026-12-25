@@ -211,9 +211,7 @@ var DADOS=FALLBACK;
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
 function render(){
   var l=document.documentElement.dataset.l,n=DADOS.numeros||{};
-  if(n.conjecturas)document.getElementById('n-conjecturas').textContent=n.conjecturas;
-  
-  if(false)
+  var nc=document.getElementById('n-conjecturas');if(nc&&n.conjecturas)nc.textContent=n.conjecturas;
   document.getElementById('feed').innerHTML=(DADOS.movimentos||[]).map(function(m){
     var t=esc(l==='pt'?m.pt:m.en);var open=m.link?'<a class="open" href="'+esc(m.link)+'">'+(l==='pt'?'Abrir registro →':'Open record →')+'</a>':'';
     return '<article class="mov"><time>'+esc(m.data)+'</time><p>'+t+'</p>'+open+'</article>';}).join('');
@@ -221,7 +219,7 @@ function render(){
   document.getElementById('casos-grid').innerHTML=lista.map(function(c){
     var tit=l==='pt'?(c.titulo_pt||c.titulo):(c.titulo_en||c.titulo);
     var res=l==='pt'?(c.gancho_pt||c.resumo_pt||''):(c.gancho_en||c.resumo_en||'');
-    var DEST={ 'em-investigacao':['investigando agora','investigating now'],'bloqueio-externo':['travado num dado que falta','stuck on a missing piece'],'proxima-etapa-experimental':['pronto para bancada','ready for the bench'],'nulo-informativo':['a ilusão caiu','the illusion fell'],'sustentado':['sinal de pé','signal standing']};var st=(DEST[c.destino]||[c.destino,c.destino])[l==='pt'?0:1];
+    var DEST={ 'em-investigacao':['investigando agora','investigating now'],'bloqueio-externo':['travado num dado que falta','stuck on a missing piece'],'proxima-etapa-experimental':['pronto para bancada','ready for the bench'],'nulo-informativo':['a ilusão caiu','the illusion fell'],'sustentado':['sinal de pé','signal standing']};var st=(DEST[c.destino]||[c.status_pt||c.destino||'',c.status_en||c.destino||''])[l==='pt'?0:1];
     return '<a class="card" href="casos/'+esc(c.id)+'.html'+(l==='en'?'?lang=en':'')+'"><span class="num">'+esc(c.id)+'</span><h3>'+esc(tit)+'</h3><p>'+esc(res)+'</p><span class="tag">'+esc(st)+'</span></a>';}).join('');
   var COLS=[
    {pt:'Quando os próprios dados contam outra história',en:'When the data itself tells another story',dpt:'Contaminação, catálogo errado, amostra misturada e arquivo que não amarra.',den:'Contamination, wrong catalogue, mixed samples and files that do not tie down.',ids:[229,143,188,75,235,290,36]},
