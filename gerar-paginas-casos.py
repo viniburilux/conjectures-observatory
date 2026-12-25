@@ -3,6 +3,7 @@ root=pathlib.Path.home()/"workspace/conjectures-observatory/public"
 md=(root/"casos-vivos.md").read_text()
 dados=json.loads((root/"dados.json").read_text())
 feat={c['id']:c for c in dados['casos']}
+trad={t['id']:t for t in json.loads((root/'traducoes-casos.json').read_text())} if (root/'traducoes-casos.json').exists() else {}
 blocks=re.split(r'\n## ',md)[1:]
 cases=[]
 for b in blocks:
@@ -21,16 +22,22 @@ for b in blocks:
     ev=re.search(r'Evidência pública: \[([^\]]+)\]\(([^)]+)\)',b)
     cat=field(r'Catálogo: (\S+)')
     f=feat.get(cid,{})
-    cases.append(dict(id=cid,titulo=titulo,titulo_pt=f.get('titulo_pt',titulo),titulo_en=f.get('titulo_en',titulo),
+    t=trad.get(cid,{})
+    cases.append(dict(id=cid,titulo=titulo,titulo_pt=t.get('titulo_pt',f.get('titulo_pt',titulo)),titulo_en=t.get('titulo_en',f.get('titulo_en',titulo)),
+      gancho_pt=t.get('gancho_pt',f.get('resumo_pt','')),gancho_en=t.get('gancho_en',f.get('resumo_en','')),
+      sabemos_pt=t.get('sabemos_pt',''),sabemos_en=t.get('sabemos_en',''),
+      ilusao_pt=t.get('ilusao_pt',''),ilusao_en=t.get('ilusao_en',''),
+      proximo_pt=t.get('proximo_pt',''),proximo_en=t.get('proximo_en',''),
+      quem_pt=t.get('quem_pt',''),quem_en=t.get('quem_en',''),
       resumo_pt=f.get('resumo_pt',''),resumo_en=f.get('resumo_en',''),destino=destino,estado=estado,
-      computacao=rodado,canais=int(canais or 0),proximo=prox,capacidade=cap,saida=saida,
+      computacao=rodado,canais=int(canais or 0),proximo=t.get('proximo_pt',prox),capacidade=t.get('quem_pt',cap),saida=saida,
       evidencia=(ev.group(2) if ev else ''),evidencia_label=(ev.group(1) if ev else ''),
       catalogo=cat,pagina=f"casos/{cid}.html"))
 print(len(cases),[c['id'] for c in cases])
 (root/"casos.json").write_text(json.dumps({"atualizado":dados.get("atualizado"),"fonte":"casos-vivos.md + dados.json","casos":cases},ensure_ascii=False,indent=1))
-DEST={'em-investigacao':('Em investigação','Under investigation'),'bloqueio-externo':('Bloqueio externo identificado','External blocker identified'),
-'proxima-etapa-experimental':('Próxima etapa experimental','Next experimental step'),'nulo-informativo':('Nulo informativo','Informative null'),
-'sustentado':('Sustentado no recorte','Supported within scope')}
+DEST={'em-investigacao':('investigando agora','investigating now'),'bloqueio-externo':('travado num dado que falta','stuck on a missing piece'),
+'proxima-etapa-experimental':('pronto para bancada','ready for the bench'),'nulo-informativo':('a ilusão caiu','the illusion fell'),
+'sustentado':('sinal de pé','signal standing')}
 def e(s): return html.escape(str(s))
 for i,c in enumerate(cases):
     prev=cases[i-1] if i>0 else None; nxt=cases[i+1] if i+1<len(cases) else None
@@ -39,7 +46,7 @@ for i,c in enumerate(cases):
     if c['evidencia']:
         href=c['evidencia'] if c['evidencia'].startswith('http') else 'https://github.com/viniburilux/conjectures-observatory/blob/main/'+c['evidencia']
         evlink=f'<a class="btn" href="{e(href)}"><span lang="pt">Evidência pública no repositório</span><span lang="en">Public evidence in the repository</span></a>'
-    resumo=c['resumo_pt'] or c['proximo']
+    resumo=c['gancho_pt'] or c['resumo_pt'] or c['proximo']
     page=f'''<!doctype html><html lang="pt-BR" data-l="pt"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Caso {c['id']} · Observatório das Conjecturas</title>
@@ -63,7 +70,7 @@ h1{{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:14px 0}}
 .box{{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:22px}}
 .box h2{{margin:0 0 8px;font-size:15px;text-transform:uppercase;letter-spacing:.12em;color:var(--gold)}}
 .box p{{margin:0;color:#d8e6ed}}
-.btn{{display:inline-block;padding:12px 22px;border-radius:99px;background:var(--cyan);color:#06222b;font-weight:800;margin:6px 8px 0 0}}
+.btn{{display:inline-block;padding:10px 18px;font-size:14px;line-height:1.3;border-radius:99px;background:var(--cyan);color:#06222b;font-weight:800;margin:6px 8px 0 0}}
 .btn.ghost{{background:transparent;color:var(--cyan);border:1px solid var(--cyan)}}
 .pager{{display:flex;justify-content:space-between;gap:12px;padding:0 0 54px;flex-wrap:wrap}}
 @media(min-width:680px){{.grid{{grid-template-columns:1fr 1fr}}.box.wide{{grid-column:1/-1}}}}
@@ -72,20 +79,21 @@ h1{{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:14px 0}}
 <div class="sw"><button id="bpt" class="on" onclick="setL('pt')">PT</button><button id="ben" onclick="setL('en')">EN</button></div></div></nav>
 <header><div class="wrap"><div class="num">{c['id']}</div>
 <h1><span lang="pt">{e(c['titulo_pt'])}</span><span lang="en">{e(c['titulo_en'])}</span></h1>
-<p class="lead"><span lang="pt">{e(resumo)}</span><span lang="en">{e(c['resumo_en'] or resumo)}</span></p>
+<p class="lead"><span lang="pt">{e(resumo)}</span><span lang="en">{e(c['gancho_en'] or c['resumo_en'] or resumo)}</span></p>
 <div class="chips"><span class="chip"><b><span lang="pt">{e(dpt)}</span><span lang="en">{e(den)}</span></b></span>
-<span class="chip"><span lang="pt">Computação rodada: {e(c['computacao'])}</span><span lang="en">Computation run: {e(c['computacao'])}</span></span>
-<span class="chip"><span lang="pt">{c['canais']} canais abordados</span><span lang="en">{c['canais']} channels approached</span></span></div>
+<span class="chip"><span lang="pt">{'já testamos no computador' if c['computacao']=='sim' else 'ainda sem teste no computador'}</span><span lang="en">{'already tested on the computer' if c['computacao']=='sim' else 'no computer test yet'}</span></span>
+{('<span class="chip"><span lang="pt">'+str(c['canais'])+' laboratórios abordados</span><span lang="en">'+str(c['canais'])+' laboratories approached</span></span>') if c['canais'] else ''}</div>
 </div></header>
 <main class="wrap"><div class="grid">
-<div class="box wide"><h2><span lang="pt">O que a evidência já diz</span><span lang="en">What the evidence already says</span></h2>
-<p><span lang="pt">{e(resumo)}</span><span lang="en">{e(c['resumo_en'] or resumo)}</span></p></div>
-<div class="box"><h2><span lang="pt">Explicação rival, o que pode derrubar</span><span lang="en">Rival explanation, what could kill it</span></h2>
-<p><span lang="pt">O card público deste caso ainda não nomeia um rival único. Regra da casa: nenhum caso vai para bancada sem rival nomeado e critério de fracasso definido antes. O próximo passo abaixo é o que separa sinal de ilusão.</span><span lang="en">This case's public card does not yet name a single rival. House rule: no case goes to the bench without a named rival and failure criteria defined upfront. The next step below is what separates signal from illusion.</span></p></div>
-<div class="box"><h2><span lang="pt">Próximo teste que decide</span><span lang="en">Next deciding test</span></h2><p>{e(c['proximo'])}</p></div>
-<div class="box wide"><h2><span lang="pt">O pedido, quem entra aqui</span><span lang="en">The ask, who enters here</span></h2>
-<p>{e(c['capacidade'])}. <span lang="pt">Função, remuneração e autoria só com regras do programa e acordo escrito antes de qualquer proposta.</span><span lang="en">Role, payment and authorship only under programme rules and written agreement before any proposal.</span></p>
-<p>{evlink}<a class="btn ghost" href="{e(c['catalogo'])}"><span lang="pt">Conjectura original no catálogo</span><span lang="en">Original conjecture in the catalog</span></a>
+<div class="box wide"><h2><span lang="pt">O que já sabemos</span><span lang="en">What we already know</span></h2>
+<p><span lang="pt">{e(c['sabemos_pt'] or resumo)}</span><span lang="en">{e(c['sabemos_en'] or c['gancho_en'] or resumo)}</span></p></div>
+<div class="box"><h2><span lang="pt">O que pode ser ilusão</span><span lang="en">What could be illusion</span></h2>
+<p><span lang="pt">{e(c['ilusao_pt'])}</span><span lang="en">{e(c['ilusao_en'] or c['ilusao_pt'])}</span></p></div>
+<div class="box"><h2><span lang="pt">Próximo passo</span><span lang="en">Next step</span></h2>
+<p><span lang="pt">{e(c['proximo_pt'] or c['proximo'])}</span><span lang="en">{e(c['proximo_en'] or c['proximo_pt'] or c['proximo'])}</span></p></div>
+<div class="box wide"><h2><span lang="pt">Quem pode destravar</span><span lang="en">Who can unlock it</span></h2>
+<p><span lang="pt">{e(c['quem_pt'] or c['capacidade'])}</span><span lang="en">{e(c['quem_en'] or c['quem_pt'] or c['capacidade'])}</span></p>
+<p>{evlink}<a class="btn ghost" href="{e(c['catalogo'])}"><span lang="pt">Hipótese original na Anthropic</span><span lang="en">Original hypothesis at Anthropic</span></a>
 <a class="btn ghost" href="mailto:viniburilux@gmail.com?subject=Conjectures%20Observatory%3A%20case%20{c['id']}"><span lang="pt">Falar sobre este caso</span><span lang="en">Talk about this case</span></a></p></div>
 </div>
 <div class="pager">{f'<a href="{prev["id"]}.html">← Caso {prev["id"]}</a>' if prev else '<span></span>'}{f'<a href="{nxt["id"]}.html">Caso {nxt["id"]} →</a>' if nxt else ''}</div>
