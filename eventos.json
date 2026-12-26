@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "events": [
+    {
+      "event": "sono-233",
+      "kind": "evidencia",
+      "form": "materia",
+      "case": 233,
+      "day": "2026-12-25",
+      "proof": "https://doi.org/10.5281/zenodo.25621465",
+      "article": "casos/233.html",
+      "pt": {
+        "title": "Quando mais gente não resolve",
+        "what": "No sono, dois fenômenos podem deixar a mesma marca no exame. O estudo mostrou por que recrutar mais pessoas não separa essas explicações.",
+        "limit": "O sinal dos neurônios ainda não foi confirmado."
+      },
+      "en": {
+        "title": "When a larger study won’t answer the question",
+        "what": "During sleep, two phenomena can leave the same trace in a scan. The study showed why recruiting more people cannot tell them apart.",
+        "limit": "The neuronal signal has not been confirmed."
+      }
+    },
+    {
+      "event": "rotulo-229",
+      "kind": "descoberta",
+      "form": "ficha",
+      "case": 229,
+      "day": "2026-12-25",
+      "proof": "reanalises/229-contigs-humanos.md",
+      "article": null,
+      "pt": {
+        "title": "Quando o arquivo conta outra história",
+        "what": "Dois trechos rotulados como genes de rã são compatíveis com DNA humano. O nome do arquivo não resolve de onde veio a evidência.",
+        "limit": "O resultado não diz em que etapa isso aconteceu nem se a rã perdeu os genes."
+      },
+      "en": {
+        "title": "When the file tells a different story",
+        "what": "Two stretches labelled as frog genes are consistent with human DNA. The file label does not settle the origin of the evidence.",
+        "limit": "This does not identify where that happened or show whether the frog lost the genes."
+      }
+    },
+    {
+      "event": "ouvido-273",
+      "kind": "avanco",
+      "form": "atualizacao",
+      "case": 273,
+      "day": "2026-12-25",
+      "proof": "reanalises/273-coorte-idosa.md",
+      "article": "casos/273.html",
+      "pt": {
+        "title": "Uma nova leitura sobre as células do ouvido",
+        "what": "Dados de uma coorte de camundongos idosos reforçaram uma pista sobre onde alguns genes aparecem no ouvido interno.",
+        "limit": "A comparação não mostra o que os genes fazem nem isola um efeito da idade."
+      },
+      "en": {
+        "title": "A new look at the cells of the inner ear",
+        "what": "Data from a cohort of older mice strengthened a clue about where some genes are expressed in the inner ear.",
+        "limit": "The comparison does not show what those genes do or isolate an effect of age."
+      }
+    },
+    {
+      "event": "catalogo-270",
+      "kind": "marco",
+      "form": "marco",
+      "case": null,
+      "day": "2026-12-25",
+      "proof": "tabela-270.md",
+      "article": null,
+      "pt": {
+        "title": "As 270 perguntas ficaram navegáveis",
+        "what": "Agora dá para abrir a lista inteira e ver o que já tem trabalho registrado e o que ainda está aberto.",
+        "limit": "Mapear não é testar."
+      },
+      "en": {
+        "title": "All 270 questions are now traceable",
+        "what": "The complete catalogue shows where work is documented and where questions remain open.",
+        "limit": "Mapping is not testing."
+      }
+    },
+    {
+      "event": "alinhamento-233",
+      "kind": "metodo",
+      "form": "atualizacao",
+      "case": 233,
+      "day": "2026-12-25",
+      "proof": "https://doi.org/10.5281/zenodo.25621465",
+      "article": null,
+      "pt": {
+        "title": "O relógio dos exames virou parte da investigação",
+        "what": "A auditoria reconstruiu o alinhamento de 234 corridas de sono de 16 participantes. Isso mostrou o que precisa ser medido antes de ampliar o estudo.",
+        "limit": "Alinhamento melhor não identifica sozinho de onde vem o sinal."
+      },
+      "en": {
+        "title": "Timing became part of the investigation",
+        "what": "The audit rebuilt the timing alignment for 234 sleep runs from 16 participants. It showed what needs to be measured before scaling the study.",
+        "limit": "Better timing alone cannot identify the source of the signal."
+      }
+    },
+    {
+      "event": "proteina-281",
+      "kind": "colaboracao",
+      "form": "chamada",
+      "case": 281,
+      "day": "2026-12-22",
+      "proof": "casos/281-sarcalumenin-decisive-test.md",
+      "article": "casos/281.html",
+      "pt": {
+        "title": "A proteína do músculo que falta medir",
+        "what": "A análise de DNA e RNA indica o que procurar. O próximo passo pede uma equipe com amostras de músculo humano genotipadas e capacidade de medir a proteína.",
+        "limit": "Desenho de teste pronto não significa que o efeito foi medido."
+      },
+      "en": {
+        "title": "The muscle protein that still needs measuring",
+        "what": "DNA and RNA point to what to look for. The next step needs a team with genotyped human muscle samples and the ability to measure the protein.",
+        "limit": "A test design is not a protein measurement."
+      }
+    }
+  ]
+}
