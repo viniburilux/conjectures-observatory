@@ -100,8 +100,8 @@
  "movimentos": [
   {
    "data": "2026-12-25",
-   "pt": "Caso 229: dois trechos rotulados como gene de rã eram DNA humano. Caso 273 ganhou evidência em coorte idosa nova. Caso 296 produziu um nulo informativo. Três jeitos diferentes de reduzir incerteza.",
-   "en": "Case 229: two stretches labelled as frog genes were human DNA. Case 273 gained evidence in a new aged cohort. Case 296 produced an informative null. Three different ways to reduce uncertainty.",
+   "pt": "Caso 229: dois trechos rotulados como genes de rã são compatíveis com DNA humano. Caso 273 ganhou evidência em coorte idosa nova. Caso 296 produziu um nulo informativo. Três jeitos diferentes de reduzir incerteza.",
+   "en": "Case 229: two stretches labelled as frog genes are consistent with human DNA. Case 273 gained evidence in a new aged cohort. Case 296 produced an informative null. Three different ways to reduce uncertainty.",
    "link": "https://github.com/viniburilux/conjectures-observatory/blob/main/reanalises/229-contigs-humanos.md"
   },
   {
@@ -117,8 +117,8 @@
   },
   {
    "data": "2026-12-24",
-   "pt": "Caso 143: achamos um erro de cadastro numa base mundial de genomas. Um gene existe, mas o campo aparece vazio em quase todos os registros de um grupo inteiro. Quem confia no campo conclui errado.",
-   "en": "Case 143: we found a cataloguing error in a world genome database. A gene exists, but its field shows empty in almost every record of a whole group. Trusting the field leads to the wrong conclusion."
+   "pt": "Caso 143: numa base mundial de genomas, a marcação de um gene aparece muito menos num grupo inteiro de registros. É discrepância de anotação; campo vazio não prova ausência.",
+   "en": "Case 143: in a world genome database, a gene label shows up far less often across one whole group of records. That is an annotation discrepancy; an empty field is not proof of absence."
   },
   {
    "data": "2026-12-24",
@@ -171,13 +171,13 @@
   },
   {
    "data": "2026-12-23",
-   "pt": "Caso 233: reconstruímos o alinhamento entre cérebro e exame de imagem em 234 noites de sono registradas. O teste ficou mais duro e mais honesto.",
-   "en": "Case 233: we rebuilt the alignment between brain and imaging exam across 234 recorded sleep runs. The test got harder and more honest."
+   "pt": "Caso 233: reconstruímos o alinhamento entre cérebro e exame de imagem em 234 registros de sono com EEG e ressonância, de 16 participantes. O teste ficou mais duro e mais honesto.",
+   "en": "Case 233: we rebuilt the alignment between brain and imaging exam across 234 sleep runs with EEG and MRI, from 16 participants. The test got harder and more honest."
   },
   {
    "data": "2026-12-22",
-   "pt": "Caso 281 completo: plano de teste pronto, auditoria achou uma falha real, desenho corrigido e 8 laboratórios abordados no Brasil e fora.",
-   "en": "Case 281 complete: test plan ready, an audit found a real flaw, design corrected and 8 laboratories approached in Brazil and abroad."
+   "pt": "Caso 281: plano de teste publicado depois de uma auditoria que achou uma falha real, com 8 laboratórios abordados no Brasil e fora.",
+   "en": "Case 281: test plan published after an audit found a real flaw, with 8 laboratories approached in Brazil and abroad."
   },
   {
    "data": "2026-12-22",
