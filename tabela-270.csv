@@ -242,7 +242,7 @@ id,versao_catalogo,cobertura,destino_observatorio,rota,experimento_computacional
 293,3,proveniencia,veredito-documental,proveniencia,false,0,,https://conjectures.claude.com/genome-gazing/293,veredito-documental
 294,3,fora_escopo,sem-veredito,fora-do-recorte-da-passagem-documental,false,0,,https://conjectures.claude.com/genome-gazing/294,
 295,3,fora_escopo,sem-veredito,fora-do-recorte-da-passagem-documental,false,0,,https://conjectures.claude.com/genome-gazing/295,
-296,3,proveniencia,bloqueio-externo,literatura,true,0,,https://conjectures.claude.com/genome-gazing/296,nulo-informativo
+296,3,proveniencia,bloqueio-externo,literatura,true,0,,https://conjectures.claude.com/genome-gazing/296,
 297,4,proveniencia,bloqueio-externo,dados-reanalise,false,0,,https://conjectures.claude.com/genome-gazing/297,
 298,3,fora_escopo,sem-veredito,fora-do-recorte-da-passagem-documental,false,0,,https://conjectures.claude.com/genome-gazing/298,
 300,1,fora_escopo,sem-veredito,fora-do-recorte-da-passagem-documental,false,0,,https://conjectures.claude.com/genome-gazing/300,
