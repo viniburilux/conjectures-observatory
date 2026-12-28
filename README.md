@@ -8,6 +8,7 @@ The 270 Anthropic Claude Conjectures are the test field for a larger scientific 
 
 ## Auditability first
 
+- `enriquecer-casos.py` and `gerar-resultados.py` run after `gerar-paginas-casos.py`: they put the conjecture number in each case title, add verdict-first descriptions, canonical links and JSON-LD, build the verdicts page and the sitemap. They never rewrite case content and are safe to re-run.
 - [tabela-270.csv](tabela-270.csv): all 270 catalogue IDs, one row each, with coverage, Observatory destination, work route, whether a computational experiment ran, channels approached and links. Explained in [tabela-270.md](tabela-270.md).
 - Coverage is not a scientific verdict for every ID. The coverage partition is 37 route or prior work + 28 provenance + 3 literature + 162 outside the scope of one documentary pass + 40 scope review = 270. Each row also carries a separate verdict column: 21 documentary verdicts, 5 informative nulls and 244 empty, which is the 244 cases still without a scientific verdict. Separately, 67 cases have some documented work. Scope exclusion is not pruning, null or refutation.
 - [dados.json](dados.json) is the single source for aggregate numbers used by the narrative page, the institutional page and this README. Public snapshot dated 28 December 2026: 47 public cases, 23 of those 47 with a recorded computational experiment, 43 experiments marked across the full 270 table including eight dossiers outside the snapshot, 30 laboratory or institution channels approached, 0 substantive replies and 0 joint proposals so far. The public layer is an editorial snapshot, not a real-time mirror of private work.
@@ -38,6 +39,7 @@ Anthropic's programme funds eligible institutions, not this Observatory directly
 ## Pages
 
 - Narrative page: https://viniburilux.github.io/conjectures-observatory/
+- Verdicts by conjecture, one row per conjecture with a recorded state: https://viniburilux.github.io/conjectures-observatory/resultados/
 - Institutional page: https://viniburilux.github.io/conjectures-observatory/institucional/
 
 Built by Vini Buri with AI agents under human direction and audit. Public layer: method, sources, identified data, limitations, results and corrections. Working notes that are not ready for publication stay out of this repository.
