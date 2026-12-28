@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25",
+ "atualizado": "2026-12-28",
  "fonte": "casos-vivos.md + dados.json",
  "casos": [
   {
@@ -1034,7 +1034,7 @@
    "quem_en": "Whoever maintains the database or a group that studies the inner ear.",
    "resumo_pt": "",
    "resumo_en": "",
-   "destino": "sustentado",
+   "destino": "bloqueio-externo",
    "estado": "bloqueado-parcial",
    "computacao": "sim",
    "canais": 0,
@@ -1044,7 +1044,8 @@
    "evidencia": "reanalises/rodada-2026-12-24-noite.md",
    "evidencia_label": "reanalises/rodada-2026-12-24-noite.md",
    "catalogo": "https://conjectures.claude.com/genome-gazing/273",
-   "pagina": "casos/273.html"
+   "pagina": "casos/273.html",
+   "veredito": null
   },
   {
    "id": 281,
@@ -1150,7 +1151,7 @@
    "quem_en": "A human genetics partner with access to the study summaries.",
    "resumo_pt": "",
    "resumo_en": "",
-   "destino": "em-investigacao",
+   "destino": "bloqueio-externo",
    "estado": "ativo",
    "computacao": "não registrado como rodado",
    "canais": 0,
@@ -1160,7 +1161,8 @@
    "evidencia": "reanalises/292-foxred2-gckd-matrix-coverage.md",
    "evidencia_label": "reanalises/292-foxred2-gckd-matrix-coverage.md",
    "catalogo": "https://conjectures.claude.com/genome-gazing/292",
-   "pagina": "casos/292.html"
+   "pagina": "casos/292.html",
+   "veredito": null
   },
   {
    "id": 296,
@@ -1189,7 +1191,8 @@
    "evidencia": "",
    "evidencia_label": "",
    "catalogo": "https://conjectures.claude.com/genome-gazing/296",
-   "pagina": "casos/296.html"
+   "pagina": "casos/296.html",
+   "veredito": "nulo-informativo"
   },
   {
    "id": 297,

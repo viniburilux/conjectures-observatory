@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25",
+ "atualizado": "2026-12-28",
  "numeros": {
   "aceites_2026": 7,
   "canais_abordados": 30,
@@ -17,13 +17,13 @@
   "propostas_conjuntas": 0,
   "catalogo_total": 270,
   "cobertura_ids": 270,
-  "sem_veredito_cientifico": 203,
-  "vereditos_documentais": 20,
-  "rota_ou_trabalho_anterior": 38,
+  "sem_veredito_cientifico": 243,
+  "vereditos_documentais": 21,
+  "rota_ou_trabalho_anterior": 3,
   "casos_com_algum_trabalho": 67,
   "casos_publicos_fotografia": 46,
   "experimentos_entre_casos_publicos": 22,
-  "experimentos_tabela_270": 30
+  "experimentos_tabela_270": 43
  },
  "casos": [
   {
@@ -195,5 +195,5 @@
    "en": "I'M DONE published. Seven international acceptances, no degree, and the decision to build in public from now on."
   }
  ],
- "fotografia_publica": "2026-12-25"
+ "fotografia_publica": "2026-12-28"
 }
