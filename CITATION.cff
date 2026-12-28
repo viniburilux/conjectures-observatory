@@ -13,6 +13,9 @@ references:
   - type: article
     title: "Case 233 preprint"
     doi: "10.5281/zenodo.25621465"
+  - type: article
+    title: "Motif-specific mRNA excision in human cells: an independent recount, a held-out test, and how much of the MITD1 proposal the evidence carries"
+    doi: "10.5281/zenodo.25703492"
 version: "2026-12-25"
 date-released: "2026-12-25"
 keywords:

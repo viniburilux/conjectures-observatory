@@ -14,6 +14,7 @@ The 270 Anthropic Claude Conjectures are the test field for a larger scientific 
 - [casos-vivos.md](casos-vivos.md): one card per public snapshot case, destination, next executable step and partner capability required.
 - [reanalises/dossies-laterais-2026-12-24.md](reanalises/dossies-laterais-2026-12-24.md): eight investigated dossiers beyond the 46-case snapshot.
 - Case 233 preprint: https://doi.org/10.5281/zenodo.25621465
+- Case 322 preprint and reanalysis package: https://doi.org/10.5281/zenodo.25703492
 - [o-que-erramos.md](o-que-erramos.md): public corrections, including 188 and 233.
 - [LICENSE](LICENSE) and [CITATION.cff](CITATION.cff): reuse and citation terms.
 
