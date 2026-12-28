@@ -1,0 +1,88 @@
+{
+ "painel_genes": 2000,
+ "mitd1_gene": "ENSG00000158411.11",
+ "por_condicao": {
+  "BLANK": {
+   "run": "SRR12504982",
+   "label_cego": "A",
+   "reads_stream": 2000000,
+   "mapped": 1581465,
+   "panel_reads": 1053952,
+   "panel_frac_mapped": 0.6664402942840973,
+   "sites_motivo_painel": 154,
+   "sites_controle_painel": 210,
+   "taxa_motivo_por_Mpainel": 146.11671119747388,
+   "taxa_controle_por_Mpainel": 199.25006072382803,
+   "mitd1_reads": 43,
+   "mitd1_frac_mapped": 2.7189978911958214e-05
+  },
+  "MITD1si1": {
+   "run": "SRR12504980",
+   "label_cego": "B",
+   "reads_stream": 2000000,
+   "mapped": 1579679,
+   "panel_reads": 1056964,
+   "panel_frac_mapped": 0.6691004944675469,
+   "sites_motivo_painel": 148,
+   "sites_controle_painel": 230,
+   "taxa_motivo_por_Mpainel": 140.02369049466208,
+   "taxa_controle_por_Mpainel": 217.6043838768397,
+   "mitd1_reads": 20,
+   "mitd1_frac_mapped": 1.2660800073939072e-05
+  },
+  "MITD1si2": {
+   "run": "SRR12504979",
+   "label_cego": "C",
+   "reads_stream": 2000000,
+   "mapped": 1579959,
+   "panel_reads": 1060659,
+   "panel_frac_mapped": 0.6713205849012538,
+   "sites_motivo_painel": 127,
+   "sites_controle_painel": 230,
+   "taxa_motivo_por_Mpainel": 119.73688056199023,
+   "taxa_controle_por_Mpainel": 216.84631912801382,
+   "mitd1_reads": 8,
+   "mitd1_frac_mapped": 5.06342253185051e-06
+  },
+  "NC": {
+   "run": "SRR12504981",
+   "label_cego": "D",
+   "reads_stream": 2000000,
+   "mapped": 1579662,
+   "panel_reads": 1054939,
+   "panel_frac_mapped": 0.667825775387393,
+   "sites_motivo_painel": 154,
+   "sites_controle_painel": 254,
+   "taxa_motivo_por_Mpainel": 145.98000453106766,
+   "taxa_controle_por_Mpainel": 240.77221526552722,
+   "mitd1_reads": 45,
+   "mitd1_frac_mapped": 2.8487106735491515e-05
+  },
+  "MITD1si3": {
+   "run": "SRR12504978",
+   "label_cego": "E",
+   "reads_stream": 2000000,
+   "mapped": 1581709,
+   "panel_reads": 1054393,
+   "panel_frac_mapped": 0.6666162992054796,
+   "sites_motivo_painel": 112,
+   "sites_controle_painel": 209,
+   "taxa_motivo_por_Mpainel": 106.22225299295424,
+   "taxa_controle_por_Mpainel": 198.21831138863783,
+   "mitd1_reads": 20,
+   "mitd1_frac_mapped": 1.2644550925612738e-05
+  }
+ },
+ "criterios": {
+  "razao_motivo_si_NC": 0.8356916762339133,
+  "razao_motivo_si_BLANK": 0.83490980383708,
+  "razao_controle_si_NC": 0.8758887367129335,
+  "razao_controle_si_BLANK": 1.0584171000921414,
+  "mitd1_si_sobre_NC": 0.3553510928456448,
+  "mitd1_si_sobre_BLANK": 0.3723035072313114,
+  "criterio_motivo": false,
+  "criterio_controle": true,
+  "nc_sitios_motivo": 154,
+  "subdimensionado": false
+ }
+}

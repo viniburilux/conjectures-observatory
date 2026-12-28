@@ -1,0 +1,60 @@
+{
+ "conjectura": 322,
+ "data": "2026-12-27",
+ "t24_recontagem": {
+  "razao_si_NC": 0.836,
+  "razao_si_BLANK": 0.835,
+  "criterio": "<=0.25",
+  "veredito": "nao reproduz nesta execucao",
+  "nc_sitios_motivo_painel": 154
+ },
+ "heldout_786O": {
+  "estudo": "PRJNA886429",
+  "rr_motivo": 1.01,
+  "ic95": [
+   0.82,
+   1.26
+  ],
+  "rr_controle": 0.93,
+  "knockdown_reads_mitd1_si": 10.3,
+  "knockdown_reads_mitd1_controle": 38.0,
+  "veredito": "nulo informativo"
+ },
+ "k562_pagina": {
+  "rr": 0.78,
+  "ic95": [
+   0.31,
+   1.6
+  ],
+  "veredito": "nulo subdimensionado"
+ },
+ "transferencia_candidatos_t24": {
+  "candidatos_motivo": 52,
+  "razao_si_NC_motivo": 0.705,
+  "razao_si_NC_controle_interno": 0.669,
+  "rr_786O_candidatos": 1.11,
+  "rr_786O_controle_interno": 0.98
+ },
+ "vps4ab_hct116": {
+  "estudo": "PRJNA526245",
+  "plataforma": "Ion Torrent single-end",
+  "reads_por_run": 1000000,
+  "motivo_por_M_siCTRL": 21.3,
+  "motivo_por_M_siVPS4AB": 69.2,
+  "razao_motivo": 3.24,
+  "controle_por_M_siCTRL": 35.6,
+  "controle_por_M_siVPS4AB": 53.7,
+  "razao_controle": 1.51,
+  "razao_de_razoes": 2.15,
+  "primario_candidatos": "inconclusivo, zero sitios candidatos em todos os runs"
+ },
+ "classificacao": {
+  "scars_classe_real": "confirmada",
+  "mitd1_t24": "enfraquecida/inconclusiva",
+  "mitd1_geral_efeito_grande": "refutada",
+  "mitd1_nuclease": "inconclusiva",
+  "perder_escrt_sobe_scars": "sinal novo, inconclusivo primario",
+  "locus_animal": "inconclusiva nesta investigacao",
+  "residuo_127": "enfraquecida"
+ }
+}

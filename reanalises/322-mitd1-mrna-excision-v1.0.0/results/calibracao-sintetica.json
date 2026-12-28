@@ -1,0 +1,30 @@
+{
+ "data": "2026-12-24",
+ "delecao_controle": {
+  "classificados_controle": 1193,
+  "classificados_motivo": 375,
+  "frac_motivo": 0.188,
+  "reads": 2000
+ },
+ "desenho": "2000 reads 150nt com delecao-motivo 50-500nt erro 0,5%; 2000 delecao sem motivo; 2000 intactos; transcritos protein_coding >3000nt, sementes fixas nos scripts synthetic.py/synth_control.py",
+ "intacto": {
+  "classificados_controle": 0,
+  "classificados_motivo": 0,
+  "reads": 2000
+ },
+ "nota": "375/2000 em parte e ambiguidade de representacao +-2nt inerente a definicao micro-homologia 0-2, nao so erro do detector. Detector simetrico entre runs.",
+ "scar_motivo": {
+  "classificados_controle": 23,
+  "classificados_motivo": 1338,
+  "reads": 2000,
+  "recall_motivo": 0.669
+ },
+ "com_exclusao_fronteira_exon": {
+  "scar_motivo_recall": 0.6345,
+  "scar_motivo_n": 1269,
+  "controle_frac_motivo": 0.171,
+  "controle_n_motivo": 342,
+  "intacto_fp": 0,
+  "transcritos_com_fronteiras": "19743/22820"
+ }
+}

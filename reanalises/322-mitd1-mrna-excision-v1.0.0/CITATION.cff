@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Cite this independent reanalysis of Claude Conjecture 322."
+title: "Motif-specific mRNA excision in human cells: an independent recount, a held-out test, and how much of the MITD1 proposal the evidence carries"
+abstract: "Independent reanalysis of Claude Conjecture 322 (MITD1 and motif-specific mRNA excision): pre-registered recount of the T24 discovery experiment, a held-out test in 786-O with replicates, an independent count of the ESCRT direction in HCT116, and a sensitivity analysis of the resulting small-count ratio. Content CC BY 4.0, code MIT."
+authors:
+  - family-names: "Buri Lux"
+    given-names: "Vinicius"
+    affiliation: "LuxVerso Research Initiative"
+    orcid: "https://orcid.org/0009-0000-6006-1516"
+    email: "viniburilux@gmail.com"
+date-released: 2026-12-27
+version: 1.0.0
+license: CC-BY-4.0
+keywords:
+  - MITD1
+  - mRNA excision
+  - scars
+  - ESCRT
+  - reproducibility
+  - pre-registration
+  - Claude Conjectures
+type: software

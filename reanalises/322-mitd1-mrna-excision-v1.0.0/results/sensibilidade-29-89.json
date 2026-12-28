@@ -1,0 +1,181 @@
+{
+ "estudo": "PRJNA526245",
+ "fonte": "results/vps4-contagem.json",
+ "agregado": {
+  "siCTRL": {
+   "runs": [
+    "SRR8700969",
+    "SRR8700978"
+   ],
+   "mapped_mapq30": 1263091,
+   "motivo": 29,
+   "controle": 53,
+   "motivo_por_M": 22.959549232794785,
+   "controle_por_M": 41.96055549441806
+  },
+  "siVPS4AB": {
+   "runs": [
+    "SRR8700975",
+    "SRR8700984"
+   ],
+   "mapped_mapq30": 1231252,
+   "motivo": 89,
+   "controle": 74,
+   "motivo_por_M": 72.2841465435183,
+   "controle_por_M": 60.10142521595904
+  }
+ },
+ "razao_motivo": {
+  "valor": 3.14832603247583,
+  "ic95_logwald": [
+   2.070489330309883,
+   4.78725326504412
+  ],
+  "ic95_bootstrap_poisson": [
+   2.1249937346004604,
+   5.015310883194956
+  ]
+ },
+ "razao_controle": {
+  "valor": 1.4323314958009608,
+  "ic95_logwald": [
+   1.0066264657723898,
+   2.0380683238734782
+  ]
+ },
+ "razao_de_razoes": {
+  "valor": 2.1980428704566632,
+  "ic95_logwald": [
+   1.2710175936125756,
+   3.8012003017466065
+  ]
+ },
+ "binomial_condicional": {
+  "k": 89,
+  "n": 118,
+  "p_unilateral": 1.4115174972058567e-08
+ },
+ "por_run": [
+  {
+   "run": "SRR8700969",
+   "condicao": "siCTRL",
+   "titulo": "1_siCTRL#1",
+   "mapped_mapq30": 628567,
+   "reads_motivo": 10,
+   "reads_controle": 25,
+   "motivo_por_M": 15.909202996657477,
+   "controle_por_M": 39.77300749164369
+  },
+  {
+   "run": "SRR8700978",
+   "condicao": "siCTRL",
+   "titulo": "2_siCTRL#1",
+   "mapped_mapq30": 634524,
+   "reads_motivo": 19,
+   "reads_controle": 28,
+   "motivo_por_M": 29.943705833033896,
+   "controle_por_M": 44.1275664907868
+  },
+  {
+   "run": "SRR8700975",
+   "condicao": "siVPS4AB",
+   "titulo": "1_siVPS4AB#1",
+   "mapped_mapq30": 605969,
+   "reads_motivo": 50,
+   "reads_controle": 41,
+   "motivo_por_M": 82.51247176010654,
+   "controle_por_M": 67.66022684328736
+  },
+  {
+   "run": "SRR8700984",
+   "condicao": "siVPS4AB",
+   "titulo": "2_siVPS4AB#1",
+   "mapped_mapq30": 625283,
+   "reads_motivo": 39,
+   "reads_controle": 33,
+   "motivo_por_M": 62.371758067946836,
+   "controle_por_M": 52.7761029805704
+  }
+ ],
+ "pares_pareados": [
+  {
+   "ctrl": "SRR8700969",
+   "vps4": "SRR8700975",
+   "razao": 5.186461683683488
+  },
+  {
+   "ctrl": "SRR8700978",
+   "vps4": "SRR8700984",
+   "razao": 2.0829672324371526
+  }
+ ],
+ "fragilidade_controle": [
+  {
+   "controle_eventos": 19,
+   "delta": -10,
+   "razao": 4.805339733778898
+  },
+  {
+   "controle_eventos": 24,
+   "delta": -5,
+   "razao": 3.804227289241628
+  },
+  {
+   "controle_eventos": 27,
+   "delta": -2,
+   "razao": 3.3815353682147804
+  },
+  {
+   "controle_eventos": 29,
+   "delta": 0,
+   "razao": 3.14832603247583
+  },
+  {
+   "controle_eventos": 31,
+   "delta": 2,
+   "razao": 2.9452082239290025
+  },
+  {
+   "controle_eventos": 34,
+   "delta": 5,
+   "razao": 2.685336910052914
+  },
+  {
+   "controle_eventos": 39,
+   "delta": 10,
+   "razao": 2.3410629472256175
+  },
+  {
+   "controle_eventos": 46,
+   "delta": 17,
+   "razao": 1.9848142378651972
+  }
+ ],
+ "fragilidade_perturbado": [
+  {
+   "perturbado_eventos": 69,
+   "delta": -20,
+   "razao": 2.440837036413846
+  },
+  {
+   "perturbado_eventos": 79,
+   "delta": -10,
+   "razao": 2.7945815344448377
+  },
+  {
+   "perturbado_eventos": 89,
+   "delta": 0,
+   "razao": 3.14832603247583
+  },
+  {
+   "perturbado_eventos": 99,
+   "delta": 10,
+   "razao": 3.5020705305068223
+  }
+ ],
+ "correcao_contaminacao_0_171": {
+  "razao": 3.9283861461280525,
+  "contaminacao": 0.171
+ },
+ "nota": "O resumo interno anterior a esta analise reportou razao 3.24 e controle 1.51; esses valores nao se reproduzem deste arquivo congelado. Razao agrupada 3.15, media das razoes por run 3.16. Os denominadores do resumo anterior nao sao reconstruiveis do JSON depositado."
+}

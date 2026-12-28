@@ -1,0 +1,3165 @@
+{
+ "data": "2026-12-24T08:43:31.271780+00:00",
+ "bases": {
+  "ENA": {
+   "MITD1": {
+    "query": "tax_eq(9606) AND library_strategy=\"RNA-Seq\" AND (sample_title=\"*MITD1*\" OR experiment_title=\"*MITD1*\")",
+    "runs": 9,
+    "estudos": [
+     "PRJNA658813",
+     "PRJNA886429"
+    ]
+   },
+   "IST1": {
+    "query": "tax_eq(9606) AND library_strategy=\"RNA-Seq\" AND (sample_title=\"*IST1*\" OR experiment_title=\"*IST1*\")",
+    "runs": 203,
+    "estudos": [
+     "PRJEB100717",
+     "PRJNA1128724",
+     "PRJNA1172186",
+     "PRJNA1307311",
+     "PRJNA1314575",
+     "PRJNA1375866",
+     "PRJNA1509191",
+     "PRJNA1553232",
+     "PRJNA416132",
+     "PRJNA531606",
+     "PRJNA564917",
+     "PRJNA674374",
+     "PRJNA738459",
+     "PRJNA772191",
+     "PRJNA778270",
+     "PRJNA784607",
+     "PRJNA841591",
+     "PRJNA851828",
+     "PRJNA916898",
+     "PRJNA951479",
+     "PRJNA958232"
+    ]
+   },
+   "VPS4A": {
+    "query": "tax_eq(9606) AND library_strategy=\"RNA-Seq\" AND (sample_title=\"*VPS4A*\" OR experiment_title=\"*VPS4A*\")",
+    "runs": 17,
+    "estudos": [
+     "PRJNA526245"
+    ]
+   },
+   "VPS4B": {
+    "query": "tax_eq(9606) AND library_strategy=\"RNA-Seq\" AND (sample_title=\"*VPS4B*\" OR experiment_title=\"*VPS4B*\")",
+    "runs": 8,
+    "estudos": [
+     "PRJNA526245"
+    ]
+   },
+   "CHMP1A": {
+    "query": "tax_eq(9606) AND library_strategy=\"RNA-Seq\" AND (sample_title=\"*CHMP1A*\" OR experiment_title=\"*CHMP1A*\")",
+    "runs": 8,
+    "estudos": [
+     "PRJNA476335"
+    ]
+   },
+   "CHMP1B": {
+    "query": "tax_eq(9606) AND library_strategy=\"RNA-Seq\" AND (sample_title=\"*CHMP1B*\" OR experiment_title=\"*CHMP1B*\")",
+    "runs": 0,
+    "estudos": []
+   },
+   "CHMP2A": {
+    "query": "tax_eq(9606) AND library_strategy=\"RNA-Seq\" AND (sample_title=\"*CHMP2A*\" OR experiment_title=\"*CHMP2A*\")",
+    "runs": 6,
+    "estudos": [
+     "PRJNA734156"
+    ]
+   },
+   "CHMP2B": {
+    "query": "tax_eq(9606) AND library_strategy=\"RNA-Seq\" AND (sample_title=\"*CHMP2B*\" OR experiment_title=\"*CHMP2B*\")",
+    "runs": 29,
+    "estudos": [
+     "PRJNA889413"
+    ]
+   },
+   "CHMP3": {
+    "query": "tax_eq(9606) AND library_strategy=\"RNA-Seq\" AND (sample_title=\"*CHMP3*\" OR experiment_title=\"*CHMP3*\")",
+    "runs": 0,
+    "estudos": []
+   },
+   "CHMP4A": {
+    "query": "tax_eq(9606) AND library_strategy=\"RNA-Seq\" AND (sample_title=\"*CHMP4A*\" OR experiment_title=\"*CHMP4A*\")",
+    "runs": 0,
+    "estudos": []
+   },
+   "CHMP4B": {
+    "query": "tax_eq(9606) AND library_strategy=\"RNA-Seq\" AND (sample_title=\"*CHMP4B*\" OR experiment_title=\"*CHMP4B*\")",
+    "runs": 0,
+    "estudos": []
+   },
+   "CHMP4C": {
+    "query": "tax_eq(9606) AND library_strategy=\"RNA-Seq\" AND (sample_title=\"*CHMP4C*\" OR experiment_title=\"*CHMP4C*\")",
+    "runs": 0,
+    "estudos": []
+   },
+   "CHMP5": {
+    "query": "tax_eq(9606) AND library_strategy=\"RNA-Seq\" AND (sample_title=\"*CHMP5*\" OR experiment_title=\"*CHMP5*\")",
+    "runs": 0,
+    "estudos": []
+   },
+   "CHMP6": {
+    "query": "tax_eq(9606) AND library_strategy=\"RNA-Seq\" AND (sample_title=\"*CHMP6*\" OR experiment_title=\"*CHMP6*\")",
+    "runs": 0,
+    "estudos": []
+   },
+   "CHMP7": {
+    "query": "tax_eq(9606) AND library_strategy=\"RNA-Seq\" AND (sample_title=\"*CHMP7*\" OR experiment_title=\"*CHMP7*\")",
+    "runs": 12,
+    "estudos": [
+     "PRJNA1069013"
+    ]
+   },
+   "ESCRT": {
+    "query": "tax_eq(9606) AND library_strategy=\"RNA-Seq\" AND (sample_title=\"*ESCRT*\" OR experiment_title=\"*ESCRT*\")",
+    "runs": 0,
+    "estudos": []
+   }
+  },
+  "sra": {
+   "MITD1": {
+    "term": "MITD1 AND \"Homo sapiens\"[orgn]",
+    "count": 7
+   },
+   "IST1": {
+    "term": "IST1 AND \"Homo sapiens\"[orgn]",
+    "count": 6
+   },
+   "VPS4A": {
+    "term": "VPS4A AND \"Homo sapiens\"[orgn]",
+    "count": 39
+   },
+   "VPS4B": {
+    "term": "VPS4B AND \"Homo sapiens\"[orgn]",
+    "count": 38
+   },
+   "CHMP1A": {
+    "term": "CHMP1A AND \"Homo sapiens\"[orgn]",
+    "count": 17
+   },
+   "CHMP1B": {
+    "term": "CHMP1B AND \"Homo sapiens\"[orgn]",
+    "count": 0
+   },
+   "CHMP2A": {
+    "term": "CHMP2A AND \"Homo sapiens\"[orgn]",
+    "count": 38
+   },
+   "CHMP2B": {
+    "term": "CHMP2B AND \"Homo sapiens\"[orgn]",
+    "count": 31
+   },
+   "CHMP3": {
+    "term": "CHMP3 AND \"Homo sapiens\"[orgn]",
+    "count": 2
+   },
+   "CHMP4A": {
+    "term": "CHMP4A AND \"Homo sapiens\"[orgn]",
+    "count": 0
+   },
+   "CHMP4B": {
+    "term": "CHMP4B AND \"Homo sapiens\"[orgn]",
+    "count": 1
+   },
+   "CHMP4C": {
+    "term": "CHMP4C AND \"Homo sapiens\"[orgn]",
+    "count": 0
+   },
+   "CHMP5": {
+    "term": "CHMP5 AND \"Homo sapiens\"[orgn]",
+    "count": 25
+   },
+   "CHMP6": {
+    "term": "CHMP6 AND \"Homo sapiens\"[orgn]",
+    "count": 1
+   },
+   "CHMP7": {
+    "term": "CHMP7 AND \"Homo sapiens\"[orgn]",
+    "count": 20
+   },
+   "ESCRT": {
+    "term": "ESCRT AND \"Homo sapiens\"[orgn]",
+    "count": 88
+   }
+  },
+  "gds": {
+   "MITD1": {
+    "term": "MITD1 AND \"Homo sapiens\"[orgn] AND (knockdown OR siRNA OR shRNA OR CRISPR OR knockout)",
+    "count": 1
+   },
+   "IST1": {
+    "term": "IST1 AND \"Homo sapiens\"[orgn] AND (knockdown OR siRNA OR shRNA OR CRISPR OR knockout)",
+    "count": 1
+   },
+   "VPS4A": {
+    "term": "VPS4A AND \"Homo sapiens\"[orgn] AND (knockdown OR siRNA OR shRNA OR CRISPR OR knockout)",
+    "count": 39
+   },
+   "VPS4B": {
+    "term": "VPS4B AND \"Homo sapiens\"[orgn] AND (knockdown OR siRNA OR shRNA OR CRISPR OR knockout)",
+    "count": 39
+   },
+   "CHMP1A": {
+    "term": "CHMP1A AND \"Homo sapiens\"[orgn] AND (knockdown OR siRNA OR shRNA OR CRISPR OR knockout)",
+    "count": 0
+   },
+   "CHMP1B": {
+    "term": "CHMP1B AND \"Homo sapiens\"[orgn] AND (knockdown OR siRNA OR shRNA OR CRISPR OR knockout)",
+    "count": 0
+   },
+   "CHMP2A": {
+    "term": "CHMP2A AND \"Homo sapiens\"[orgn] AND (knockdown OR siRNA OR shRNA OR CRISPR OR knockout)",
+    "count": 3
+   },
+   "CHMP2B": {
+    "term": "CHMP2B AND \"Homo sapiens\"[orgn] AND (knockdown OR siRNA OR shRNA OR CRISPR OR knockout)",
+    "count": 2
+   },
+   "CHMP3": {
+    "term": "CHMP3 AND \"Homo sapiens\"[orgn] AND (knockdown OR siRNA OR shRNA OR CRISPR OR knockout)",
+    "count": 1
+   },
+   "CHMP4A": {
+    "term": "CHMP4A AND \"Homo sapiens\"[orgn] AND (knockdown OR siRNA OR shRNA OR CRISPR OR knockout)",
+    "count": 0
+   },
+   "CHMP4B": {
+    "term": "CHMP4B AND \"Homo sapiens\"[orgn] AND (knockdown OR siRNA OR shRNA OR CRISPR OR knockout)",
+    "count": 1
+   },
+   "CHMP4C": {
+    "term": "CHMP4C AND \"Homo sapiens\"[orgn] AND (knockdown OR siRNA OR shRNA OR CRISPR OR knockout)",
+    "count": 0
+   },
+   "CHMP5": {
+    "term": "CHMP5 AND \"Homo sapiens\"[orgn] AND (knockdown OR siRNA OR shRNA OR CRISPR OR knockout)",
+    "count": 10
+   },
+   "CHMP6": {
+    "term": "CHMP6 AND \"Homo sapiens\"[orgn] AND (knockdown OR siRNA OR shRNA OR CRISPR OR knockout)",
+    "count": 0
+   },
+   "CHMP7": {
+    "term": "CHMP7 AND \"Homo sapiens\"[orgn] AND (knockdown OR siRNA OR shRNA OR CRISPR OR knockout)",
+    "count": 0
+   },
+   "ESCRT": {
+    "term": "ESCRT AND \"Homo sapiens\"[orgn] AND (knockdown OR siRNA OR shRNA OR CRISPR OR knockout)",
+    "count": 12
+   }
+  }
+ },
+ "ena_estudos": [
+  {
+   "study": "PRJEB100717",
+   "genes_buscados": [
+    "IST1"
+   ],
+   "n_runs_titulo": 40,
+   "titulos": [
+    "Delta C 1",
+    "Delta C 2",
+    "Delta C 3",
+    "Delta C 4",
+    "Delta N 1",
+    "Delta N 2",
+    "Delta N 3",
+    "Delta N 4",
+    "Delta bHLH 1",
+    "Delta bHLH 2",
+    "Delta bHLH 3",
+    "Delta bHLH 4",
+    "TWIST1 monomer 1",
+    "TWIST1 monomer 2",
+    "TWIST1 monomer 3",
+    "TWIST1 monomer 4",
+    "TWIST1-E12 1",
+    "TWIST1-E12 2",
+    "TWIST1-E12 3",
+    "TWIST1-E12 4",
+    "TWIST1-E47 1",
+    "TWIST1-E47 2",
+    "TWIST1-E47 3",
+    "TWIST1-E47 4",
+    "TWIST1-TWIST1 1",
+    "TWIST1-TWIST1 2",
+    "TWIST1-TWIST1 3",
+    "TWIST1-TWIST1 4",
+    "mycTWIST1 1",
+    "mycTWIST1 2",
+    "mycTWIST1 3",
+    "mycTWIST1 4",
+    "pLJM1 1",
+    "pLJM1 2",
+    "pLJM1 3",
+    "pLJM1 4",
+    "pWPI 1",
+    "pWPI 2",
+    "pWPI 3",
+    "pWPI 4"
+   ],
+   "runs": [
+    {
+     "run": "ERR15699283",
+     "sample_title": "Delta bHLH 1",
+     "read_count": "110398390",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/083/ERR15699283/ERR15699283_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/083/ERR15699283/ERR15699283_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699284",
+     "sample_title": "Delta bHLH 2",
+     "read_count": "129545706",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/084/ERR15699284/ERR15699284_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/084/ERR15699284/ERR15699284_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699285",
+     "sample_title": "Delta bHLH 3",
+     "read_count": "98034564",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/085/ERR15699285/ERR15699285_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/085/ERR15699285/ERR15699285_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699286",
+     "sample_title": "Delta bHLH 4",
+     "read_count": "169436556",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/086/ERR15699286/ERR15699286_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/086/ERR15699286/ERR15699286_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699287",
+     "sample_title": "Delta C 1",
+     "read_count": "156210052",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/087/ERR15699287/ERR15699287_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/087/ERR15699287/ERR15699287_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699288",
+     "sample_title": "Delta C 2",
+     "read_count": "168828812",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/088/ERR15699288/ERR15699288_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/088/ERR15699288/ERR15699288_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699289",
+     "sample_title": "Delta C 3",
+     "read_count": "117393368",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/089/ERR15699289/ERR15699289_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/089/ERR15699289/ERR15699289_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699290",
+     "sample_title": "Delta C 4",
+     "read_count": "155196720",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/090/ERR15699290/ERR15699290_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/090/ERR15699290/ERR15699290_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699291",
+     "sample_title": "Delta N 1",
+     "read_count": "143117458",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/091/ERR15699291/ERR15699291_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/091/ERR15699291/ERR15699291_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699292",
+     "sample_title": "Delta N 2",
+     "read_count": "128198132",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/092/ERR15699292/ERR15699292_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/092/ERR15699292/ERR15699292_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699293",
+     "sample_title": "Delta N 3",
+     "read_count": "114344764",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/093/ERR15699293/ERR15699293_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/093/ERR15699293/ERR15699293_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699294",
+     "sample_title": "Delta N 4",
+     "read_count": "115790742",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/094/ERR15699294/ERR15699294_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/094/ERR15699294/ERR15699294_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699295",
+     "sample_title": "mycTWIST1 1",
+     "read_count": "117517584",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/095/ERR15699295/ERR15699295_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/095/ERR15699295/ERR15699295_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699296",
+     "sample_title": "mycTWIST1 2",
+     "read_count": "138808986",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/096/ERR15699296/ERR15699296_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/096/ERR15699296/ERR15699296_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699297",
+     "sample_title": "mycTWIST1 3",
+     "read_count": "124021386",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/097/ERR15699297/ERR15699297_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/097/ERR15699297/ERR15699297_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699298",
+     "sample_title": "mycTWIST1 4",
+     "read_count": "132829996",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/098/ERR15699298/ERR15699298_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/098/ERR15699298/ERR15699298_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699299",
+     "sample_title": "pLJM1 1",
+     "read_count": "172986320",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/099/ERR15699299/ERR15699299_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/099/ERR15699299/ERR15699299_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699300",
+     "sample_title": "pLJM1 2",
+     "read_count": "115962632",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/000/ERR15699300/ERR15699300_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/000/ERR15699300/ERR15699300_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699301",
+     "sample_title": "pLJM1 3",
+     "read_count": "125360474",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/001/ERR15699301/ERR15699301_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/001/ERR15699301/ERR15699301_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699302",
+     "sample_title": "pLJM1 4",
+     "read_count": "89425952",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/002/ERR15699302/ERR15699302_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/002/ERR15699302/ERR15699302_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699303",
+     "sample_title": "pWPI 1",
+     "read_count": "133018350",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/003/ERR15699303/ERR15699303_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/003/ERR15699303/ERR15699303_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699304",
+     "sample_title": "pWPI 2",
+     "read_count": "109779790",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/004/ERR15699304/ERR15699304_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/004/ERR15699304/ERR15699304_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699305",
+     "sample_title": "pWPI 3",
+     "read_count": "128188182",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/005/ERR15699305/ERR15699305_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/005/ERR15699305/ERR15699305_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699306",
+     "sample_title": "pWPI 4",
+     "read_count": "113358918",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/006/ERR15699306/ERR15699306_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/006/ERR15699306/ERR15699306_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699307",
+     "sample_title": "TWIST1 monomer 1",
+     "read_count": "143818814",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/007/ERR15699307/ERR15699307_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/007/ERR15699307/ERR15699307_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699308",
+     "sample_title": "TWIST1 monomer 2",
+     "read_count": "120516870",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/008/ERR15699308/ERR15699308_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/008/ERR15699308/ERR15699308_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699309",
+     "sample_title": "TWIST1 monomer 3",
+     "read_count": "115870974",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/009/ERR15699309/ERR15699309_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/009/ERR15699309/ERR15699309_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699310",
+     "sample_title": "TWIST1 monomer 4",
+     "read_count": "158605888",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/010/ERR15699310/ERR15699310_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/010/ERR15699310/ERR15699310_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699311",
+     "sample_title": "TWIST1-E12 1",
+     "read_count": "123764974",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/011/ERR15699311/ERR15699311_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/011/ERR15699311/ERR15699311_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699312",
+     "sample_title": "TWIST1-E12 2",
+     "read_count": "129145498",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/012/ERR15699312/ERR15699312_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/012/ERR15699312/ERR15699312_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699313",
+     "sample_title": "TWIST1-E12 3",
+     "read_count": "99784868",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/013/ERR15699313/ERR15699313_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/013/ERR15699313/ERR15699313_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699314",
+     "sample_title": "TWIST1-E12 4",
+     "read_count": "135988520",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/014/ERR15699314/ERR15699314_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/014/ERR15699314/ERR15699314_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699315",
+     "sample_title": "TWIST1-E47 1",
+     "read_count": "137618290",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/015/ERR15699315/ERR15699315_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/015/ERR15699315/ERR15699315_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699316",
+     "sample_title": "TWIST1-E47 2",
+     "read_count": "116113358",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/016/ERR15699316/ERR15699316_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/016/ERR15699316/ERR15699316_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699317",
+     "sample_title": "TWIST1-E47 3",
+     "read_count": "141348526",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/017/ERR15699317/ERR15699317_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/017/ERR15699317/ERR15699317_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699318",
+     "sample_title": "TWIST1-E47 4",
+     "read_count": "126181594",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/018/ERR15699318/ERR15699318_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/018/ERR15699318/ERR15699318_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699319",
+     "sample_title": "TWIST1-TWIST1 1",
+     "read_count": "130779864",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/019/ERR15699319/ERR15699319_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/019/ERR15699319/ERR15699319_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699320",
+     "sample_title": "TWIST1-TWIST1 2",
+     "read_count": "132255152",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/020/ERR15699320/ERR15699320_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/020/ERR15699320/ERR15699320_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699321",
+     "sample_title": "TWIST1-TWIST1 3",
+     "read_count": "140889962",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/021/ERR15699321/ERR15699321_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/021/ERR15699321/ERR15699321_2.fastq.gz"
+    },
+    {
+     "run": "ERR15699322",
+     "sample_title": "TWIST1-TWIST1 4",
+     "read_count": "148678336",
+     "layout": "PAIRED",
+     "first_public": "2025-10-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/022/ERR15699322/ERR15699322_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/ERR156/022/ERR15699322/ERR15699322_2.fastq.gz"
+    }
+   ]
+  },
+  {
+   "study": "PRJNA1069013",
+   "genes_buscados": [
+    "CHMP7"
+   ],
+   "n_runs_titulo": 12,
+   "titulos": [
+    "Crosslinked, IPSC, control,CHMP7 IN, rep1",
+    "Crosslinked, IPSC, control,CHMP7 IN, rep2",
+    "Crosslinked, IPSC, control,CHMP7 IP, rep1",
+    "Crosslinked, IPSC, control,CHMP7 IP, rep2",
+    "Crosslinked, IPSC, fALS,CHMP7 IN, rep1",
+    "Crosslinked, IPSC, fALS,CHMP7 IN, rep2",
+    "Crosslinked, IPSC, fALS,CHMP7 IP, rep1",
+    "Crosslinked, IPSC, fALS,CHMP7 IP, rep2",
+    "Crosslinked, IPSC, sALS,CHMP7 IN, rep1",
+    "Crosslinked, IPSC, sALS,CHMP7 IN, rep2",
+    "Crosslinked, IPSC, sALS,CHMP7 IP, rep1",
+    "Crosslinked, IPSC, sALS,CHMP7 IP, rep2"
+   ],
+   "runs": [
+    {
+     "run": "SRR27726257",
+     "sample_title": "Crosslinked, IPSC, sALS,CHMP7 IN, rep2",
+     "read_count": "26278840",
+     "layout": "SINGLE",
+     "first_public": "2024-12-01",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR277/057/SRR27726257/SRR27726257.fastq.gz"
+    },
+    {
+     "run": "SRR27726258",
+     "sample_title": "Crosslinked, IPSC, sALS,CHMP7 IN, rep1",
+     "read_count": "28187168",
+     "layout": "SINGLE",
+     "first_public": "2024-12-01",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR277/058/SRR27726258/SRR27726258.fastq.gz"
+    },
+    {
+     "run": "SRR27726259",
+     "sample_title": "Crosslinked, IPSC, fALS,CHMP7 IN, rep2",
+     "read_count": "21783507",
+     "layout": "SINGLE",
+     "first_public": "2024-12-01",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR277/059/SRR27726259/SRR27726259.fastq.gz"
+    },
+    {
+     "run": "SRR27726260",
+     "sample_title": "Crosslinked, IPSC, fALS,CHMP7 IN, rep1",
+     "read_count": "15625459",
+     "layout": "SINGLE",
+     "first_public": "2024-12-01",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR277/060/SRR27726260/SRR27726260.fastq.gz"
+    },
+    {
+     "run": "SRR27726261",
+     "sample_title": "Crosslinked, IPSC, control,CHMP7 IN, rep2",
+     "read_count": "25477",
+     "layout": "SINGLE",
+     "first_public": "2024-12-01",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR277/061/SRR27726261/SRR27726261.fastq.gz"
+    },
+    {
+     "run": "SRR27726262",
+     "sample_title": "Crosslinked, IPSC, control,CHMP7 IN, rep1",
+     "read_count": "9035171",
+     "layout": "SINGLE",
+     "first_public": "2024-12-01",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR277/062/SRR27726262/SRR27726262.fastq.gz"
+    },
+    {
+     "run": "SRR27726263",
+     "sample_title": "Crosslinked, IPSC, sALS,CHMP7 IP, rep2",
+     "read_count": "24243423",
+     "layout": "SINGLE",
+     "first_public": "2024-12-01",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR277/063/SRR27726263/SRR27726263.fastq.gz"
+    },
+    {
+     "run": "SRR27726264",
+     "sample_title": "Crosslinked, IPSC, sALS,CHMP7 IP, rep1",
+     "read_count": "31242224",
+     "layout": "SINGLE",
+     "first_public": "2024-12-01",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR277/064/SRR27726264/SRR27726264.fastq.gz"
+    },
+    {
+     "run": "SRR27726265",
+     "sample_title": "Crosslinked, IPSC, fALS,CHMP7 IP, rep2",
+     "read_count": "13560363",
+     "layout": "SINGLE",
+     "first_public": "2024-12-01",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR277/065/SRR27726265/SRR27726265.fastq.gz"
+    },
+    {
+     "run": "SRR27726266",
+     "sample_title": "Crosslinked, IPSC, fALS,CHMP7 IP, rep1",
+     "read_count": "17759440",
+     "layout": "SINGLE",
+     "first_public": "2024-12-01",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR277/066/SRR27726266/SRR27726266.fastq.gz"
+    },
+    {
+     "run": "SRR27726267",
+     "sample_title": "Crosslinked, IPSC, control,CHMP7 IP, rep2",
+     "read_count": "32714021",
+     "layout": "SINGLE",
+     "first_public": "2024-12-01",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR277/067/SRR27726267/SRR27726267.fastq.gz"
+    },
+    {
+     "run": "SRR27726268",
+     "sample_title": "Crosslinked, IPSC, control,CHMP7 IP, rep1",
+     "read_count": "25548423",
+     "layout": "SINGLE",
+     "first_public": "2024-12-01",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR277/068/SRR27726268/SRR27726268.fastq.gz"
+    }
+   ]
+  },
+  {
+   "study": "PRJNA1128724",
+   "genes_buscados": [
+    "IST1"
+   ],
+   "n_runs_titulo": 6,
+   "titulos": [
+    "HBEC-Vector Twist1F187G-Vector HRasG12V-EGFP #1",
+    "HBEC-Vector Twist1F187G-Vector HRasG12V-EGFP #2",
+    "HBEC-Vector Twist1F187G-Vector HRasG12V-EGFP #3",
+    "HBEC-Vector Twist1wt-Vector HRasG12V-EGFP #1",
+    "HBEC-Vector Twist1wt-Vector HRasG12V-EGFP #2",
+    "HBEC-Vector Twist1wt-Vector HRasG12V-EGFP #3"
+   ],
+   "runs": [
+    {
+     "run": "SRR29579585",
+     "sample_title": "HBEC-Vector Twist1wt-Vector HRasG12V-EGFP #3",
+     "read_count": "22621102",
+     "layout": "PAIRED",
+     "first_public": "2025-04-01",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR295/085/SRR29579585/SRR29579585_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR295/085/SRR29579585/SRR29579585_2.fastq.gz"
+    },
+    {
+     "run": "SRR29579586",
+     "sample_title": "HBEC-Vector Twist1wt-Vector HRasG12V-EGFP #1",
+     "read_count": "24010318",
+     "layout": "PAIRED",
+     "first_public": "2025-04-01",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR295/086/SRR29579586/SRR29579586_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR295/086/SRR29579586/SRR29579586_2.fastq.gz"
+    },
+    {
+     "run": "SRR29579587",
+     "sample_title": "HBEC-Vector Twist1F187G-Vector HRasG12V-EGFP #2",
+     "read_count": "23859820",
+     "layout": "PAIRED",
+     "first_public": "2025-04-01",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR295/087/SRR29579587/SRR29579587_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR295/087/SRR29579587/SRR29579587_2.fastq.gz"
+    },
+    {
+     "run": "SRR29579590",
+     "sample_title": "HBEC-Vector Twist1F187G-Vector HRasG12V-EGFP #1",
+     "read_count": "22216110",
+     "layout": "PAIRED",
+     "first_public": "2025-04-01",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR295/090/SRR29579590/SRR29579590_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR295/090/SRR29579590/SRR29579590_2.fastq.gz"
+    },
+    {
+     "run": "SRR29579591",
+     "sample_title": "HBEC-Vector Twist1F187G-Vector HRasG12V-EGFP #3",
+     "read_count": "22248273",
+     "layout": "PAIRED",
+     "first_public": "2025-04-01",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR295/091/SRR29579591/SRR29579591_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR295/091/SRR29579591/SRR29579591_2.fastq.gz"
+    },
+    {
+     "run": "SRR29579592",
+     "sample_title": "HBEC-Vector Twist1wt-Vector HRasG12V-EGFP #2",
+     "read_count": "18784950",
+     "layout": "PAIRED",
+     "first_public": "2025-04-01",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR295/092/SRR29579592/SRR29579592_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR295/092/SRR29579592/SRR29579592_2.fastq.gz"
+    }
+   ]
+  },
+  {
+   "study": "PRJNA1172186",
+   "genes_buscados": [
+    "IST1"
+   ],
+   "n_runs_titulo": 6,
+   "titulos": [
+    "Human sample from Homo sapiens"
+   ],
+   "runs": [
+    {
+     "run": "SRR30971229",
+     "sample_title": "Human sample from Homo sapiens",
+     "read_count": "21161948",
+     "layout": "PAIRED",
+     "first_public": "2026-09-02",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR309/029/SRR30971229/SRR30971229_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR309/029/SRR30971229/SRR30971229_2.fastq.gz"
+    },
+    {
+     "run": "SRR30971230",
+     "sample_title": "Human sample from Homo sapiens",
+     "read_count": "20675042",
+     "layout": "PAIRED",
+     "first_public": "2026-09-02",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR309/030/SRR30971230/SRR30971230_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR309/030/SRR30971230/SRR30971230_2.fastq.gz"
+    },
+    {
+     "run": "SRR30971231",
+     "sample_title": "Human sample from Homo sapiens",
+     "read_count": "21640344",
+     "layout": "PAIRED",
+     "first_public": "2026-09-02",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR309/031/SRR30971231/SRR30971231_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR309/031/SRR30971231/SRR30971231_2.fastq.gz"
+    },
+    {
+     "run": "SRR30971232",
+     "sample_title": "Human sample from Homo sapiens",
+     "read_count": "21442392",
+     "layout": "PAIRED",
+     "first_public": "2026-09-02",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR309/032/SRR30971232/SRR30971232_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR309/032/SRR30971232/SRR30971232_2.fastq.gz"
+    },
+    {
+     "run": "SRR30971233",
+     "sample_title": "Human sample from Homo sapiens",
+     "read_count": "20758631",
+     "layout": "PAIRED",
+     "first_public": "2026-09-02",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR309/033/SRR30971233/SRR30971233_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR309/033/SRR30971233/SRR30971233_2.fastq.gz"
+    },
+    {
+     "run": "SRR30971234",
+     "sample_title": "Human sample from Homo sapiens",
+     "read_count": "23577001",
+     "layout": "PAIRED",
+     "first_public": "2026-09-02",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR309/034/SRR30971234/SRR30971234_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR309/034/SRR30971234/SRR30971234_2.fastq.gz"
+    }
+   ]
+  },
+  {
+   "study": "PRJNA1307311",
+   "genes_buscados": [
+    "IST1"
+   ],
+   "n_runs_titulo": 5,
+   "titulos": [
+    "RG547 TWIST1",
+    "RG559 TWIST1",
+    "RG591 TWIST1",
+    "TP430 TWIST1",
+    "TP487 TWIST1"
+   ],
+   "runs": [
+    {
+     "run": "SRR35087635",
+     "sample_title": "TP487 TWIST1",
+     "read_count": "53847941",
+     "layout": "PAIRED",
+     "first_public": "2025-10-01",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR350/035/SRR35087635/SRR35087635_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR350/035/SRR35087635/SRR35087635_2.fastq.gz"
+    },
+    {
+     "run": "SRR35087638",
+     "sample_title": "TP430 TWIST1",
+     "read_count": "49619802",
+     "layout": "PAIRED",
+     "first_public": "2025-10-01",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR350/038/SRR35087638/SRR35087638_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR350/038/SRR35087638/SRR35087638_2.fastq.gz"
+    },
+    {
+     "run": "SRR35087641",
+     "sample_title": "RG591 TWIST1",
+     "read_count": "48368163",
+     "layout": "PAIRED",
+     "first_public": "2025-10-01",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR350/041/SRR35087641/SRR35087641_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR350/041/SRR35087641/SRR35087641_2.fastq.gz"
+    },
+    {
+     "run": "SRR35087644",
+     "sample_title": "RG559 TWIST1",
+     "read_count": "51707492",
+     "layout": "PAIRED",
+     "first_public": "2025-10-01",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR350/044/SRR35087644/SRR35087644_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR350/044/SRR35087644/SRR35087644_2.fastq.gz"
+    },
+    {
+     "run": "SRR35087647",
+     "sample_title": "RG547 TWIST1",
+     "read_count": "59870922",
+     "layout": "PAIRED",
+     "first_public": "2025-10-01",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR350/047/SRR35087647/SRR35087647_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR350/047/SRR35087647/SRR35087647_2.fastq.gz"
+    }
+   ]
+  },
+  {
+   "study": "PRJNA1314575",
+   "genes_buscados": [
+    "IST1"
+   ],
+   "n_runs_titulo": 4,
+   "titulos": [
+    "lung alveolar organoid, Twist1 knockout, plate1-1 well E05",
+    "lung alveolar organoid, Twist1 knockout, plate1-2 well E05",
+    "lung alveolar organoid, Twist1 knockout, plate1-3 well E05",
+    "lung alveolar organoid, Twist1 knockout, plate1-4 well E05"
+   ],
+   "runs": [
+    {
+     "run": "SRR35236666",
+     "sample_title": "lung alveolar organoid, Twist1 knockout, plate1-2 well E05",
+     "read_count": "7888685",
+     "layout": "SINGLE",
+     "first_public": "2026-06-28",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR352/066/SRR35236666/SRR35236666.fastq.gz"
+    },
+    {
+     "run": "SRR35236707",
+     "sample_title": "lung alveolar organoid, Twist1 knockout, plate1-4 well E05",
+     "read_count": "8490907",
+     "layout": "SINGLE",
+     "first_public": "2026-06-28",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR352/007/SRR35236707/SRR35236707.fastq.gz"
+    },
+    {
+     "run": "SRR35237299",
+     "sample_title": "lung alveolar organoid, Twist1 knockout, plate1-3 well E05",
+     "read_count": "4035909",
+     "layout": "SINGLE",
+     "first_public": "2026-06-28",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR352/099/SRR35237299/SRR35237299.fastq.gz"
+    },
+    {
+     "run": "SRR35237434",
+     "sample_title": "lung alveolar organoid, Twist1 knockout, plate1-1 well E05",
+     "read_count": "7124522",
+     "layout": "SINGLE",
+     "first_public": "2026-06-28",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR352/034/SRR35237434/SRR35237434.fastq.gz"
+    }
+   ]
+  },
+  {
+   "study": "PRJNA1375866",
+   "genes_buscados": [
+    "IST1"
+   ],
+   "n_runs_titulo": 10,
+   "titulos": [
+    "Resist11_CREST_After",
+    "Resist11_CREST_Before",
+    "Resist12_BFRT_After",
+    "Resist12_BFRT_Before",
+    "Resist14_CREST_After",
+    "Resist14_CREST_Before",
+    "Resist16_BFRT_After",
+    "Resist16_BFRT_Before",
+    "Resist18_BFRT_After",
+    "Resist18_BFRT_Before"
+   ],
+   "runs": [
+    {
+     "run": "SRR36333566",
+     "sample_title": "Resist18_BFRT_After",
+     "read_count": "47450426",
+     "layout": "PAIRED",
+     "first_public": "2026-04-19",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR363/066/SRR36333566/SRR36333566_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR363/066/SRR36333566/SRR36333566_2.fastq.gz"
+    },
+    {
+     "run": "SRR36333567",
+     "sample_title": "Resist18_BFRT_Before",
+     "read_count": "49331108",
+     "layout": "PAIRED",
+     "first_public": "2026-04-19",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR363/067/SRR36333567/SRR36333567_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR363/067/SRR36333567/SRR36333567_2.fastq.gz"
+    },
+    {
+     "run": "SRR36333568",
+     "sample_title": "Resist16_BFRT_After",
+     "read_count": "53133009",
+     "layout": "PAIRED",
+     "first_public": "2026-04-19",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR363/068/SRR36333568/SRR36333568_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR363/068/SRR36333568/SRR36333568_2.fastq.gz"
+    },
+    {
+     "run": "SRR36333569",
+     "sample_title": "Resist16_BFRT_Before",
+     "read_count": "52647419",
+     "layout": "PAIRED",
+     "first_public": "2026-04-19",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR363/069/SRR36333569/SRR36333569_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR363/069/SRR36333569/SRR36333569_2.fastq.gz"
+    },
+    {
+     "run": "SRR36333570",
+     "sample_title": "Resist14_CREST_After",
+     "read_count": "56028866",
+     "layout": "PAIRED",
+     "first_public": "2026-04-19",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR363/070/SRR36333570/SRR36333570_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR363/070/SRR36333570/SRR36333570_2.fastq.gz"
+    },
+    {
+     "run": "SRR36333571",
+     "sample_title": "Resist14_CREST_Before",
+     "read_count": "56180320",
+     "layout": "PAIRED",
+     "first_public": "2026-04-19",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR363/071/SRR36333571/SRR36333571_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR363/071/SRR36333571/SRR36333571_2.fastq.gz"
+    },
+    {
+     "run": "SRR36333572",
+     "sample_title": "Resist12_BFRT_After",
+     "read_count": "51279770",
+     "layout": "PAIRED",
+     "first_public": "2026-04-19",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR363/072/SRR36333572/SRR36333572_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR363/072/SRR36333572/SRR36333572_2.fastq.gz"
+    },
+    {
+     "run": "SRR36333573",
+     "sample_title": "Resist12_BFRT_Before",
+     "read_count": "54983249",
+     "layout": "PAIRED",
+     "first_public": "2026-04-19",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR363/073/SRR36333573/SRR36333573_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR363/073/SRR36333573/SRR36333573_2.fastq.gz"
+    },
+    {
+     "run": "SRR36333574",
+     "sample_title": "Resist11_CREST_After",
+     "read_count": "55849716",
+     "layout": "PAIRED",
+     "first_public": "2026-04-19",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR363/074/SRR36333574/SRR36333574_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR363/074/SRR36333574/SRR36333574_2.fastq.gz"
+    },
+    {
+     "run": "SRR36333575",
+     "sample_title": "Resist11_CREST_Before",
+     "read_count": "60739637",
+     "layout": "PAIRED",
+     "first_public": "2026-04-19",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR363/075/SRR36333575/SRR36333575_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR363/075/SRR36333575/SRR36333575_2.fastq.gz"
+    }
+   ]
+  },
+  {
+   "study": "PRJNA1509191",
+   "genes_buscados": [
+    "IST1"
+   ],
+   "n_runs_titulo": 8,
+   "titulos": [
+    "HCAEC TWIST1-OE LSS rep1",
+    "HCAEC TWIST1-OE LSS rep2",
+    "HCAEC TWIST1-OE LSS rep3",
+    "HCAEC TWIST1-OE LSS rep4",
+    "HCAEC TWIST1-OE OSS rep1",
+    "HCAEC TWIST1-OE OSS rep2",
+    "HCAEC TWIST1-OE OSS rep3",
+    "HCAEC TWIST1-OE OSS rep4"
+   ],
+   "runs": [
+    {
+     "run": "SRR40066452",
+     "sample_title": "HCAEC TWIST1-OE OSS rep4",
+     "read_count": "69846847",
+     "layout": "PAIRED",
+     "first_public": "2026-09-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR400/052/SRR40066452/SRR40066452_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR400/052/SRR40066452/SRR40066452_2.fastq.gz"
+    },
+    {
+     "run": "SRR40066453",
+     "sample_title": "HCAEC TWIST1-OE LSS rep4",
+     "read_count": "60622872",
+     "layout": "PAIRED",
+     "first_public": "2026-09-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR400/053/SRR40066453/SRR40066453_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR400/053/SRR40066453/SRR40066453_2.fastq.gz"
+    },
+    {
+     "run": "SRR40066454",
+     "sample_title": "HCAEC TWIST1-OE LSS rep3",
+     "read_count": "72719468",
+     "layout": "PAIRED",
+     "first_public": "2026-09-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR400/054/SRR40066454/SRR40066454_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR400/054/SRR40066454/SRR40066454_2.fastq.gz"
+    },
+    {
+     "run": "SRR40066455",
+     "sample_title": "HCAEC TWIST1-OE OSS rep3",
+     "read_count": "62981817",
+     "layout": "PAIRED",
+     "first_public": "2026-09-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR400/055/SRR40066455/SRR40066455_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR400/055/SRR40066455/SRR40066455_2.fastq.gz"
+    },
+    {
+     "run": "SRR40066456",
+     "sample_title": "HCAEC TWIST1-OE OSS rep2",
+     "read_count": "73373093",
+     "layout": "PAIRED",
+     "first_public": "2026-09-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR400/056/SRR40066456/SRR40066456_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR400/056/SRR40066456/SRR40066456_2.fastq.gz"
+    },
+    {
+     "run": "SRR40066457",
+     "sample_title": "HCAEC TWIST1-OE LSS rep2",
+     "read_count": "61694807",
+     "layout": "PAIRED",
+     "first_public": "2026-09-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR400/057/SRR40066457/SRR40066457_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR400/057/SRR40066457/SRR40066457_2.fastq.gz"
+    },
+    {
+     "run": "SRR40066458",
+     "sample_title": "HCAEC TWIST1-OE OSS rep1",
+     "read_count": "55071097",
+     "layout": "PAIRED",
+     "first_public": "2026-09-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR400/058/SRR40066458/SRR40066458_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR400/058/SRR40066458/SRR40066458_2.fastq.gz"
+    },
+    {
+     "run": "SRR40066459",
+     "sample_title": "HCAEC TWIST1-OE LSS rep1",
+     "read_count": "59278634",
+     "layout": "PAIRED",
+     "first_public": "2026-09-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR400/059/SRR40066459/SRR40066459_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR400/059/SRR40066459/SRR40066459_2.fastq.gz"
+    }
+   ]
+  },
+  {
+   "study": "PRJNA1553232",
+   "genes_buscados": [
+    "IST1"
+   ],
+   "n_runs_titulo": 3,
+   "titulos": [
+    "hNSCs, TWIST1_KD, 1",
+    "hNSCs, TWIST1_KD, 2",
+    "hNSCs, TWIST1_KD, 3"
+   ],
+   "runs": [
+    {
+     "run": "SRR41455936",
+     "sample_title": "hNSCs, TWIST1_KD, 3",
+     "read_count": "10713039",
+     "layout": "PAIRED",
+     "first_public": "2026-11-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR414/036/SRR41455936/SRR41455936_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR414/036/SRR41455936/SRR41455936_2.fastq.gz"
+    },
+    {
+     "run": "SRR41455937",
+     "sample_title": "hNSCs, TWIST1_KD, 2",
+     "read_count": "12204962",
+     "layout": "PAIRED",
+     "first_public": "2026-11-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR414/037/SRR41455937/SRR41455937_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR414/037/SRR41455937/SRR41455937_2.fastq.gz"
+    },
+    {
+     "run": "SRR41455938",
+     "sample_title": "hNSCs, TWIST1_KD, 1",
+     "read_count": "14403227",
+     "layout": "PAIRED",
+     "first_public": "2026-11-15",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR414/038/SRR41455938/SRR41455938_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR414/038/SRR41455938/SRR41455938_2.fastq.gz"
+    }
+   ]
+  },
+  {
+   "study": "PRJNA416132",
+   "genes_buscados": [
+    "IST1"
+   ],
+   "n_runs_titulo": 24,
+   "titulos": [
+    "Panc-1 Tet-MIST1 Control 1",
+    "Panc-1 Tet-MIST1 Control 2",
+    "Panc-1 Tet-MIST1 Control 3",
+    "Panc-1 Tet-MIST1 Control 4",
+    "Panc-1 Tet-MIST1 Dox 1",
+    "Panc-1 Tet-MIST1 Dox 2",
+    "Panc-1 Tet-MIST1 Dox 3",
+    "Panc-1 Tet-MIST1 Dox 4"
+   ],
+   "runs": [
+    {
+     "run": "SRR6231579",
+     "sample_title": "Panc-1 Tet-MIST1 Control 1",
+     "read_count": "16156908",
+     "layout": "PAIRED",
+     "first_public": "2018-10-29",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/009/SRR6231579/SRR6231579_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/009/SRR6231579/SRR6231579_2.fastq.gz"
+    },
+    {
+     "run": "SRR6231580",
+     "sample_title": "Panc-1 Tet-MIST1 Control 1",
+     "read_count": "15881722",
+     "layout": "PAIRED",
+     "first_public": "2018-10-29",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/000/SRR6231580/SRR6231580_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/000/SRR6231580/SRR6231580_2.fastq.gz"
+    },
+    {
+     "run": "SRR6231581",
+     "sample_title": "Panc-1 Tet-MIST1 Control 1",
+     "read_count": "16052490",
+     "layout": "PAIRED",
+     "first_public": "2018-10-29",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/001/SRR6231581/SRR6231581_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/001/SRR6231581/SRR6231581_2.fastq.gz"
+    },
+    {
+     "run": "SRR6231582",
+     "sample_title": "Panc-1 Tet-MIST1 Control 2",
+     "read_count": "17743327",
+     "layout": "PAIRED",
+     "first_public": "2018-10-29",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/002/SRR6231582/SRR6231582_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/002/SRR6231582/SRR6231582_2.fastq.gz"
+    },
+    {
+     "run": "SRR6231583",
+     "sample_title": "Panc-1 Tet-MIST1 Control 2",
+     "read_count": "17279973",
+     "layout": "PAIRED",
+     "first_public": "2018-10-29",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/003/SRR6231583/SRR6231583_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/003/SRR6231583/SRR6231583_2.fastq.gz"
+    },
+    {
+     "run": "SRR6231584",
+     "sample_title": "Panc-1 Tet-MIST1 Control 2",
+     "read_count": "17490615",
+     "layout": "PAIRED",
+     "first_public": "2018-10-29",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/004/SRR6231584/SRR6231584_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/004/SRR6231584/SRR6231584_2.fastq.gz"
+    },
+    {
+     "run": "SRR6231585",
+     "sample_title": "Panc-1 Tet-MIST1 Control 3",
+     "read_count": "17527215",
+     "layout": "PAIRED",
+     "first_public": "2018-10-29",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/005/SRR6231585/SRR6231585_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/005/SRR6231585/SRR6231585_2.fastq.gz"
+    },
+    {
+     "run": "SRR6231586",
+     "sample_title": "Panc-1 Tet-MIST1 Control 3",
+     "read_count": "17143505",
+     "layout": "PAIRED",
+     "first_public": "2018-10-29",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/006/SRR6231586/SRR6231586_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/006/SRR6231586/SRR6231586_2.fastq.gz"
+    },
+    {
+     "run": "SRR6231587",
+     "sample_title": "Panc-1 Tet-MIST1 Control 3",
+     "read_count": "17321826",
+     "layout": "PAIRED",
+     "first_public": "2018-10-29",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/007/SRR6231587/SRR6231587_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/007/SRR6231587/SRR6231587_2.fastq.gz"
+    },
+    {
+     "run": "SRR6231588",
+     "sample_title": "Panc-1 Tet-MIST1 Control 4",
+     "read_count": "14779367",
+     "layout": "PAIRED",
+     "first_public": "2018-10-29",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/008/SRR6231588/SRR6231588_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/008/SRR6231588/SRR6231588_2.fastq.gz"
+    },
+    {
+     "run": "SRR6231589",
+     "sample_title": "Panc-1 Tet-MIST1 Control 4",
+     "read_count": "14389333",
+     "layout": "PAIRED",
+     "first_public": "2018-10-29",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/009/SRR6231589/SRR6231589_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/009/SRR6231589/SRR6231589_2.fastq.gz"
+    },
+    {
+     "run": "SRR6231590",
+     "sample_title": "Panc-1 Tet-MIST1 Control 4",
+     "read_count": "14574885",
+     "layout": "PAIRED",
+     "first_public": "2018-10-29",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/000/SRR6231590/SRR6231590_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/000/SRR6231590/SRR6231590_2.fastq.gz"
+    },
+    {
+     "run": "SRR6231591",
+     "sample_title": "Panc-1 Tet-MIST1 Dox 1",
+     "read_count": "16676698",
+     "layout": "PAIRED",
+     "first_public": "2018-10-29",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/001/SRR6231591/SRR6231591_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/001/SRR6231591/SRR6231591_2.fastq.gz"
+    },
+    {
+     "run": "SRR6231592",
+     "sample_title": "Panc-1 Tet-MIST1 Dox 1",
+     "read_count": "16211102",
+     "layout": "PAIRED",
+     "first_public": "2018-10-29",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/002/SRR6231592/SRR6231592_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/002/SRR6231592/SRR6231592_2.fastq.gz"
+    },
+    {
+     "run": "SRR6231593",
+     "sample_title": "Panc-1 Tet-MIST1 Dox 1",
+     "read_count": "16387867",
+     "layout": "PAIRED",
+     "first_public": "2018-10-29",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/003/SRR6231593/SRR6231593_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/003/SRR6231593/SRR6231593_2.fastq.gz"
+    },
+    {
+     "run": "SRR6231594",
+     "sample_title": "Panc-1 Tet-MIST1 Dox 2",
+     "read_count": "15638461",
+     "layout": "PAIRED",
+     "first_public": "2018-10-29",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/004/SRR6231594/SRR6231594_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/004/SRR6231594/SRR6231594_2.fastq.gz"
+    },
+    {
+     "run": "SRR6231595",
+     "sample_title": "Panc-1 Tet-MIST1 Dox 2",
+     "read_count": "15205015",
+     "layout": "PAIRED",
+     "first_public": "2018-10-29",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/005/SRR6231595/SRR6231595_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/005/SRR6231595/SRR6231595_2.fastq.gz"
+    },
+    {
+     "run": "SRR6231596",
+     "sample_title": "Panc-1 Tet-MIST1 Dox 2",
+     "read_count": "15380502",
+     "layout": "PAIRED",
+     "first_public": "2018-10-29",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/006/SRR6231596/SRR6231596_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/006/SRR6231596/SRR6231596_2.fastq.gz"
+    },
+    {
+     "run": "SRR6231597",
+     "sample_title": "Panc-1 Tet-MIST1 Dox 3",
+     "read_count": "15572934",
+     "layout": "PAIRED",
+     "first_public": "2018-10-29",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/007/SRR6231597/SRR6231597_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/007/SRR6231597/SRR6231597_2.fastq.gz"
+    },
+    {
+     "run": "SRR6231598",
+     "sample_title": "Panc-1 Tet-MIST1 Dox 3",
+     "read_count": "15247464",
+     "layout": "PAIRED",
+     "first_public": "2018-10-29",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/008/SRR6231598/SRR6231598_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/008/SRR6231598/SRR6231598_2.fastq.gz"
+    },
+    {
+     "run": "SRR6231599",
+     "sample_title": "Panc-1 Tet-MIST1 Dox 3",
+     "read_count": "15428827",
+     "layout": "PAIRED",
+     "first_public": "2018-10-29",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/009/SRR6231599/SRR6231599_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/009/SRR6231599/SRR6231599_2.fastq.gz"
+    },
+    {
+     "run": "SRR6231600",
+     "sample_title": "Panc-1 Tet-MIST1 Dox 4",
+     "read_count": "13979709",
+     "layout": "PAIRED",
+     "first_public": "2018-10-29",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/000/SRR6231600/SRR6231600_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/000/SRR6231600/SRR6231600_2.fastq.gz"
+    },
+    {
+     "run": "SRR6231601",
+     "sample_title": "Panc-1 Tet-MIST1 Dox 4",
+     "read_count": "13680783",
+     "layout": "PAIRED",
+     "first_public": "2018-10-29",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/001/SRR6231601/SRR6231601_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/001/SRR6231601/SRR6231601_2.fastq.gz"
+    },
+    {
+     "run": "SRR6231602",
+     "sample_title": "Panc-1 Tet-MIST1 Dox 4",
+     "read_count": "13827981",
+     "layout": "PAIRED",
+     "first_public": "2018-10-29",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/002/SRR6231602/SRR6231602_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR623/002/SRR6231602/SRR6231602_2.fastq.gz"
+    }
+   ]
+  },
+  {
+   "study": "PRJNA476335",
+   "genes_buscados": [
+    "CHMP1A"
+   ],
+   "n_runs_titulo": 8,
+   "titulos": [
+    "Cortical_organoid_day14_CHMP1A_null_rep1",
+    "Cortical_organoid_day14_CHMP1A_null_rep2",
+    "Cortical_organoid_day38_CHMP1A_null_DMSO_rep1",
+    "Cortical_organoid_day38_CHMP1A_null_DMSO_rep2",
+    "Cortical_organoid_day38_CHMP1A_null_SAG_rep1",
+    "Cortical_organoid_day38_CHMP1A_null_SAG_rep2",
+    "iPSC_CHMP1A_null_rep1",
+    "iPSC_CHMP1A_null_rep2"
+   ],
+   "runs": [
+    {
+     "run": "SRR7348423",
+     "sample_title": "iPSC_CHMP1A_null_rep1",
+     "read_count": "19747067",
+     "layout": "PAIRED",
+     "first_public": "2018-06-26",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR734/003/SRR7348423/SRR7348423_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR734/003/SRR7348423/SRR7348423_2.fastq.gz"
+    },
+    {
+     "run": "SRR7348424",
+     "sample_title": "iPSC_CHMP1A_null_rep2",
+     "read_count": "28920111",
+     "layout": "PAIRED",
+     "first_public": "2018-06-26",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR734/004/SRR7348424/SRR7348424_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR734/004/SRR7348424/SRR7348424_2.fastq.gz"
+    },
+    {
+     "run": "SRR7348427",
+     "sample_title": "Cortical_organoid_day14_CHMP1A_null_rep1",
+     "read_count": "27461505",
+     "layout": "SINGLE",
+     "first_public": "2018-06-26",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR734/007/SRR7348427/SRR7348427.fastq.gz"
+    },
+    {
+     "run": "SRR7348428",
+     "sample_title": "Cortical_organoid_day14_CHMP1A_null_rep2",
+     "read_count": "27176214",
+     "layout": "SINGLE",
+     "first_public": "2018-06-26",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR734/008/SRR7348428/SRR7348428.fastq.gz"
+    },
+    {
+     "run": "SRR7348431",
+     "sample_title": "Cortical_organoid_day38_CHMP1A_null_DMSO_rep1",
+     "read_count": "27389048",
+     "layout": "SINGLE",
+     "first_public": "2018-06-26",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR734/001/SRR7348431/SRR7348431.fastq.gz"
+    },
+    {
+     "run": "SRR7348432",
+     "sample_title": "Cortical_organoid_day38_CHMP1A_null_DMSO_rep2",
+     "read_count": "27552697",
+     "layout": "SINGLE",
+     "first_public": "2018-06-26",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR734/002/SRR7348432/SRR7348432.fastq.gz"
+    },
+    {
+     "run": "SRR7348435",
+     "sample_title": "Cortical_organoid_day38_CHMP1A_null_SAG_rep1",
+     "read_count": "26319379",
+     "layout": "SINGLE",
+     "first_public": "2018-06-26",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR734/005/SRR7348435/SRR7348435.fastq.gz"
+    },
+    {
+     "run": "SRR7348436",
+     "sample_title": "Cortical_organoid_day38_CHMP1A_null_SAG_rep2",
+     "read_count": "24519145",
+     "layout": "SINGLE",
+     "first_public": "2018-06-26",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR734/006/SRR7348436/SRR7348436.fastq.gz"
+    }
+   ]
+  },
+  {
+   "study": "PRJNA526245",
+   "genes_buscados": [
+    "VPS4A",
+    "VPS4B"
+   ],
+   "n_runs_titulo": 25,
+   "titulos": [
+    "1_siVPS4A#1",
+    "1_siVPS4A#2",
+    "1_siVPS4AB#1",
+    "1_siVPS4AB#2",
+    "1_siVPS4B#1",
+    "1_siVPS4B#2",
+    "2_siVPS4A#1",
+    "2_siVPS4A#2",
+    "2_siVPS4AB#1",
+    "2_siVPS4AB#2",
+    "2_siVPS4B#1",
+    "2_siVPS4B#2",
+    "3_siVPS4A#1",
+    "3_siVPS4A#2",
+    "3_siVPS4AB#1",
+    "3_siVPS4AB#2",
+    "3_siVPS4B#1",
+    "3_siVPS4B#2",
+    "4_siVPS4A#1",
+    "4_siVPS4A#2",
+    "4_siVPS4AB#1",
+    "4_siVPS4AB#2",
+    "4_siVPS4B#1",
+    "4_siVPS4B#2",
+    "5_siVPS4A#1"
+   ],
+   "runs": [
+    {
+     "run": "SRR8700971",
+     "sample_title": "1_siVPS4A#1",
+     "read_count": "9962745",
+     "layout": "SINGLE",
+     "first_public": "2019-11-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR870/001/SRR8700971/SRR8700971.fastq.gz"
+    },
+    {
+     "run": "SRR8700972",
+     "sample_title": "1_siVPS4A#2",
+     "read_count": "12304882",
+     "layout": "SINGLE",
+     "first_public": "2019-11-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR870/002/SRR8700972/SRR8700972.fastq.gz"
+    },
+    {
+     "run": "SRR8700973",
+     "sample_title": "1_siVPS4B#1",
+     "read_count": "7721997",
+     "layout": "SINGLE",
+     "first_public": "2019-11-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR870/003/SRR8700973/SRR8700973.fastq.gz"
+    },
+    {
+     "run": "SRR8700974",
+     "sample_title": "1_siVPS4B#2",
+     "read_count": "7672207",
+     "layout": "SINGLE",
+     "first_public": "2019-11-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR870/004/SRR8700974/SRR8700974.fastq.gz"
+    },
+    {
+     "run": "SRR8700975",
+     "sample_title": "1_siVPS4AB#1",
+     "read_count": "8137675",
+     "layout": "SINGLE",
+     "first_public": "2019-11-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR870/005/SRR8700975/SRR8700975.fastq.gz"
+    },
+    {
+     "run": "SRR8700976",
+     "sample_title": "1_siVPS4AB#2",
+     "read_count": "7170602",
+     "layout": "SINGLE",
+     "first_public": "2019-11-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR870/006/SRR8700976/SRR8700976.fastq.gz"
+    },
+    {
+     "run": "SRR8700980",
+     "sample_title": "2_siVPS4A#1",
+     "read_count": "760430",
+     "layout": "SINGLE",
+     "first_public": "2019-11-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR870/000/SRR8700980/SRR8700980.fastq.gz"
+    },
+    {
+     "run": "SRR8700981",
+     "sample_title": "2_siVPS4A#2",
+     "read_count": "8698326",
+     "layout": "SINGLE",
+     "first_public": "2019-11-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR870/001/SRR8700981/SRR8700981.fastq.gz"
+    },
+    {
+     "run": "SRR8700982",
+     "sample_title": "2_siVPS4B#1",
+     "read_count": "11374243",
+     "layout": "SINGLE",
+     "first_public": "2019-11-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR870/002/SRR8700982/SRR8700982.fastq.gz"
+    },
+    {
+     "run": "SRR8700983",
+     "sample_title": "2_siVPS4B#2",
+     "read_count": "10887765",
+     "layout": "SINGLE",
+     "first_public": "2019-11-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR870/003/SRR8700983/SRR8700983.fastq.gz"
+    },
+    {
+     "run": "SRR8700984",
+     "sample_title": "2_siVPS4AB#1",
+     "read_count": "7801691",
+     "layout": "SINGLE",
+     "first_public": "2019-11-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR870/004/SRR8700984/SRR8700984.fastq.gz"
+    },
+    {
+     "run": "SRR8700985",
+     "sample_title": "2_siVPS4AB#2",
+     "read_count": "5780633",
+     "layout": "SINGLE",
+     "first_public": "2019-11-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR870/005/SRR8700985/SRR8700985.fastq.gz"
+    },
+    {
+     "run": "SRR8700989",
+     "sample_title": "3_siVPS4A#1",
+     "read_count": "9158298",
+     "layout": "SINGLE",
+     "first_public": "2019-11-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR870/009/SRR8700989/SRR8700989.fastq.gz"
+    },
+    {
+     "run": "SRR8700990",
+     "sample_title": "3_siVPS4A#2",
+     "read_count": "9655677",
+     "layout": "SINGLE",
+     "first_public": "2019-11-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR870/000/SRR8700990/SRR8700990.fastq.gz"
+    },
+    {
+     "run": "SRR8700991",
+     "sample_title": "3_siVPS4B#1",
+     "read_count": "8660835",
+     "layout": "SINGLE",
+     "first_public": "2019-11-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR870/001/SRR8700991/SRR8700991.fastq.gz"
+    },
+    {
+     "run": "SRR8700992",
+     "sample_title": "3_siVPS4B#2",
+     "read_count": "7575513",
+     "layout": "SINGLE",
+     "first_public": "2019-11-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR870/002/SRR8700992/SRR8700992.fastq.gz"
+    },
+    {
+     "run": "SRR8700993",
+     "sample_title": "3_siVPS4AB#1",
+     "read_count": "10473984",
+     "layout": "SINGLE",
+     "first_public": "2019-11-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR870/003/SRR8700993/SRR8700993.fastq.gz"
+    },
+    {
+     "run": "SRR8700994",
+     "sample_title": "3_siVPS4AB#2",
+     "read_count": "7565708",
+     "layout": "SINGLE",
+     "first_public": "2019-11-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR870/004/SRR8700994/SRR8700994.fastq.gz"
+    },
+    {
+     "run": "SRR8700999",
+     "sample_title": "4_siVPS4A#1",
+     "read_count": "9508544",
+     "layout": "SINGLE",
+     "first_public": "2019-11-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR870/009/SRR8700999/SRR8700999.fastq.gz"
+    },
+    {
+     "run": "SRR8701000",
+     "sample_title": "5_siVPS4A#1",
+     "read_count": "8456980",
+     "layout": "SINGLE",
+     "first_public": "2019-11-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR870/000/SRR8701000/SRR8701000.fastq.gz"
+    },
+    {
+     "run": "SRR8701001",
+     "sample_title": "4_siVPS4A#2",
+     "read_count": "7207157",
+     "layout": "SINGLE",
+     "first_public": "2019-11-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR870/001/SRR8701001/SRR8701001.fastq.gz"
+    },
+    {
+     "run": "SRR8701002",
+     "sample_title": "4_siVPS4B#1",
+     "read_count": "7113746",
+     "layout": "SINGLE",
+     "first_public": "2019-11-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR870/002/SRR8701002/SRR8701002.fastq.gz"
+    },
+    {
+     "run": "SRR8701003",
+     "sample_title": "4_siVPS4B#2",
+     "read_count": "10944665",
+     "layout": "SINGLE",
+     "first_public": "2019-11-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR870/003/SRR8701003/SRR8701003.fastq.gz"
+    },
+    {
+     "run": "SRR8701004",
+     "sample_title": "4_siVPS4AB#1",
+     "read_count": "8794697",
+     "layout": "SINGLE",
+     "first_public": "2019-11-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR870/004/SRR8701004/SRR8701004.fastq.gz"
+    },
+    {
+     "run": "SRR8701005",
+     "sample_title": "4_siVPS4AB#2",
+     "read_count": "9574944",
+     "layout": "SINGLE",
+     "first_public": "2019-11-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR870/005/SRR8701005/SRR8701005.fastq.gz"
+    }
+   ]
+  },
+  {
+   "study": "PRJNA531606",
+   "genes_buscados": [
+    "IST1"
+   ],
+   "n_runs_titulo": 4,
+   "titulos": [
+    "1A: TWIST1 KO #1 PAX7-1",
+    "1B: TWIST1 KO #1 PAX7-2",
+    "3A: TWIST1 KO #3 PAX7-1",
+    "3B: TWIST1 KO #3 PAX7-2"
+   ],
+   "runs": [
+    {
+     "run": "SRR8868611",
+     "sample_title": "1A: TWIST1 KO #1 PAX7-1",
+     "read_count": "53060417",
+     "layout": "PAIRED",
+     "first_public": "2019-04-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR886/001/SRR8868611/SRR8868611_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR886/001/SRR8868611/SRR8868611_2.fastq.gz"
+    },
+    {
+     "run": "SRR8868612",
+     "sample_title": "1B: TWIST1 KO #1 PAX7-2",
+     "read_count": "35301756",
+     "layout": "PAIRED",
+     "first_public": "2019-04-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR886/002/SRR8868612/SRR8868612_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR886/002/SRR8868612/SRR8868612_2.fastq.gz"
+    },
+    {
+     "run": "SRR8868613",
+     "sample_title": "3A: TWIST1 KO #3 PAX7-1",
+     "read_count": "44582874",
+     "layout": "PAIRED",
+     "first_public": "2019-04-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR886/003/SRR8868613/SRR8868613_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR886/003/SRR8868613/SRR8868613_2.fastq.gz"
+    },
+    {
+     "run": "SRR8868614",
+     "sample_title": "3B: TWIST1 KO #3 PAX7-2",
+     "read_count": "57608775",
+     "layout": "PAIRED",
+     "first_public": "2019-04-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR886/004/SRR8868614/SRR8868614_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR886/004/SRR8868614/SRR8868614_2.fastq.gz"
+    }
+   ]
+  },
+  {
+   "study": "PRJNA564917",
+   "genes_buscados": [
+    "IST1"
+   ],
+   "n_runs_titulo": 1,
+   "titulos": [
+    "Vistusertib (Vist1)"
+   ],
+   "runs": [
+    {
+     "run": "SRR10097407",
+     "sample_title": "Vistusertib (Vist1)",
+     "read_count": "27249215",
+     "layout": "SINGLE",
+     "first_public": "2020-10-09",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR100/007/SRR10097407/SRR10097407.fastq.gz"
+    }
+   ]
+  },
+  {
+   "study": "PRJNA658813",
+   "genes_buscados": [
+    "MITD1"
+   ],
+   "n_runs_titulo": 3,
+   "titulos": [
+    "Human sample from Homo sapiens"
+   ],
+   "runs": [
+    {
+     "run": "SRR12504978",
+     "sample_title": "Human sample from Homo sapiens",
+     "read_count": "23119620",
+     "layout": "PAIRED",
+     "first_public": "2024-08-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR125/078/SRR12504978/SRR12504978_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR125/078/SRR12504978/SRR12504978_2.fastq.gz"
+    },
+    {
+     "run": "SRR12504979",
+     "sample_title": "Human sample from Homo sapiens",
+     "read_count": "20425719",
+     "layout": "PAIRED",
+     "first_public": "2024-08-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR125/079/SRR12504979/SRR12504979_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR125/079/SRR12504979/SRR12504979_2.fastq.gz"
+    },
+    {
+     "run": "SRR12504980",
+     "sample_title": "Human sample from Homo sapiens",
+     "read_count": "23992782",
+     "layout": "PAIRED",
+     "first_public": "2024-08-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR125/080/SRR12504980/SRR12504980_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR125/080/SRR12504980/SRR12504980_2.fastq.gz"
+    }
+   ]
+  },
+  {
+   "study": "PRJNA674374",
+   "genes_buscados": [
+    "IST1"
+   ],
+   "n_runs_titulo": 9,
+   "titulos": [
+    "SK-N-Be2C TWIST1_KO, Clone 1, Batch 1 [BegT1_1]",
+    "SK-N-Be2C TWIST1_KO, Clone 1, Batch 2 [BegT1_2]",
+    "SK-N-Be2C TWIST1_KO, Clone 2, Batch 1 [BegT2_1]",
+    "SK-N-Be2C TWIST1_KO, Clone 2, Batch 2 [BegT2_2]",
+    "SK-N-Be2C TWIST1_KO, Clone 3, Batch 1 [BegT3_1]",
+    "SK-N-Be2C TWIST1_KO, Xenograft 1 [TBegT1]",
+    "SK-N-Be2C TWIST1_KO, Xenograft 2 [TBegT2]",
+    "SK-N-Be2C TWIST1_KO, Xenograft 3 [TBegT3]",
+    "SK-N-Be2C TWIST1_KO, Xenograft 4 [TBegT4]"
+   ],
+   "runs": [
+    {
+     "run": "SRR12974588",
+     "sample_title": "SK-N-Be2C TWIST1_KO, Clone 1, Batch 1 [BegT1_1]",
+     "read_count": "35457361",
+     "layout": "SINGLE",
+     "first_public": "2022-01-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR129/088/SRR12974588/SRR12974588.fastq.gz"
+    },
+    {
+     "run": "SRR12974589",
+     "sample_title": "SK-N-Be2C TWIST1_KO, Clone 1, Batch 2 [BegT1_2]",
+     "read_count": "29538903",
+     "layout": "SINGLE",
+     "first_public": "2022-01-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR129/089/SRR12974589/SRR12974589.fastq.gz"
+    },
+    {
+     "run": "SRR12974590",
+     "sample_title": "SK-N-Be2C TWIST1_KO, Clone 2, Batch 1 [BegT2_1]",
+     "read_count": "32921618",
+     "layout": "SINGLE",
+     "first_public": "2022-01-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR129/090/SRR12974590/SRR12974590.fastq.gz"
+    },
+    {
+     "run": "SRR12974591",
+     "sample_title": "SK-N-Be2C TWIST1_KO, Clone 2, Batch 2 [BegT2_2]",
+     "read_count": "31953392",
+     "layout": "SINGLE",
+     "first_public": "2022-01-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR129/091/SRR12974591/SRR12974591.fastq.gz"
+    },
+    {
+     "run": "SRR12974592",
+     "sample_title": "SK-N-Be2C TWIST1_KO, Clone 3, Batch 1 [BegT3_1]",
+     "read_count": "36401543",
+     "layout": "SINGLE",
+     "first_public": "2022-01-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR129/092/SRR12974592/SRR12974592.fastq.gz"
+    },
+    {
+     "run": "SRR12974597",
+     "sample_title": "SK-N-Be2C TWIST1_KO, Xenograft 1 [TBegT1]",
+     "read_count": "89933276",
+     "layout": "SINGLE",
+     "first_public": "2022-01-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR129/097/SRR12974597/SRR12974597.fastq.gz"
+    },
+    {
+     "run": "SRR12974598",
+     "sample_title": "SK-N-Be2C TWIST1_KO, Xenograft 2 [TBegT2]",
+     "read_count": "73217584",
+     "layout": "SINGLE",
+     "first_public": "2022-01-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR129/098/SRR12974598/SRR12974598.fastq.gz"
+    },
+    {
+     "run": "SRR12974599",
+     "sample_title": "SK-N-Be2C TWIST1_KO, Xenograft 3 [TBegT3]",
+     "read_count": "79075785",
+     "layout": "SINGLE",
+     "first_public": "2022-01-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR129/099/SRR12974599/SRR12974599.fastq.gz"
+    },
+    {
+     "run": "SRR12974600",
+     "sample_title": "SK-N-Be2C TWIST1_KO, Xenograft 4 [TBegT4]",
+     "read_count": "70630093",
+     "layout": "SINGLE",
+     "first_public": "2022-01-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR129/000/SRR12974600/SRR12974600.fastq.gz"
+    }
+   ]
+  },
+  {
+   "study": "PRJNA734156",
+   "genes_buscados": [
+    "CHMP2A"
+   ],
+   "n_runs_titulo": 6,
+   "titulos": [
+    "387_SgCHMP2A_3-1",
+    "387_SgCHMP2A_3-2",
+    "CW468_SgCHMP2A_3-1",
+    "CW468_SgCHMP2A_3-2",
+    "CW468_Sh-CHMP2A_1-1",
+    "CW468_Sh-CHMP2A_1-2"
+   ],
+   "runs": [
+    {
+     "run": "SRR14698257",
+     "sample_title": "CW468_Sh-CHMP2A_1-1",
+     "read_count": "6812007",
+     "layout": "SINGLE",
+     "first_public": "2021-06-08",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR146/057/SRR14698257/SRR14698257.fastq.gz"
+    },
+    {
+     "run": "SRR14698258",
+     "sample_title": "CW468_Sh-CHMP2A_1-2",
+     "read_count": "8823853",
+     "layout": "SINGLE",
+     "first_public": "2021-06-08",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR146/058/SRR14698258/SRR14698258.fastq.gz"
+    },
+    {
+     "run": "SRR14698261",
+     "sample_title": "CW468_SgCHMP2A_3-1",
+     "read_count": "9013608",
+     "layout": "SINGLE",
+     "first_public": "2021-06-08",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR146/061/SRR14698261/SRR14698261.fastq.gz"
+    },
+    {
+     "run": "SRR14698262",
+     "sample_title": "CW468_SgCHMP2A_3-2",
+     "read_count": "6162606",
+     "layout": "SINGLE",
+     "first_public": "2021-06-08",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR146/062/SRR14698262/SRR14698262.fastq.gz"
+    },
+    {
+     "run": "SRR14698265",
+     "sample_title": "387_SgCHMP2A_3-1",
+     "read_count": "7777089",
+     "layout": "SINGLE",
+     "first_public": "2021-06-08",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR146/065/SRR14698265/SRR14698265.fastq.gz"
+    },
+    {
+     "run": "SRR14698266",
+     "sample_title": "387_SgCHMP2A_3-2",
+     "read_count": "8444541",
+     "layout": "SINGLE",
+     "first_public": "2021-06-08",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR146/066/SRR14698266/SRR14698266.fastq.gz"
+    }
+   ]
+  },
+  {
+   "study": "PRJNA738459",
+   "genes_buscados": [
+    "IST1"
+   ],
+   "n_runs_titulo": 18,
+   "titulos": [
+    "GEO accession GSM5387340 is currently private and is scheduled to be released on Nov 03, 2022.",
+    "GEO accession GSM5387341 is currently private and is scheduled to be released on Nov 03, 2022.",
+    "GEO accession GSM5387342 is currently private and is scheduled to be released on Nov 03, 2022.",
+    "GEO accession GSM5387343 is currently private and is scheduled to be released on Nov 03, 2022.",
+    "GEO accession GSM5387344 is currently private and is scheduled to be released on Nov 03, 2022.",
+    "GEO accession GSM5387345 is currently private and is scheduled to be released on Nov 03, 2022.",
+    "GEO accession GSM5387346 is currently private and is scheduled to be released on Nov 03, 2022.",
+    "GEO accession GSM5387347 is currently private and is scheduled to be released on Nov 03, 2022.",
+    "GEO accession GSM5387348 is currently private and is scheduled to be released on Nov 03, 2022.",
+    "GEO accession GSM5387394 is currently private and is scheduled to be released on Nov 03, 2022.",
+    "GEO accession GSM5387395 is currently private and is scheduled to be released on Nov 03, 2022.",
+    "GEO accession GSM5387396 is currently private and is scheduled to be released on Nov 03, 2022.",
+    "GEO accession GSM5387397 is currently private and is scheduled to be released on Nov 03, 2022.",
+    "GEO accession GSM5387398 is currently private and is scheduled to be released on Nov 03, 2022.",
+    "GEO accession GSM5387399 is currently private and is scheduled to be released on Nov 03, 2022.",
+    "GEO accession GSM5387400 is currently private and is scheduled to be released on Nov 03, 2022.",
+    "GEO accession GSM5387401 is currently private and is scheduled to be released on Nov 03, 2022.",
+    "GEO accession GSM5387402 is currently private and is scheduled to be released on Nov 03, 2022."
+   ],
+   "runs": [
+    {
+     "run": "SRR14827936",
+     "sample_title": "GEO accession GSM5387340 is currently private and is scheduled to be released on Nov 03, 2022.",
+     "read_count": "4702282",
+     "layout": "SINGLE",
+     "first_public": "2022-11-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR148/036/SRR14827936/SRR14827936.fastq.gz"
+    },
+    {
+     "run": "SRR14827937",
+     "sample_title": "GEO accession GSM5387341 is currently private and is scheduled to be released on Nov 03, 2022.",
+     "read_count": "4858585",
+     "layout": "SINGLE",
+     "first_public": "2022-11-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR148/037/SRR14827937/SRR14827937.fastq.gz"
+    },
+    {
+     "run": "SRR14827938",
+     "sample_title": "GEO accession GSM5387342 is currently private and is scheduled to be released on Nov 03, 2022.",
+     "read_count": "951006",
+     "layout": "SINGLE",
+     "first_public": "2022-11-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR148/038/SRR14827938/SRR14827938.fastq.gz"
+    },
+    {
+     "run": "SRR14827939",
+     "sample_title": "GEO accession GSM5387343 is currently private and is scheduled to be released on Nov 03, 2022.",
+     "read_count": "5987431",
+     "layout": "SINGLE",
+     "first_public": "2022-11-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR148/039/SRR14827939/SRR14827939.fastq.gz"
+    },
+    {
+     "run": "SRR14827940",
+     "sample_title": "GEO accession GSM5387344 is currently private and is scheduled to be released on Nov 03, 2022.",
+     "read_count": "4852966",
+     "layout": "SINGLE",
+     "first_public": "2022-11-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR148/040/SRR14827940/SRR14827940.fastq.gz"
+    },
+    {
+     "run": "SRR14827941",
+     "sample_title": "GEO accession GSM5387345 is currently private and is scheduled to be released on Nov 03, 2022.",
+     "read_count": "1673600",
+     "layout": "SINGLE",
+     "first_public": "2022-11-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR148/041/SRR14827941/SRR14827941.fastq.gz"
+    },
+    {
+     "run": "SRR14827942",
+     "sample_title": "GEO accession GSM5387346 is currently private and is scheduled to be released on Nov 03, 2022.",
+     "read_count": "5810223",
+     "layout": "SINGLE",
+     "first_public": "2022-11-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR148/042/SRR14827942/SRR14827942.fastq.gz"
+    },
+    {
+     "run": "SRR14827943",
+     "sample_title": "GEO accession GSM5387347 is currently private and is scheduled to be released on Nov 03, 2022.",
+     "read_count": "5266579",
+     "layout": "SINGLE",
+     "first_public": "2022-11-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR148/043/SRR14827943/SRR14827943.fastq.gz"
+    },
+    {
+     "run": "SRR14827944",
+     "sample_title": "GEO accession GSM5387348 is currently private and is scheduled to be released on Nov 03, 2022.",
+     "read_count": "1791997",
+     "layout": "SINGLE",
+     "first_public": "2022-11-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR148/044/SRR14827944/SRR14827944.fastq.gz"
+    },
+    {
+     "run": "SRR14827990",
+     "sample_title": "GEO accession GSM5387394 is currently private and is scheduled to be released on Nov 03, 2022.",
+     "read_count": "4744709",
+     "layout": "SINGLE",
+     "first_public": "2022-11-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR148/090/SRR14827990/SRR14827990.fastq.gz"
+    },
+    {
+     "run": "SRR14827991",
+     "sample_title": "GEO accession GSM5387395 is currently private and is scheduled to be released on Nov 03, 2022.",
+     "read_count": "4894952",
+     "layout": "SINGLE",
+     "first_public": "2022-11-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR148/091/SRR14827991/SRR14827991.fastq.gz"
+    },
+    {
+     "run": "SRR14827992",
+     "sample_title": "GEO accession GSM5387396 is currently private and is scheduled to be released on Nov 03, 2022.",
+     "read_count": "763181",
+     "layout": "SINGLE",
+     "first_public": "2022-11-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR148/092/SRR14827992/SRR14827992.fastq.gz"
+    },
+    {
+     "run": "SRR14827993",
+     "sample_title": "GEO accession GSM5387397 is currently private and is scheduled to be released on Nov 03, 2022.",
+     "read_count": "7364753",
+     "layout": "SINGLE",
+     "first_public": "2022-11-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR148/093/SRR14827993/SRR14827993.fastq.gz"
+    },
+    {
+     "run": "SRR14827994",
+     "sample_title": "GEO accession GSM5387398 is currently private and is scheduled to be released on Nov 03, 2022.",
+     "read_count": "4776104",
+     "layout": "SINGLE",
+     "first_public": "2022-11-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR148/094/SRR14827994/SRR14827994.fastq.gz"
+    },
+    {
+     "run": "SRR14827995",
+     "sample_title": "GEO accession GSM5387399 is currently private and is scheduled to be released on Nov 03, 2022.",
+     "read_count": "1255681",
+     "layout": "SINGLE",
+     "first_public": "2022-11-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR148/095/SRR14827995/SRR14827995.fastq.gz"
+    },
+    {
+     "run": "SRR14827996",
+     "sample_title": "GEO accession GSM5387400 is currently private and is scheduled to be released on Nov 03, 2022.",
+     "read_count": "7109404",
+     "layout": "SINGLE",
+     "first_public": "2022-11-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR148/096/SRR14827996/SRR14827996.fastq.gz"
+    },
+    {
+     "run": "SRR14827997",
+     "sample_title": "GEO accession GSM5387401 is currently private and is scheduled to be released on Nov 03, 2022.",
+     "read_count": "4726568",
+     "layout": "SINGLE",
+     "first_public": "2022-11-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR148/097/SRR14827997/SRR14827997.fastq.gz"
+    },
+    {
+     "run": "SRR14827998",
+     "sample_title": "GEO accession GSM5387402 is currently private and is scheduled to be released on Nov 03, 2022.",
+     "read_count": "1432793",
+     "layout": "SINGLE",
+     "first_public": "2022-11-12",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR148/098/SRR14827998/SRR14827998.fastq.gz"
+    }
+   ]
+  },
+  {
+   "study": "PRJNA772191",
+   "genes_buscados": [
+    "IST1"
+   ],
+   "n_runs_titulo": 2,
+   "titulos": [
+    "U251 cells, TWIST1 WT rep1",
+    "U251 cells, TWIST1 WT rep2"
+   ],
+   "runs": [
+    {
+     "run": "SRR16465598",
+     "sample_title": "U251 cells, TWIST1 WT rep1",
+     "read_count": "27535044",
+     "layout": "SINGLE",
+     "first_public": "2022-07-19",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR164/098/SRR16465598/SRR16465598.fastq.gz"
+    },
+    {
+     "run": "SRR16465599",
+     "sample_title": "U251 cells, TWIST1 WT rep2",
+     "read_count": "28139936",
+     "layout": "SINGLE",
+     "first_public": "2022-07-19",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR164/099/SRR16465599/SRR16465599.fastq.gz"
+    }
+   ]
+  },
+  {
+   "study": "PRJNA778270",
+   "genes_buscados": [
+    "IST1"
+   ],
+   "n_runs_titulo": 3,
+   "titulos": [
+    "Human sample from Homo sapiens"
+   ],
+   "runs": [
+    {
+     "run": "SRR16846780",
+     "sample_title": "Human sample from Homo sapiens",
+     "read_count": "27695572",
+     "layout": "PAIRED",
+     "first_public": "2021-11-09",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR168/080/SRR16846780/SRR16846780_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR168/080/SRR16846780/SRR16846780_2.fastq.gz"
+    },
+    {
+     "run": "SRR16846783",
+     "sample_title": "Human sample from Homo sapiens",
+     "read_count": "26783246",
+     "layout": "PAIRED",
+     "first_public": "2021-11-09",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR168/083/SRR16846783/SRR16846783_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR168/083/SRR16846783/SRR16846783_2.fastq.gz"
+    },
+    {
+     "run": "SRR16846784",
+     "sample_title": "Human sample from Homo sapiens",
+     "read_count": "25269205",
+     "layout": "PAIRED",
+     "first_public": "2021-11-09",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR168/084/SRR16846784/SRR16846784_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR168/084/SRR16846784/SRR16846784_2.fastq.gz"
+    }
+   ]
+  },
+  {
+   "study": "PRJNA784607",
+   "genes_buscados": [
+    "IST1"
+   ],
+   "n_runs_titulo": 4,
+   "titulos": [
+    "MCF7-TWIST1 RNA-Seq"
+   ],
+   "runs": [
+    {
+     "run": "SRR17067382",
+     "sample_title": "MCF7-TWIST1 RNA-Seq",
+     "read_count": "4499577",
+     "layout": "PAIRED",
+     "first_public": "2022-06-30",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR170/082/SRR17067382/SRR17067382_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR170/082/SRR17067382/SRR17067382_2.fastq.gz"
+    },
+    {
+     "run": "SRR17067383",
+     "sample_title": "MCF7-TWIST1 RNA-Seq",
+     "read_count": "4397350",
+     "layout": "PAIRED",
+     "first_public": "2022-06-30",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR170/083/SRR17067383/SRR17067383_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR170/083/SRR17067383/SRR17067383_2.fastq.gz"
+    },
+    {
+     "run": "SRR17067384",
+     "sample_title": "MCF7-TWIST1 RNA-Seq",
+     "read_count": "4537940",
+     "layout": "PAIRED",
+     "first_public": "2022-06-30",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR170/084/SRR17067384/SRR17067384_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR170/084/SRR17067384/SRR17067384_2.fastq.gz"
+    },
+    {
+     "run": "SRR17067385",
+     "sample_title": "MCF7-TWIST1 RNA-Seq",
+     "read_count": "4375958",
+     "layout": "PAIRED",
+     "first_public": "2022-06-30",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR170/085/SRR17067385/SRR17067385_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR170/085/SRR17067385/SRR17067385_2.fastq.gz"
+    }
+   ]
+  },
+  {
+   "study": "PRJNA841591",
+   "genes_buscados": [
+    "IST1"
+   ],
+   "n_runs_titulo": 4,
+   "titulos": [
+    "NYU_GIST1 inDrop",
+    "NYU_GIST1_Vis 10x Genomics Visium"
+   ],
+   "runs": [
+    {
+     "run": "SRR19360513",
+     "sample_title": "NYU_GIST1_Vis 10x Genomics Visium",
+     "read_count": "82357519",
+     "layout": "PAIRED",
+     "first_public": "2022-08-11",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR193/013/SRR19360513/SRR19360513_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR193/013/SRR19360513/SRR19360513_2.fastq.gz"
+    },
+    {
+     "run": "SRR19360516",
+     "sample_title": "NYU_GIST1 inDrop",
+     "read_count": "84040328",
+     "layout": "PAIRED",
+     "first_public": "2022-08-11",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR193/016/SRR19360516/SRR19360516_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR193/016/SRR19360516/SRR19360516_2.fastq.gz"
+    },
+    {
+     "run": "SRR19360517",
+     "sample_title": "NYU_GIST1 inDrop",
+     "read_count": "50862324",
+     "layout": "PAIRED",
+     "first_public": "2022-08-11",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR193/017/SRR19360517/SRR19360517_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR193/017/SRR19360517/SRR19360517_2.fastq.gz"
+    },
+    {
+     "run": "SRR19360518",
+     "sample_title": "NYU_GIST1 inDrop",
+     "read_count": "62040012",
+     "layout": "PAIRED",
+     "first_public": "2022-08-11",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR193/018/SRR19360518/SRR19360518_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR193/018/SRR19360518/SRR19360518_2.fastq.gz"
+    }
+   ]
+  },
+  {
+   "study": "PRJNA851828",
+   "genes_buscados": [
+    "IST1"
+   ],
+   "n_runs_titulo": 33,
+   "titulos": [
+    "HMLE-TWIST1_100nm-D2_1",
+    "HMLE-TWIST1_100nm-D2_2",
+    "HMLE-TWIST1_100nm-D2_3",
+    "HMLE-TWIST1_150nm-D2_1",
+    "HMLE-TWIST1_150nm-D2_2",
+    "HMLE-TWIST1_150nm-D2_3",
+    "HMLE-TWIST1_200nm-D2_1",
+    "HMLE-TWIST1_200nm-D2_2",
+    "HMLE-TWIST1_200nm-D2_3",
+    "HMLE-TWIST1_500nm-D2_1",
+    "HMLE-TWIST1_500nm-D2_2",
+    "HMLE-TWIST1_500nm-D2_3",
+    "HMLE-TWIST1_80nm-D4_1",
+    "HMLE-TWIST1_80nm-D4_2",
+    "HMLE-TWIST1_80nm-D4_3",
+    "HMLE-TWIST1_DMSO-D2_1",
+    "HMLE-TWIST1_DMSO-D2_2",
+    "HMLE-TWIST1_DMSO-D2_3",
+    "HMLE-TWIST1_DMSO-D4_1",
+    "HMLE-TWIST1_DMSO-D4_2",
+    "HMLE-TWIST1_DMSO-D4_3",
+    "HMLE-TWIST1_KD-D2_1",
+    "HMLE-TWIST1_KD-D2_2",
+    "HMLE-TWIST1_KD-D2_3",
+    "HMLE-TWIST1_KD-D4_1",
+    "HMLE-TWIST1_KD-D4_2",
+    "HMLE-TWIST1_KD-D4_3",
+    "HMLE-TWIST1_scr-D2_1",
+    "HMLE-TWIST1_scr-D2_2",
+    "HMLE-TWIST1_scr-D2_3",
+    "HMLE-TWIST1_scr-D4_1",
+    "HMLE-TWIST1_scr-D4_2",
+    "HMLE-TWIST1_scr-D4_3"
+   ],
+   "runs": [
+    {
+     "run": "SRR19786850",
+     "sample_title": "HMLE-TWIST1_KD-D4_3",
+     "read_count": "25208178",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/050/SRR19786850/SRR19786850_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/050/SRR19786850/SRR19786850_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786851",
+     "sample_title": "HMLE-TWIST1_KD-D4_2",
+     "read_count": "27505681",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/051/SRR19786851/SRR19786851_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/051/SRR19786851/SRR19786851_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786852",
+     "sample_title": "HMLE-TWIST1_KD-D4_1",
+     "read_count": "24564365",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/052/SRR19786852/SRR19786852_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/052/SRR19786852/SRR19786852_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786856",
+     "sample_title": "HMLE-TWIST1_scr-D4_3",
+     "read_count": "25645361",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/056/SRR19786856/SRR19786856_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/056/SRR19786856/SRR19786856_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786857",
+     "sample_title": "HMLE-TWIST1_scr-D4_2",
+     "read_count": "25235750",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/057/SRR19786857/SRR19786857_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/057/SRR19786857/SRR19786857_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786858",
+     "sample_title": "HMLE-TWIST1_scr-D4_1",
+     "read_count": "25975721",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/058/SRR19786858/SRR19786858_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/058/SRR19786858/SRR19786858_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786862",
+     "sample_title": "HMLE-TWIST1_KD-D2_3",
+     "read_count": "22633967",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/062/SRR19786862/SRR19786862_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/062/SRR19786862/SRR19786862_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786863",
+     "sample_title": "HMLE-TWIST1_KD-D2_2",
+     "read_count": "21630900",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/063/SRR19786863/SRR19786863_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/063/SRR19786863/SRR19786863_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786864",
+     "sample_title": "HMLE-TWIST1_KD-D2_1",
+     "read_count": "31429651",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/064/SRR19786864/SRR19786864_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/064/SRR19786864/SRR19786864_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786868",
+     "sample_title": "HMLE-TWIST1_scr-D2_3",
+     "read_count": "27969882",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/068/SRR19786868/SRR19786868_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/068/SRR19786868/SRR19786868_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786869",
+     "sample_title": "HMLE-TWIST1_scr-D2_2",
+     "read_count": "26310440",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/069/SRR19786869/SRR19786869_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/069/SRR19786869/SRR19786869_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786870",
+     "sample_title": "HMLE-TWIST1_scr-D2_1",
+     "read_count": "30729889",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/070/SRR19786870/SRR19786870_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/070/SRR19786870/SRR19786870_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786874",
+     "sample_title": "HMLE-TWIST1_80nm-D4_3",
+     "read_count": "20311106",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/074/SRR19786874/SRR19786874_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/074/SRR19786874/SRR19786874_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786875",
+     "sample_title": "HMLE-TWIST1_80nm-D4_2",
+     "read_count": "28556625",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/075/SRR19786875/SRR19786875_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/075/SRR19786875/SRR19786875_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786876",
+     "sample_title": "HMLE-TWIST1_80nm-D4_1",
+     "read_count": "26559679",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/076/SRR19786876/SRR19786876_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/076/SRR19786876/SRR19786876_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786877",
+     "sample_title": "HMLE-TWIST1_DMSO-D4_3",
+     "read_count": "18129978",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/077/SRR19786877/SRR19786877_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/077/SRR19786877/SRR19786877_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786878",
+     "sample_title": "HMLE-TWIST1_DMSO-D4_2",
+     "read_count": "23746867",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/078/SRR19786878/SRR19786878_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/078/SRR19786878/SRR19786878_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786879",
+     "sample_title": "HMLE-TWIST1_DMSO-D4_1",
+     "read_count": "26208519",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/079/SRR19786879/SRR19786879_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/079/SRR19786879/SRR19786879_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786883",
+     "sample_title": "HMLE-TWIST1_500nm-D2_3",
+     "read_count": "20751265",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/083/SRR19786883/SRR19786883_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/083/SRR19786883/SRR19786883_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786884",
+     "sample_title": "HMLE-TWIST1_500nm-D2_2",
+     "read_count": "19477073",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/084/SRR19786884/SRR19786884_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/084/SRR19786884/SRR19786884_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786885",
+     "sample_title": "HMLE-TWIST1_500nm-D2_1",
+     "read_count": "21314354",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/085/SRR19786885/SRR19786885_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/085/SRR19786885/SRR19786885_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786886",
+     "sample_title": "HMLE-TWIST1_200nm-D2_3",
+     "read_count": "18392811",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/086/SRR19786886/SRR19786886_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/086/SRR19786886/SRR19786886_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786887",
+     "sample_title": "HMLE-TWIST1_200nm-D2_2",
+     "read_count": "19430114",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/087/SRR19786887/SRR19786887_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/087/SRR19786887/SRR19786887_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786888",
+     "sample_title": "HMLE-TWIST1_200nm-D2_1",
+     "read_count": "22747720",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/088/SRR19786888/SRR19786888_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/088/SRR19786888/SRR19786888_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786889",
+     "sample_title": "HMLE-TWIST1_150nm-D2_3",
+     "read_count": "19995722",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/089/SRR19786889/SRR19786889_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/089/SRR19786889/SRR19786889_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786890",
+     "sample_title": "HMLE-TWIST1_150nm-D2_2",
+     "read_count": "21643841",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/090/SRR19786890/SRR19786890_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/090/SRR19786890/SRR19786890_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786891",
+     "sample_title": "HMLE-TWIST1_150nm-D2_1",
+     "read_count": "21059231",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/091/SRR19786891/SRR19786891_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/091/SRR19786891/SRR19786891_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786892",
+     "sample_title": "HMLE-TWIST1_100nm-D2_3",
+     "read_count": "23622699",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/092/SRR19786892/SRR19786892_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/092/SRR19786892/SRR19786892_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786893",
+     "sample_title": "HMLE-TWIST1_100nm-D2_2",
+     "read_count": "21178398",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/093/SRR19786893/SRR19786893_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/093/SRR19786893/SRR19786893_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786894",
+     "sample_title": "HMLE-TWIST1_100nm-D2_1",
+     "read_count": "16993409",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/094/SRR19786894/SRR19786894_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/094/SRR19786894/SRR19786894_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786895",
+     "sample_title": "HMLE-TWIST1_DMSO-D2_3",
+     "read_count": "19908510",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/095/SRR19786895/SRR19786895_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/095/SRR19786895/SRR19786895_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786896",
+     "sample_title": "HMLE-TWIST1_DMSO-D2_2",
+     "read_count": "20246375",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/096/SRR19786896/SRR19786896_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/096/SRR19786896/SRR19786896_2.fastq.gz"
+    },
+    {
+     "run": "SRR19786897",
+     "sample_title": "HMLE-TWIST1_DMSO-D2_1",
+     "read_count": "21389393",
+     "layout": "PAIRED",
+     "first_public": "2025-06-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/097/SRR19786897/SRR19786897_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR197/097/SRR19786897/SRR19786897_2.fastq.gz"
+    }
+   ]
+  },
+  {
+   "study": "PRJNA886429",
+   "genes_buscados": [
+    "MITD1"
+   ],
+   "n_runs_titulo": 6,
+   "titulos": [
+    "786-O cells,siMITD1_1",
+    "786-O cells,siMITD1_2",
+    "786-O cells,siMITD1_3",
+    "786-O cells,sicontrol_for_siMITD1_1",
+    "786-O cells,sicontrol_for_siMITD1_2",
+    "786-O cells,sicontrol_for_siMITD1_3"
+   ],
+   "runs": [
+    {
+     "run": "SRR21782182",
+     "sample_title": "786-O cells,siMITD1_3",
+     "read_count": "22789052",
+     "layout": "PAIRED",
+     "first_public": "2025-10-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR217/082/SRR21782182/SRR21782182_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR217/082/SRR21782182/SRR21782182_2.fastq.gz"
+    },
+    {
+     "run": "SRR21782183",
+     "sample_title": "786-O cells,siMITD1_2",
+     "read_count": "23011438",
+     "layout": "PAIRED",
+     "first_public": "2025-10-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR217/083/SRR21782183/SRR21782183_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR217/083/SRR21782183/SRR21782183_2.fastq.gz"
+    },
+    {
+     "run": "SRR21782184",
+     "sample_title": "786-O cells,siMITD1_1",
+     "read_count": "23145555",
+     "layout": "PAIRED",
+     "first_public": "2025-10-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR217/084/SRR21782184/SRR21782184_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR217/084/SRR21782184/SRR21782184_2.fastq.gz"
+    },
+    {
+     "run": "SRR21782185",
+     "sample_title": "786-O cells,sicontrol_for_siMITD1_3",
+     "read_count": "21592119",
+     "layout": "PAIRED",
+     "first_public": "2025-10-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR217/085/SRR21782185/SRR21782185_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR217/085/SRR21782185/SRR21782185_2.fastq.gz"
+    },
+    {
+     "run": "SRR21782186",
+     "sample_title": "786-O cells,sicontrol_for_siMITD1_2",
+     "read_count": "23463643",
+     "layout": "PAIRED",
+     "first_public": "2025-10-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR217/086/SRR21782186/SRR21782186_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR217/086/SRR21782186/SRR21782186_2.fastq.gz"
+    },
+    {
+     "run": "SRR21782187",
+     "sample_title": "786-O cells,sicontrol_for_siMITD1_1",
+     "read_count": "21567662",
+     "layout": "PAIRED",
+     "first_public": "2025-10-23",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR217/087/SRR21782187/SRR21782187_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR217/087/SRR21782187/SRR21782187_2.fastq.gz"
+    }
+   ]
+  },
+  {
+   "study": "PRJNA889413",
+   "genes_buscados": [
+    "CHMP2B"
+   ],
+   "n_runs_titulo": 29,
+   "titulos": [
+    "RNA-CHMP2B-+-+-veh-S1_B1",
+    "RNA-CHMP2B-+-+-veh-S1_B2",
+    "RNA-CHMP2B-+-+-veh-S2_B2",
+    "RNA-CHMP2B-+-+-veh-S3_B1",
+    "RNA-CHMP2B-+-+-veh-S3_B2",
+    "RNA-CHMP2B-+-+LPS-S1_B1",
+    "RNA-CHMP2B-+-+LPS-S2_B1",
+    "RNA-CHMP2B-+-+LPS-S3_B1",
+    "RNA-CHMP2B-+-+TNFalfa-S1_B1",
+    "RNA-CHMP2B-+-+TNFalfa-S2_B1",
+    "RNA-CHMP2B-+-+TNFalfa-S3_B1",
+    "RNA-CHMP2B-+--LPS-S1_B1",
+    "RNA-CHMP2B-+--LPS-S2_B1",
+    "RNA-CHMP2B-+--LPS-S3_B1",
+    "RNA-CHMP2B-+--TNFalfa-S1_B1",
+    "RNA-CHMP2B-+--TNFalfa-S2_B1",
+    "RNA-CHMP2B-+--TNFalfa-S3_B1",
+    "RNA-CHMP2B-+--veh-S1_B2",
+    "RNA-CHMP2B-+--veh-S2_B2",
+    "RNA-CHMP2B-+--veh-S3_B2",
+    "RNA-CHMP2B----LPS-S1_B1",
+    "RNA-CHMP2B----LPS-S2_B1",
+    "RNA-CHMP2B----LPS-S3_B1",
+    "RNA-CHMP2B----TNFalfa-S1_B1",
+    "RNA-CHMP2B----TNFalfa-S2_B1",
+    "RNA-CHMP2B----TNFalfa-S3_B1",
+    "RNA-CHMP2B----veh-S1_B1",
+    "RNA-CHMP2B----veh-S2_B1",
+    "RNA-CHMP2B----veh-S3_B1"
+   ],
+   "runs": [
+    {
+     "run": "SRR21863435",
+     "sample_title": "RNA-CHMP2B-+-+-veh-S3_B2",
+     "read_count": "87661406",
+     "layout": "PAIRED",
+     "first_public": "2023-08-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/035/SRR21863435/SRR21863435.fastq.gz"
+    },
+    {
+     "run": "SRR21863436",
+     "sample_title": "RNA-CHMP2B-+-+-veh-S2_B2",
+     "read_count": "69234032",
+     "layout": "PAIRED",
+     "first_public": "2023-08-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/036/SRR21863436/SRR21863436.fastq.gz"
+    },
+    {
+     "run": "SRR21863437",
+     "sample_title": "RNA-CHMP2B-+-+-veh-S1_B2",
+     "read_count": "88343498",
+     "layout": "PAIRED",
+     "first_public": "2023-08-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/037/SRR21863437/SRR21863437.fastq.gz"
+    },
+    {
+     "run": "SRR21863438",
+     "sample_title": "RNA-CHMP2B-+-+-veh-S3_B1",
+     "read_count": "84943576",
+     "layout": "PAIRED",
+     "first_public": "2023-08-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/038/SRR21863438/SRR21863438.fastq.gz"
+    },
+    {
+     "run": "SRR21863439",
+     "sample_title": "RNA-CHMP2B-+-+-veh-S1_B1",
+     "read_count": "77444496",
+     "layout": "PAIRED",
+     "first_public": "2023-08-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/039/SRR21863439/SRR21863439.fastq.gz"
+    },
+    {
+     "run": "SRR21863440",
+     "sample_title": "RNA-CHMP2B-+--veh-S3_B2",
+     "read_count": "112773294",
+     "layout": "PAIRED",
+     "first_public": "2023-08-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/040/SRR21863440/SRR21863440.fastq.gz"
+    },
+    {
+     "run": "SRR21863441",
+     "sample_title": "RNA-CHMP2B-+--veh-S2_B2",
+     "read_count": "86257198",
+     "layout": "PAIRED",
+     "first_public": "2023-08-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/041/SRR21863441/SRR21863441.fastq.gz"
+    },
+    {
+     "run": "SRR21863442",
+     "sample_title": "RNA-CHMP2B-+--veh-S1_B2",
+     "read_count": "88374808",
+     "layout": "PAIRED",
+     "first_public": "2023-08-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/042/SRR21863442/SRR21863442.fastq.gz"
+    },
+    {
+     "run": "SRR21863443",
+     "sample_title": "RNA-CHMP2B----veh-S3_B1",
+     "read_count": "66494892",
+     "layout": "PAIRED",
+     "first_public": "2023-08-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/043/SRR21863443/SRR21863443.fastq.gz"
+    },
+    {
+     "run": "SRR21863444",
+     "sample_title": "RNA-CHMP2B----veh-S2_B1",
+     "read_count": "66418706",
+     "layout": "PAIRED",
+     "first_public": "2023-08-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/044/SRR21863444/SRR21863444.fastq.gz"
+    },
+    {
+     "run": "SRR21863445",
+     "sample_title": "RNA-CHMP2B----veh-S1_B1",
+     "read_count": "92622790",
+     "layout": "PAIRED",
+     "first_public": "2023-08-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/045/SRR21863445/SRR21863445.fastq.gz"
+    },
+    {
+     "run": "SRR21863446",
+     "sample_title": "RNA-CHMP2B-+-+LPS-S3_B1",
+     "read_count": "76197104",
+     "layout": "PAIRED",
+     "first_public": "2023-08-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/046/SRR21863446/SRR21863446.fastq.gz"
+    },
+    {
+     "run": "SRR21863447",
+     "sample_title": "RNA-CHMP2B-+-+LPS-S2_B1",
+     "read_count": "64256804",
+     "layout": "PAIRED",
+     "first_public": "2023-08-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/047/SRR21863447/SRR21863447.fastq.gz"
+    },
+    {
+     "run": "SRR21863448",
+     "sample_title": "RNA-CHMP2B-+-+LPS-S1_B1",
+     "read_count": "66407930",
+     "layout": "PAIRED",
+     "first_public": "2023-08-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/048/SRR21863448/SRR21863448.fastq.gz"
+    },
+    {
+     "run": "SRR21863449",
+     "sample_title": "RNA-CHMP2B-+--LPS-S3_B1",
+     "read_count": "98005738",
+     "layout": "PAIRED",
+     "first_public": "2023-08-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/049/SRR21863449/SRR21863449.fastq.gz"
+    },
+    {
+     "run": "SRR21863450",
+     "sample_title": "RNA-CHMP2B-+--LPS-S2_B1",
+     "read_count": "87759098",
+     "layout": "PAIRED",
+     "first_public": "2023-08-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/050/SRR21863450/SRR21863450.fastq.gz"
+    },
+    {
+     "run": "SRR21863451",
+     "sample_title": "RNA-CHMP2B-+--LPS-S1_B1",
+     "read_count": "106100014",
+     "layout": "PAIRED",
+     "first_public": "2023-08-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/051/SRR21863451/SRR21863451.fastq.gz"
+    },
+    {
+     "run": "SRR21863452",
+     "sample_title": "RNA-CHMP2B----LPS-S3_B1",
+     "read_count": "74370446",
+     "layout": "PAIRED",
+     "first_public": "2023-08-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/052/SRR21863452/SRR21863452.fastq.gz"
+    },
+    {
+     "run": "SRR21863453",
+     "sample_title": "RNA-CHMP2B----LPS-S2_B1",
+     "read_count": "118065558",
+     "layout": "PAIRED",
+     "first_public": "2023-08-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/053/SRR21863453/SRR21863453.fastq.gz"
+    },
+    {
+     "run": "SRR21863454",
+     "sample_title": "RNA-CHMP2B----LPS-S1_B1",
+     "read_count": "72282622",
+     "layout": "PAIRED",
+     "first_public": "2023-08-18",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/054/SRR21863454/SRR21863454.fastq.gz"
+    },
+    {
+     "run": "SRR21863455",
+     "sample_title": "RNA-CHMP2B-+-+TNFalfa-S3_B1",
+     "read_count": "81943250",
+     "layout": "PAIRED",
+     "first_public": "2023-08-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/055/SRR21863455/SRR21863455.fastq.gz"
+    },
+    {
+     "run": "SRR21863456",
+     "sample_title": "RNA-CHMP2B-+-+TNFalfa-S2_B1",
+     "read_count": "89299880",
+     "layout": "PAIRED",
+     "first_public": "2023-08-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/056/SRR21863456/SRR21863456.fastq.gz"
+    },
+    {
+     "run": "SRR21863457",
+     "sample_title": "RNA-CHMP2B-+-+TNFalfa-S1_B1",
+     "read_count": "61841812",
+     "layout": "PAIRED",
+     "first_public": "2023-08-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/057/SRR21863457/SRR21863457.fastq.gz"
+    },
+    {
+     "run": "SRR21863458",
+     "sample_title": "RNA-CHMP2B-+--TNFalfa-S3_B1",
+     "read_count": "81085118",
+     "layout": "PAIRED",
+     "first_public": "2023-08-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/058/SRR21863458/SRR21863458.fastq.gz"
+    },
+    {
+     "run": "SRR21863459",
+     "sample_title": "RNA-CHMP2B-+--TNFalfa-S2_B1",
+     "read_count": "70819640",
+     "layout": "PAIRED",
+     "first_public": "2023-08-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/059/SRR21863459/SRR21863459.fastq.gz"
+    },
+    {
+     "run": "SRR21863460",
+     "sample_title": "RNA-CHMP2B-+--TNFalfa-S1_B1",
+     "read_count": "70785280",
+     "layout": "PAIRED",
+     "first_public": "2023-08-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/060/SRR21863460/SRR21863460.fastq.gz"
+    },
+    {
+     "run": "SRR21863461",
+     "sample_title": "RNA-CHMP2B----TNFalfa-S3_B1",
+     "read_count": "65162640",
+     "layout": "PAIRED",
+     "first_public": "2023-08-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/061/SRR21863461/SRR21863461.fastq.gz"
+    },
+    {
+     "run": "SRR21863462",
+     "sample_title": "RNA-CHMP2B----TNFalfa-S2_B1",
+     "read_count": "64431026",
+     "layout": "PAIRED",
+     "first_public": "2023-08-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/062/SRR21863462/SRR21863462.fastq.gz"
+    },
+    {
+     "run": "SRR21863463",
+     "sample_title": "RNA-CHMP2B----TNFalfa-S1_B1",
+     "read_count": "100939760",
+     "layout": "PAIRED",
+     "first_public": "2023-08-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR218/063/SRR21863463/SRR21863463.fastq.gz"
+    }
+   ]
+  },
+  {
+   "study": "PRJNA916898",
+   "genes_buscados": [
+    "IST1"
+   ],
+   "n_runs_titulo": 3,
+   "titulos": [
+    "Twist1 sgRNA_5377",
+    "Twist1 sgRNA_5391",
+    "Twist1 sgRNA_5441"
+   ],
+   "runs": [
+    {
+     "run": "SRR22938169",
+     "sample_title": "Twist1 sgRNA_5441",
+     "read_count": "37281248",
+     "layout": "PAIRED",
+     "first_public": "2023-02-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR229/069/SRR22938169/SRR22938169_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR229/069/SRR22938169/SRR22938169_2.fastq.gz"
+    },
+    {
+     "run": "SRR22938170",
+     "sample_title": "Twist1 sgRNA_5391",
+     "read_count": "33716511",
+     "layout": "PAIRED",
+     "first_public": "2023-02-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR229/070/SRR22938170/SRR22938170_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR229/070/SRR22938170/SRR22938170_2.fastq.gz"
+    },
+    {
+     "run": "SRR22938171",
+     "sample_title": "Twist1 sgRNA_5377",
+     "read_count": "38888586",
+     "layout": "PAIRED",
+     "first_public": "2023-02-27",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR229/071/SRR22938171/SRR22938171_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR229/071/SRR22938171/SRR22938171_2.fastq.gz"
+    }
+   ]
+  },
+  {
+   "study": "PRJNA951479",
+   "genes_buscados": [
+    "IST1"
+   ],
+   "n_runs_titulo": 1,
+   "titulos": [
+    "Mesenchymal stem cell, TWIST1-overexpression"
+   ],
+   "runs": [
+    {
+     "run": "SRR24044387",
+     "sample_title": "Mesenchymal stem cell, TWIST1-overexpression",
+     "read_count": "34475476",
+     "layout": "SINGLE",
+     "first_public": "2023-06-05",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR240/087/SRR24044387/SRR24044387.fastq.gz"
+    }
+   ]
+  },
+  {
+   "study": "PRJNA958232",
+   "genes_buscados": [
+    "IST1"
+   ],
+   "n_runs_titulo": 15,
+   "titulos": [
+    "TWIST1FV, 0h dTAG, rep1",
+    "TWIST1FV, 0h dTAG, rep2",
+    "TWIST1FV, 0h dTAG, rep3",
+    "TWIST1FV, 24h dTAG, rep1",
+    "TWIST1FV, 24h dTAG, rep2",
+    "TWIST1FV, 24h dTAG, rep3",
+    "TWIST1FV, 3h dTAG, rep1",
+    "TWIST1FV, 3h dTAG, rep2",
+    "TWIST1FV, 3h dTAG, rep3",
+    "TWIST1FV, DMSO, rep1",
+    "TWIST1FV, DMSO, rep2",
+    "TWIST1FV, DMSO, rep3",
+    "TWIST1FV, dTAG, rep1",
+    "TWIST1FV, dTAG, rep2",
+    "TWIST1FV, dTAG, rep3"
+   ],
+   "runs": [
+    {
+     "run": "SRR24257965",
+     "sample_title": "TWIST1FV, dTAG, rep3",
+     "read_count": "32190518",
+     "layout": "PAIRED",
+     "first_public": "2023-06-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/065/SRR24257965/SRR24257965_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/065/SRR24257965/SRR24257965_2.fastq.gz"
+    },
+    {
+     "run": "SRR24257966",
+     "sample_title": "TWIST1FV, DMSO, rep3",
+     "read_count": "41958382",
+     "layout": "PAIRED",
+     "first_public": "2023-06-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/066/SRR24257966/SRR24257966_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/066/SRR24257966/SRR24257966_2.fastq.gz"
+    },
+    {
+     "run": "SRR24257967",
+     "sample_title": "TWIST1FV, dTAG, rep2",
+     "read_count": "34814739",
+     "layout": "PAIRED",
+     "first_public": "2023-06-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/067/SRR24257967/SRR24257967_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/067/SRR24257967/SRR24257967_2.fastq.gz"
+    },
+    {
+     "run": "SRR24257968",
+     "sample_title": "TWIST1FV, DMSO, rep2",
+     "read_count": "35701802",
+     "layout": "PAIRED",
+     "first_public": "2023-06-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/068/SRR24257968/SRR24257968_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/068/SRR24257968/SRR24257968_2.fastq.gz"
+    },
+    {
+     "run": "SRR24257969",
+     "sample_title": "TWIST1FV, dTAG, rep1",
+     "read_count": "28059869",
+     "layout": "PAIRED",
+     "first_public": "2023-06-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/069/SRR24257969/SRR24257969_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/069/SRR24257969/SRR24257969_2.fastq.gz"
+    },
+    {
+     "run": "SRR24257970",
+     "sample_title": "TWIST1FV, DMSO, rep1",
+     "read_count": "24554841",
+     "layout": "PAIRED",
+     "first_public": "2023-06-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/070/SRR24257970/SRR24257970_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/070/SRR24257970/SRR24257970_2.fastq.gz"
+    },
+    {
+     "run": "SRR24258021",
+     "sample_title": "TWIST1FV, 24h dTAG, rep3",
+     "read_count": "56545521",
+     "layout": "PAIRED",
+     "first_public": "2023-06-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/021/SRR24258021/SRR24258021_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/021/SRR24258021/SRR24258021_2.fastq.gz"
+    },
+    {
+     "run": "SRR24258022",
+     "sample_title": "TWIST1FV, 3h dTAG, rep3",
+     "read_count": "71128784",
+     "layout": "PAIRED",
+     "first_public": "2023-06-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/022/SRR24258022/SRR24258022_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/022/SRR24258022/SRR24258022_2.fastq.gz"
+    },
+    {
+     "run": "SRR24258023",
+     "sample_title": "TWIST1FV, 0h dTAG, rep3",
+     "read_count": "67897088",
+     "layout": "PAIRED",
+     "first_public": "2023-06-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/023/SRR24258023/SRR24258023_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/023/SRR24258023/SRR24258023_2.fastq.gz"
+    },
+    {
+     "run": "SRR24258024",
+     "sample_title": "TWIST1FV, 24h dTAG, rep2",
+     "read_count": "79395026",
+     "layout": "PAIRED",
+     "first_public": "2023-06-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/024/SRR24258024/SRR24258024_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/024/SRR24258024/SRR24258024_2.fastq.gz"
+    },
+    {
+     "run": "SRR24258025",
+     "sample_title": "TWIST1FV, 3h dTAG, rep2",
+     "read_count": "67467885",
+     "layout": "PAIRED",
+     "first_public": "2023-06-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/025/SRR24258025/SRR24258025_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/025/SRR24258025/SRR24258025_2.fastq.gz"
+    },
+    {
+     "run": "SRR24258026",
+     "sample_title": "TWIST1FV, 0h dTAG, rep2",
+     "read_count": "77705551",
+     "layout": "PAIRED",
+     "first_public": "2023-06-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/026/SRR24258026/SRR24258026_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/026/SRR24258026/SRR24258026_2.fastq.gz"
+    },
+    {
+     "run": "SRR24258027",
+     "sample_title": "TWIST1FV, 24h dTAG, rep1",
+     "read_count": "88601123",
+     "layout": "PAIRED",
+     "first_public": "2023-06-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/027/SRR24258027/SRR24258027_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/027/SRR24258027/SRR24258027_2.fastq.gz"
+    },
+    {
+     "run": "SRR24258028",
+     "sample_title": "TWIST1FV, 3h dTAG, rep1",
+     "read_count": "62087126",
+     "layout": "PAIRED",
+     "first_public": "2023-06-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/028/SRR24258028/SRR24258028_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/028/SRR24258028/SRR24258028_2.fastq.gz"
+    },
+    {
+     "run": "SRR24258029",
+     "sample_title": "TWIST1FV, 0h dTAG, rep1",
+     "read_count": "57913151",
+     "layout": "PAIRED",
+     "first_public": "2023-06-21",
+     "fastq_ftp": "ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/029/SRR24258029/SRR24258029_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR242/029/SRR24258029/SRR24258029_2.fastq.gz"
+    }
+   ]
+  }
+ ]
+}
