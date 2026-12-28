@@ -2,6 +2,63 @@
   "schema": 1,
   "events": [
     {
+      "event": "tabela-vocabulario",
+      "kind": "metodo",
+      "form": "marco",
+      "case": null,
+      "day": "2026-12-28",
+      "proof": "tabela-270.md",
+      "article": null,
+      "pt": {
+        "title": "A tabela separou estado de veredito",
+        "what": "Cada uma das 270 linhas agora carrega uma coluna de veredito própria, além do destino: 21 documentais, 5 nulos informativos e 244 sem veredito.",
+        "limit": "Vocabulário novo não é resultado novo. Separar estado de veredito corrige a leitura, não cria evidência."
+      },
+      "en": {
+        "title": "The table split state from verdict",
+        "what": "Each of the 270 rows now carries its own verdict column beside the destination: 21 documentary, 5 informative nulls and 244 with no verdict.",
+        "limit": "A new vocabulary is not a new result. Splitting state from verdict fixes the reading, it does not create evidence."
+      }
+    },
+    {
+      "event": "preprint-322",
+      "kind": "evidencia",
+      "form": "materia",
+      "case": 322,
+      "day": "2026-12-28",
+      "proof": "https://doi.org/10.5281/zenodo.25703492",
+      "article": "casos/322.html",
+      "pt": {
+        "title": "O preprint do MITD1 saiu com DOI",
+        "what": "Recontamos o experimento de descoberta com detector congelado e testamos a exigência geral num conjunto independente. Ela não sobreviveu.",
+        "limit": "O T24 segue não reproduzido, não refutado. O braço genético entre espécies não foi testado aqui."
+      },
+      "en": {
+        "title": "The MITD1 preprint is out with a DOI",
+        "what": "We re-counted the discovery experiment with a frozen detector and tested the general requirement on an independent dataset. It did not survive.",
+        "limit": "T24 remains unreproduced, not refuted. The cross-species genetic leg was not tested here."
+      }
+    },
+    {
+      "event": "correcao-14",
+      "kind": "descoberta",
+      "form": "ficha",
+      "case": 14,
+      "day": "2026-12-28",
+      "proof": "casos/14.html",
+      "article": "casos/14.html",
+      "pt": {
+        "title": "O gene que o mapa dizia perdido está no genoma",
+        "what": "Uma auditoria de mapas projetados em 824 genomas disse que o Jaculus perdeu BTN2A2. No locus, a montagem de referência carrega uma cópia codificadora inteira.",
+        "limit": "Correção sobre o genoma de referência. Não testa expressão, proteína nem os receptores gama-delta, que são a substância da conjectura."
+      },
+      "en": {
+        "title": "The gene the map called lost is in the genome",
+        "what": "An audit of maps projected across 824 mammal genomes said Jaculus lost BTN2A2. At the locus, the reference assembly carries a complete coding copy.",
+        "limit": "A correction about the reference genome. It does not test expression, protein or the gamma-delta receptors that are the substance of the conjecture."
+      }
+    },
+    {
       "event": "sono-233",
       "kind": "evidencia",
       "form": "materia",
