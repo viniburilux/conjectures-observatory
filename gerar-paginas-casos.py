@@ -1,5 +1,5 @@
-import json,re,html,pathlib
-root=pathlib.Path.home()/"workspace/conjectures-observatory/public"
+import json,re,html,pathlib,sys
+root=pathlib.Path(sys.argv[1]) if len(sys.argv)>1 else pathlib.Path.home()/"workspace/conjectures-observatory/public"
 md=(root/"casos-vivos.md").read_text()
 dados=json.loads((root/"dados.json").read_text())
 feat={c['id']:c for c in dados['casos']}
@@ -37,9 +37,23 @@ print(len(cases),[c['id'] for c in cases])
 (root/"casos.json").write_text(json.dumps({"atualizado":dados.get("atualizado"),"fonte":"casos-vivos.md + dados.json","casos":cases},ensure_ascii=False,indent=1))
 DEST={'em-investigacao':('investigando agora','investigating now'),'bloqueio-externo':('travado num dado que falta','stuck on a missing piece'),
 'proxima-etapa-experimental':('pronto para bancada','ready for the bench'),'nulo-informativo':('a ilusão caiu','the illusion fell'),
-'sustentado':('sinal de pé','signal standing')}
+'sustentado':('sinal de pé','signal standing'),
+'insumo-externo':('falta insumo externo','missing external input'),
+'fechado-evidencia-externa':('fechado por evidência externa','closed by external evidence'),
+'fechado-elegibilidade':('fechado: insumo inexistente','closed: missing input'),
+'fechado-recorte':('fechado neste recorte','closed in this slice'),
+'fechado-reabre-documento':('fechado, reabre com documento','closed, reopens with a document'),
+'fechado-limite-desenho':('fechado por limite de desenho','closed on design limits'),
+'fechado-teste-proprio':('fechado pelo nosso teste','closed by our own test'),
+'computacional-fila':('computacional na fila','computation queued'),
+'computacional-bloqueada':('computacional travada por insumo','computation blocked on input'),
+'documental':('documental','documentary'),
+'nulo-informativo':('nulo informativo','informative null')}
 def e(s): return html.escape(str(s))
 for i,c in enumerate(cases):
+    target=root/c['pagina']
+    if target.exists() and 'bespoke' in target.read_text(encoding='utf-8',errors='ignore')[:200]:
+        continue
     prev=cases[i-1] if i>0 else None; nxt=cases[i+1] if i+1<len(cases) else None
     dpt,den=DEST.get(c['destino'],(c['destino'],c['destino']))
     evlink='<p class="mut"><span lang="pt">Ainda sem evidência pública clicável nesta fotografia. O limite e o próximo passo acima são o registro público atual.</span><span lang="en">No clickable public evidence yet in this snapshot. The limit and next step above are the current public record.</span></p>'
@@ -79,7 +93,7 @@ h1{{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:14px 0}}
 <div class="sw"><button id="bpt" class="on" onclick="setL('pt')">PT</button><button id="ben" onclick="setL('en')">EN</button></div></div></nav>
 <header><div class="wrap"><div class="num">{c['id']}</div>
 <h1><span lang="pt">{e(c['titulo_pt'])}</span><span lang="en">{e(c['titulo_en'])}</span></h1>
-<p class="mut"><span lang="pt">Vini Buri · fotografia pública de 25 de dezembro de 2026</span><span lang="en">Vini Buri · public snapshot dated 25 December 2026</span></p>
+<p class="mut"><span lang="pt">Vini Buri · fotografia pública de 28 de dezembro de 2026</span><span lang="en">Vini Buri · public snapshot dated 28 December 2026</span></p>
 <p class="lead"><span lang="pt">{e(resumo)}</span><span lang="en">{e(c['gancho_en'] or c['resumo_en'] or resumo)}</span></p>
 <div class="chips"><span class="chip"><b><span lang="pt">{e(dpt)}</span><span lang="en">{e(den)}</span></b></span>
 <span class="chip"><span lang="pt">{'já testamos no computador' if c['computacao']=='sim' else 'ainda sem teste no computador'}</span><span lang="en">{'already tested on the computer' if c['computacao']=='sim' else 'no computer test yet'}</span></span>

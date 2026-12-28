@@ -4,16 +4,26 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 5. Emiliania, base modificada na fita sense
 
-- Destino: em-investigacao. Estado: ativo.
+- Destino: bancada. Estado: ativo.
 - Experimento computacional rodado: não registrado como rodado.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Desenho LC-MS/MS de nucleosídeo com limite demonstrado e parceiro por capacidade química.
 - Capacidade necessária: parceiro por capacidade a mapear no dossiê. Saída: dossie-em-formacao.
 - Catálogo: https://conjectures.claude.com/genome-gazing/5
 
+## 14. cópia codificadora completa de BTN2A2 em Jaculus
+
+- Destino: insumo-externo. Estado: bloqueado-parcial.
+- Experimento computacional rodado: sim.
+- Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
+- Próximo passo: Verificar byte a byte o pacote de reprodução e citar a correção junto com a auditoria original. Expressão, proteína e receptores gama-delta seguem sem teste.
+- Capacidade necessária: quem citar a auditoria de 17 de dezembro para BTN2A2 e curadores das montagens fragmentadas. Saída: correcao-ou-validacao.
+- Evidência pública: [casos/14.html](casos/14.html)
+- Catálogo: https://conjectures.claude.com/genome-gazing/14
+
 ## 15. Criptófitas: ortólogos com microéxons em Rhodomonas baltica
 
-- Destino: bloqueio-externo. Estado: bloqueado-parcial.
+- Destino: insumo-externo. Estado: bloqueado-parcial.
 - Experimento computacional rodado: não registrado como rodado.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Não baixar leituras ou repetir a auditoria. Reabrir com um locus nuclear de microéxons caracterizado, versão e coordenadas ou dois flancos inequívocos para ortologia em R. baltica.
@@ -22,7 +32,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 17. Phyllodoce, trans-splicing de éxon sinal
 
-- Destino: em-investigacao. Estado: ativo.
+- Destino: fechado-elegibilidade. Estado: ativo.
 - Experimento computacional rodado: não registrado como rodado.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Junção em RNA longo do mesmo indivíduo mais tradução, sem prometer dominância.
@@ -41,7 +51,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 25. LINC03112, peptídeo de 42 aa
 
-- Destino: proxima-etapa-experimental. Estado: aguardando-parceiro.
+- Destino: bancada. Estado: aguardando-parceiro.
 - Experimento computacional rodado: sim.
 - Canais abordados: 4. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Aguardar resposta dos laboratórios abordados. Ao responder: capacidade, liderança institucional, função/remuneração/autoria/dados do Vini antes de proposta.
@@ -51,7 +61,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 26. RNase L, religação de mRNA humano
 
-- Destino: em-investigacao. Estado: ativo.
+- Destino: fechado-elegibilidade. Estado: ativo.
 - Experimento computacional rodado: sim.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Réplicas adicionais/flancos 14nt emenda; critério 1/3 labs não apoia.
@@ -61,7 +71,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 35. Esponjas e corais: evidência da via da histidina
 
-- Destino: bloqueio-externo. Estado: bloqueado-parcial.
+- Destino: insumo-externo. Estado: bloqueado-parcial.
 - Experimento computacional rodado: não registrado como rodado.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Reabrir ancestralidade com evidência independente que discrimine herança e transferência; reabrir atividade com resultado público que distinga enzima isolada de síntese pelo hospedeiro.
@@ -71,7 +81,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 36. rotíferos bdeloides, via do shiquimato completa
 
-- Destino: em-investigacao. Estado: ativo.
+- Destino: computacional-fila. Estado: ativo.
 - Experimento computacional rodado: sim.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Localizar FASTA dos contigs originais de 2012 com IDs da Tabela S1; testar correspondências parciais específicas, sem inferir ausência ou atividade quando o vínculo faltar.
@@ -81,7 +91,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 49. Mariposa Eilema: identidade física de B1
 
-- Destino: bloqueio-externo. Estado: bloqueado-parcial.
+- Destino: insumo-externo. Estado: bloqueado-parcial.
 - Experimento computacional rodado: não registrado como rodado.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Reabrir com registro ou espécime rastreável que possa ligar contagem do complemento à localização independente de duas regiões informativas de B1 no mesmo indivíduo.
@@ -90,7 +100,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 75. Trichoplax: proveniência de clone e estado celular
 
-- Destino: bloqueio-externo. Estado: bloqueado-parcial.
+- Destino: insumo-externo. Estado: bloqueado-parcial.
 - Experimento computacional rodado: não registrado como rodado.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Reabrir só com ligação publicada entre barcodes/amostra, indivíduo e clone, estados identificados de forma independente e evidência física de ordem nos dois estados do mesmo clone.
@@ -100,7 +110,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 79. Bristlemouths: proveniência de espécimes no arquivo
 
-- Destino: bloqueio-externo. Estado: bloqueado-parcial.
+- Destino: insumo-externo. Estado: bloqueado-parcial.
 - Experimento computacional rodado: não registrado como rodado.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Reabrir só com ficha de espécime/voucher de BioSample metagenômico ou reconciliação documental dos três rótulos divergentes. Não repetir os manifestos sem fonte nova.
@@ -109,7 +119,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 88. Tricóptero: independência dos espécimes nos dados de RNA
 
-- Destino: bloqueio-externo. Estado: bloqueado-parcial.
+- Destino: insumo-externo. Estado: bloqueado-parcial.
 - Experimento computacional rodado: não registrado como rodado.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Reabrir com tabela rastreável entre SRR positivo, espécime/pool, sexo documentado ou método de inferência e estrato comparável entre plataformas.
@@ -118,7 +128,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 89. Isópodes terrestres: proveniência dos três registros de DNA
 
-- Destino: bloqueio-externo. Estado: bloqueado-parcial.
+- Destino: insumo-externo. Estado: bloqueado-parcial.
 - Experimento computacional rodado: não registrado como rodado.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Reabrir só com ficha que vincule material sequenciado a voucher direto ou manifesto da composição física das bibliotecas. Não repetir o cruzamento dos registros.
@@ -127,7 +137,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 94. Ouriços-lápis: proveniência dos espécimes de RNA e DNA
 
-- Destino: bloqueio-externo. Estado: bloqueado-parcial.
+- Destino: insumo-externo. Estado: bloqueado-parcial.
 - Experimento computacional rodado: não registrado como rodado.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Reabrir com vínculo documental entre DNA e RNA de espinho do mesmo adulto de E. tribuloides, por espécime ou voucher e com tecido indicado.
@@ -136,7 +146,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 101. Toxoplasma íntron curto oocistos
 
-- Destino: em-investigacao. Estado: ativo.
+- Destino: computacional-bloqueada. Estado: ativo.
 - Experimento computacional rodado: sim.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Dataset novo oocisto ou bancada; sem heldout público positivo, candidato inconclusivo.
@@ -146,7 +156,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 103. Cedro e alga-parda: unidade e estádio em metadados de tecido
 
-- Destino: bloqueio-externo. Estado: bloqueado-parcial.
+- Destino: insumo-externo. Estado: bloqueado-parcial.
 - Experimento computacional rodado: não registrado como rodado.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Reabrir com documentação que ligue estádio e doador ou composição de pool à biblioteca de cedro, ou classes de estádio aos experimentos da alga além dos três indiferenciados.
@@ -164,7 +174,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 110. Clostridia retroposição
 
-- Destino: em-investigacao. Estado: ativo.
+- Destino: computacional-bloqueada. Estado: ativo.
 - Experimento computacional rodado: não registrado como rodado.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: obter sequências ncRNA para held-out
@@ -183,7 +193,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 143. anotação 5S no GTDB em Asgard
 
-- Destino: sustentado. Estado: ativo.
+- Destino: fechado-evidencia-externa. Estado: ativo.
 - Experimento computacional rodado: sim.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Pareamento acesso a acesso e pacote de correção para mantenedores GTDB, contato só após autorização explícita.
@@ -193,7 +203,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 144. HSP70 trans-splicing
 
-- Destino: proxima-etapa-experimental. Estado: aguardando-parceiro.
+- Destino: bancada. Estado: aguardando-parceiro.
 - Experimento computacional rodado: sim.
 - Canais abordados: 2. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Aguardar resposta dos laboratórios abordados. Ao responder: capacidade, liderança institucional, função/remuneração/autoria/dados do Vini antes de proposta.
@@ -203,7 +213,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 152. Duplicações 3-4 bp maternas em hotspots
 
-- Destino: em-investigacao. Estado: ativo.
+- Destino: fechado-evidencia-externa. Estado: ativo.
 - Experimento computacional rodado: sim.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Para confrontar mapas reais, obter manifesto original de intervalos e parâmetros, fixar a versão dos arquivos e auditar sucesso da consulta por janela.
@@ -213,7 +223,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 153. depleção de TA em diatomácea
 
-- Destino: proxima-etapa-experimental. Estado: ativo.
+- Destino: bancada. Estado: ativo.
 - Experimento computacional rodado: sim.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Abordagem a grupo que cultiva diatomácea só após autorização explícita; sem contato, buscar RNA público de segunda cultura.
@@ -223,7 +233,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 163. YgiC/YjfC ligases E. coli
 
-- Destino: em-investigacao. Estado: ativo.
+- Destino: computacional-fila. Estado: ativo.
 - Experimento computacional rodado: sim.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Retry MassIVE outra janela ou converter 1 raw top-down; proteoformas 0 YgiB/YjfM inconclusivo.
@@ -233,7 +243,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 166. musgos, módulo tipo inflamassoma caspase-NLR/gasdermina
 
-- Destino: em-investigacao. Estado: ativo.
+- Destino: fechado-evidencia-externa. Estado: ativo.
 - Experimento computacional rodado: sim.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Perfil HMM briófitas+árvore; fusão arquitetura PF00656+PF00931 painel expandido. Fusão só Ceratodon 1/4, Riccia gasdermina-like divergente.
@@ -253,7 +263,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 217. proteínas de planta PF14476 parentes de SLATT
 
-- Destino: em-investigacao. Estado: ativo.
+- Destino: computacional-fila. Estado: ativo.
 - Experimento computacional rodado: sim.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: HHpred/Foldseek real instalação/web, metagenômico unidade única, rival duas hélices. Perfil unidade parcial 3/4 direção B.
@@ -263,7 +273,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 219. nitroplasto, importação de RlmH
 
-- Destino: em-investigacao. Estado: ativo.
+- Destino: insumo-externo. Estado: ativo.
 - Experimento computacional rodado: não registrado como rodado.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Re-derivar sequência candidata do genoma FR-21 e rodar re-busca no PXD047956.
@@ -272,7 +282,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 226. esponja calcária, caudas constantes
 
-- Destino: bloqueio-externo. Estado: bloqueado-parcial.
+- Destino: insumo-externo. Estado: bloqueado-parcial.
 - Experimento computacional rodado: não registrado como rodado.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Segurado até tabela corrida-animal dos depositantes, contato só após autorização explícita, ou coleta nova confirmada.
@@ -281,7 +291,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 232. Amendoim: origem parental da expressão em folhas
 
-- Destino: bloqueio-externo. Estado: bloqueado-parcial.
+- Destino: insumo-externo. Estado: bloqueado-parcial.
 - Experimento computacional rodado: não registrado como rodado.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Reabrir com documentação de folhas adultas em ambas as direções dos mesmos parentais, com indivíduo, cópia, dosagem e origem rastreáveis.
@@ -290,7 +300,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 233. campo neuronal e fase de MRI no sono
 
-- Destino: proxima-etapa-experimental. Estado: aguardando-parceiro.
+- Destino: bancada. Estado: aguardando-parceiro.
 - Experimento computacional rodado: sim.
 - Canais abordados: 10. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Aguardar resposta dos laboratórios abordados. Ao responder: capacidade, liderança institucional, função/remuneração/autoria/dados do Vini antes de proposta.
@@ -300,7 +310,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 235. Ácaros acariformes: qualidade documentada das montagens
 
-- Destino: bloqueio-externo. Estado: bloqueado-parcial.
+- Destino: insumo-externo. Estado: bloqueado-parcial.
 - Experimento computacional rodado: não registrado como rodado.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Reabrir com fonte que vincule a não detecção à versão exata e documente cobertura local, continuidade e anotação do locus. Não repetir a matriz sem nova evidência.
@@ -310,7 +320,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 239. T-DNA telomérico, bactéria de raiz transforma fungo
 
-- Destino: proxima-etapa-experimental. Estado: aguardando-parceiro.
+- Destino: bancada. Estado: aguardando-parceiro.
 - Experimento computacional rodado: sim.
 - Canais abordados: 3. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Aguardar resposta dos laboratórios abordados. Ao responder: capacidade, liderança institucional, função/remuneração/autoria/dados do Vini antes de proposta.
@@ -320,7 +330,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 256. Cochonilha: variação natural de comprimentos no DNA mitocondrial
 
-- Destino: bloqueio-externo. Estado: bloqueado-parcial.
+- Destino: insumo-externo. Estado: bloqueado-parcial.
 - Experimento computacional rodado: não registrado como rodado.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Só reabrir com acesso versionado, coordenadas e dois flancos inequívocos de um sítio natural e um controle pareado, com correspondência validada à PZ166947.1. Depois testar cobertura por fêmea, sem gasto.
@@ -329,7 +339,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 271. Cnidários: medida de seletividade de canal
 
-- Destino: bloqueio-externo. Estado: bloqueado-parcial.
+- Destino: insumo-externo. Estado: bloqueado-parcial.
 - Experimento computacional rodado: não registrado como rodado.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Reabrir com registro funcional rastreável a um candidato cnidário do caso; examinar separadamente permeabilidade K/Na, ativação pelo ligante e efeito neural nativo.
@@ -338,7 +348,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 273. Expressão de candidatos em células ciliadas do ouvido interno
 
-- Destino: sustentado. Estado: bloqueado-parcial.
+- Destino: fechado-limite-desenho. Estado: bloqueado-parcial.
 - Experimento computacional rodado: sim.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Não repetir GSE202920. Para testar equivalência ao contraste adulto, obter rótulos de células e origem por animal em cóclea ou utrículo adulto; co-perda permanece pergunta separada.
@@ -348,7 +358,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 281. sarcalumenina (SRL), frameshift comum
 
-- Destino: proxima-etapa-experimental. Estado: aguardando-parceiro.
+- Destino: bancada. Estado: aguardando-parceiro.
 - Experimento computacional rodado: sim.
 - Canais abordados: 8. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Aguardar resposta dos laboratórios abordados. Ao responder: capacidade, liderança institucional, função/remuneração/autoria/dados do Vini antes de proposta.
@@ -358,7 +368,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 289. Peixes-lanterna: reprodução e evidência de LH
 
-- Destino: bloqueio-externo. Estado: bloqueado-parcial.
+- Destino: insumo-externo. Estado: bloqueado-parcial.
 - Experimento computacional rodado: não registrado como rodado.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Reabrir só com fonte primária que vincule a mesma espécie-alvo a transcrito hipofisário ou dosagem de LH, com estágio e controles de identidade/detecção declarados.
@@ -367,7 +377,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 290. MC38 quatro tumores
 
-- Destino: bloqueio-externo. Estado: bloqueado-parcial.
+- Destino: insumo-externo. Estado: bloqueado-parcial.
 - Experimento computacional rodado: sim.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Manter SRR30159739 apenas como candidato documental. Cobertura conjunta depende de autorização específica e de critérios de comparabilidade de montagem/REF; não abrir execução nem repetir a auditoria de origem imediata.
@@ -376,7 +386,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 292. FOXRED2 e 6-bromotriptofano circulante em estudos humanos
 
-- Destino: em-investigacao. Estado: ativo.
+- Destino: insumo-externo. Estado: ativo.
 - Experimento computacional rodado: não registrado como rodado.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Verificar a linha agregada 22:36504139:G:C no sumário CLSA (matriz, orientação, cobertura e modelo); não combinar efeitos sem estimando comum.
@@ -386,7 +396,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 296. Invertebrados: proveniência dos contrastes de sintenia
 
-- Destino: bloqueio-externo. Estado: bloqueado-parcial.
+- Destino: insumo-externo. Estado: bloqueado-parcial.
 - Experimento computacional rodado: não registrado como rodado.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Obter manifesto painel→montagem→anotação para a Fig. Estendida 3c e, em separado, um observável dos mesmos loci que discrimine retrocópia de rearranjo com perda de íntrons. Não repetir o cotejo.
@@ -395,7 +405,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 297. Limulus: recontagem observacional de junções em RNA direto
 
-- Destino: bloqueio-externo. Estado: bloqueado-parcial.
+- Destino: insumo-externo. Estado: bloqueado-parcial.
 - Experimento computacional rodado: não registrado como rodado.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Não repetir o run. Reabrir robustez do 83/206 só com manifesto por leitura e pelo painel de cinco doadores; manter mecanismo separado até haver DNA documentado do doador de RNA com cobertura local.
@@ -404,7 +414,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 305. Messor, retrocópia de mRNA materno
 
-- Destino: em-investigacao. Estado: ativo.
+- Destino: insumo-externo. Estado: ativo.
 - Experimento computacional rodado: não registrado como rodado.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Obter sequência reconstruída da retrocópia e recontar junções nos runs; bancada depende arquivo e colônia.
@@ -413,7 +423,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 310. Pyrosoma: associação, fonte da luz e transmissão
 
-- Destino: bloqueio-externo. Estado: bloqueado-parcial.
+- Destino: insumo-externo. Estado: bloqueado-parcial.
 - Experimento computacional rodado: não registrado como rodado.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Reabrir transmissão só com identidade da candidata ligada a genitor e prole com exposição ambiental documentada; reabrir atribuição de luz só com medida da origem da emissão natural. Não repetir a matriz.
@@ -422,7 +432,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 322. MITD1 excisão de mRNA humano
 
-- Destino: nulo-informativo. Estado: ativo.
+- Destino: fechado-teste-proprio. Estado: ativo.
 - Experimento computacional rodado: sim.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: ESCRT PRJNA526245 mesmo detector; heldout MITD1 RR motivo 1,01 nulo informativo.
@@ -432,7 +442,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 324. RNA de cassete de Tetraneura em raiz
 
-- Destino: proxima-etapa-experimental. Estado: aguardando-parceiro.
+- Destino: bancada. Estado: aguardando-parceiro.
 - Experimento computacional rodado: sim.
 - Canais abordados: 3. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Aguardar resposta dos laboratórios abordados. Ao responder: capacidade, liderança institucional, função/remuneração/autoria/dados do Vini antes de proposta.
