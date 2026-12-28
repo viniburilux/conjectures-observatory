@@ -51,6 +51,10 @@ footer{{padding:20px 0 44px;color:var(--muted);font-size:13px;border-top:1px sol
 </body></html>'''
     (root / 'casos' / f'{cid}.html').write_text(page, encoding='utf-8')
 
+OVERRIDE = {
+    '139': 'Falta insumo externo: o projeto é público, mas não registra o sítio de coleta de cada amostra nem qual das duas plantas sustenta cada rizosfera.',
+}
+
 def main(root: pathlib.Path) -> int:
     casos_doc = json.loads((root / 'casos.json').read_text(encoding='utf-8'))
     rows = {r['id']: r for r in csv.DictReader((root / 'tabela-270.csv').open(encoding='utf-8'))}
@@ -68,7 +72,7 @@ def main(root: pathlib.Path) -> int:
             continue
         h1, found, limits = note_text(notes[0], int(cid))
         v = rows[cid]['veredito'].strip()
-        dossier(root, int(cid), h1, VERDICT[v][0], found, limits or 'Ver a nota pública.', REPO + notes[0].relative_to(root).as_posix())
+        dossier(root, int(cid), h1, OVERRIDE.get(cid) or VERDICT[v][0], found, limits or 'Ver a nota pública.', REPO + notes[0].relative_to(root).as_posix())
         created.append(int(cid))
         created_rows.append({'id': int(cid), 'titulo_pt': h1, 'titulo_en': '',
                              'destino': rows[cid]['destino_observatorio'], 'veredito': v,
