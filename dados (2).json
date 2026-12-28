@@ -1,0 +1,199 @@
+{
+ "atualizado": "2026-12-28",
+ "numeros": {
+  "aceites_2026": 7,
+  "canais_abordados": 30,
+  "casos_vivos": 46,
+  "conjecturas": 270,
+  "premio_por_projeto_usd": 120000,
+  "testes_decisivos_publicos": 6,
+  "decisoes_publicas": 13,
+  "casos_executados": 23,
+  "dossies_abordagem_pronta": 8,
+  "decisoes_registradas": 33,
+  "podas_cientificas": 5,
+  "dossies_prontos": 12,
+  "respostas_substantivas": 0,
+  "propostas_conjuntas": 0,
+  "catalogo_total": 270,
+  "cobertura_ids": 270,
+  "sem_veredito_cientifico": 244,
+  "vereditos_documentais": 21,
+  "rota_ou_trabalho_anterior": 3,
+  "casos_com_algum_trabalho": 67,
+  "casos_publicos_fotografia": 46,
+  "experimentos_entre_casos_publicos": 23,
+  "experimentos_tabela_270": 43
+ },
+ "casos": [
+  {
+   "id": 281,
+   "link": "https://github.com/viniburilux/conjectures-observatory/blob/main/casos/281-sarcalumenin-decisive-test.md",
+   "resumo_en": "A common variant may shorten a human muscle protein. Nobody measured the protein directly. The test does, in genotyped muscle.",
+   "resumo_pt": "Uma variante comum pode encurtar uma proteína do músculo humano. Ninguém mediu a proteína direto. O teste mede, em músculo com genótipo conhecido.",
+   "status_en": "approaching laboratories",
+   "status_pt": "abordando laboratórios",
+   "titulo_en": "The protein nobody measured",
+   "titulo_pt": "A proteína que ninguém mediu"
+  },
+  {
+   "id": 144,
+   "link": "https://github.com/viniburilux/conjectures-observatory/blob/main/casos/144-hsp70-trans-splicing-decisive-test.md",
+   "resumo_en": "The RNA exists. The question is whether it does anything. A silent edit destroys the splice point and the effect must vanish with it.",
+   "resumo_pt": "O RNA existe. A pergunta é se ele faz alguma coisa. Uma edição silenciosa destrói o ponto de cola e o efeito tem que sumir junto.",
+   "status_en": "approaching laboratories",
+   "status_pt": "abordando laboratórios",
+   "titulo_en": "RNA spliced onto distant genes",
+   "titulo_pt": "RNA que cola em outro gene"
+  },
+  {
+   "id": 233,
+   "link": "https://github.com/viniburilux/conjectures-observatory/blob/main/casos/233-neuronal-field-mri-phase-sleep.md",
+   "resumo_en": "In deep sleep, neuronal current may show up in MRI phase. Flow and motion mimic the signal. The test separates them.",
+   "resumo_pt": "No sono profundo, a corrente dos neurônios pode aparecer na fase do MRI. Fluxo e movimento imitam o sinal. O teste separa os dois.",
+   "status_en": "approaching laboratories",
+   "status_pt": "abordando laboratórios",
+   "titulo_en": "Does the brain shift the scanner phase?",
+   "titulo_pt": "O cérebro mexe na fase do exame?"
+  },
+  {
+   "id": 239,
+   "link": "https://github.com/viniburilux/conjectures-observatory/blob/main/casos/239-telomere-tipped-tdna-fungi-decisive-test.md",
+   "resumo_en": "Bacterial DNA with telomere tips showing up inside root fungi. Real transfer or lab artifact? The test decides.",
+   "resumo_pt": "DNA de bactéria com ponta de telômero aparecendo dentro de fungo de raiz. Transferência real ou artefato de laboratório? O teste decide.",
+   "status_en": "approaching laboratories",
+   "status_pt": "abordando laboratórios",
+   "titulo_en": "Bacteria transforming root fungi",
+   "titulo_pt": "Bactéria transforma fungo na raiz"
+  },
+  {
+   "id": 324,
+   "link": "https://github.com/viniburilux/conjectures-observatory/blob/main/casos/324-tetraneura-cassette-rna-decisive-test.md",
+   "resumo_en": "The insect signal in the plant root is strong. What is missing is proof it enters the cell. That is the link the test closes.",
+   "resumo_pt": "O sinal do inseto na raiz da planta é forte. Falta provar que ele entra na célula. É esse elo que o teste fecha.",
+   "status_en": "approaching laboratories",
+   "status_pt": "abordando laboratórios",
+   "titulo_en": "Aphid RNA inside the root",
+   "titulo_pt": "RNA do pulgão dentro da raiz"
+  },
+  {
+   "id": 25,
+   "link": "https://github.com/viniburilux/conjectures-observatory/blob/main/casos/25-linc03112-decisive-test.md",
+   "resumo_en": "An RNA called useless may produce a conserved peptide in the brain. Before any bench, we swept all public proteomics.",
+   "resumo_pt": "Um RNA dito inútil pode produzir um peptídeo conservado no cérebro. Antes de bancada, varremos a proteômica pública inteira.",
+   "status_en": "approaching laboratories",
+   "status_pt": "abordando laboratórios",
+   "titulo_en": "A hidden peptide in the brain",
+   "titulo_pt": "Peptídeo escondido no cérebro"
+  },
+  {
+   "id": 188,
+   "link": "https://github.com/viniburilux/conjectures-observatory/blob/main/reanalises/188-discriminacao.md",
+   "resumo_en": "The pretty count proved no code at all. Our own reanalysis showed that. That is how the machine treats illusion, including ours.",
+   "resumo_pt": "A contagem bonita não provava código nenhum. Nossa própria reanálise mostrou isso. É assim que a máquina trata ilusão, inclusive a nossa.",
+   "status_en": "illusion killed in public",
+   "status_pt": "ilusão derrubada em público",
+   "titulo_en": "Secret code or duplication?",
+   "titulo_pt": "Código secreto ou duplicação?"
+  }
+ ],
+ "movimentos": [
+  {
+   "data": "2026-12-25",
+   "pt": "Caso 229: dois trechos rotulados como genes de rã são compatíveis com DNA humano. Caso 273 ganhou evidência em coorte idosa nova. Caso 296 produziu um nulo informativo. Três jeitos diferentes de reduzir incerteza.",
+   "en": "Case 229: two stretches labelled as frog genes are consistent with human DNA. Case 273 gained evidence in a new aged cohort. Case 296 produced an informative null. Three different ways to reduce uncertainty.",
+   "link": "https://github.com/viniburilux/conjectures-observatory/blob/main/reanalises/229-contigs-humanos.md"
+  },
+  {
+   "data": "2026-12-25",
+   "pt": "Publicamos a lista completa das 270 hipóteses, uma por uma. Dá para conferir o que já foi investigado e o que ainda não tem resposta: 203 seguem sem veredito.",
+   "en": "We published the full list of all 270 hypotheses, one by one. Anyone can check what has been investigated and what still has no answer: 203 have no verdict yet.",
+   "link": "https://github.com/viniburilux/conjectures-observatory/blob/main/tabela-270.md"
+  },
+  {
+   "data": "2026-12-24",
+   "pt": "Caso 153: uma alga evita uma combinação de letras do DNA muito mais do que o acaso explica, e onde ela evita, quase não aparece RNA. Falta repetir em outra cultura para acreditar de vez.",
+   "en": "Case 153: an alga avoids one DNA letter pair far more than chance explains, and where it avoids it, almost no RNA shows up. It needs a second culture before anyone should fully believe it."
+  },
+  {
+   "data": "2026-12-24",
+   "pt": "Caso 143: numa base mundial de genomas, a marcação de um gene aparece muito menos num grupo inteiro de registros. É discrepância de anotação; campo vazio não prova ausência.",
+   "en": "Case 143: in a world genome database, a gene label shows up far less often across one whole group of records. That is an annotation discrepancy; an empty field is not proof of absence."
+  },
+  {
+   "data": "2026-12-24",
+   "pt": "Casos 22 e 273: no tubarão, contar dobras do nariz não diz quem fareja mais. No ouvido interno, 4 de 5 candidatos aparecem mais nas células que captam som. Um caiu, outro ficou de pé.",
+   "en": "Cases 22 and 273: in sharks, counting nose folds does not say who smells more. In the inner ear, 4 of 5 candidates show up more in sound-sensing cells. One fell, one stood."
+  },
+  {
+   "data": "2026-12-24",
+   "pt": "A operação ganhou um placar honesto: 46 casos vivos, 22 já testados no computador, 30 laboratórios abordados e nenhuma resposta de verdade ainda. Sem inflar número.",
+   "en": "The operation got an honest scoreboard: 46 live cases, 22 already tested on the computer, 30 laboratories approached and no real reply yet. No inflated numbers."
+  },
+  {
+   "data": "2026-12-24",
+   "pt": "Passamos pelas 270 hipóteses uma primeira vez. Oito casos novos fecharam o caminho inteiro até a proposta pronta para laboratório. Cortar por fora do nosso alcance não conta como derrubar hipótese.",
+   "en": "We went through all 270 hypotheses a first time. Eight new cases closed the full path to a ready laboratory proposal. Cutting for being out of our reach does not count as killing a hypothesis."
+  },
+  {
+   "data": "2026-12-23",
+   "pt": "Caso 152: o método foi publicado, mas a lista exata dos 2.785 pontos do mapa não aparece em lugar nenhum. Sem essa lista, ninguém consegue refazer o mapa.",
+   "en": "Case 152: the method was published, but the exact list of the map 2,785 points appears nowhere. Without that list, nobody can rebuild the map.",
+   "link": "https://github.com/viniburilux/conjectures-observatory/blob/main/reanalises/152-hotspot-map-manifest.md"
+  },
+  {
+   "data": "2026-12-23",
+   "pt": "Caso 292: sangue e urina estão medindo coisas diferentes com o mesmo nome. Comparar os dois seria comparar banana com laranja, então o caso espera a prova de que é a mesma coisa.",
+   "en": "Case 292: blood and urine are measuring different things under the same name. Comparing them would be apples to oranges, so the case waits for proof it is the same thing.",
+   "link": "https://github.com/viniburilux/conjectures-observatory/blob/main/reanalises/292-foxred2-gckd-matrix-coverage.md"
+  },
+  {
+   "data": "2026-12-23",
+   "pt": "Caso 75: a amostra mistura dois clones e uma referência de outro país. Com a origem bagunçada assim, nenhuma conclusão sai daí.",
+   "en": "Case 75: the sample mixes two clones and a reference from another country. With provenance that messy, no conclusion can come out.",
+   "link": "https://github.com/viniburilux/conjectures-observatory/blob/main/reanalises/75-trichoplax-sample-provenance.md"
+  },
+  {
+   "data": "2026-12-23",
+   "pt": "Caso 35: esponjas e corais têm as peças para fabricar um aminoácido, mas ter a peça não prova que a fábrica funciona. Falta o teste de verdade.",
+   "en": "Case 35: sponges and corals have the parts to make an amino acid, but having the part does not prove the factory runs. The real test is missing.",
+   "link": "https://github.com/viniburilux/conjectures-observatory/blob/main/reanalises/35-histidine-evidence.md"
+  },
+  {
+   "data": "2026-12-23",
+   "pt": "Mandamos 21 emails para laboratórios em cinco casos. Somando os anteriores, são 30 portas batidas. Agora é esperar resposta.",
+   "en": "We sent 21 emails to laboratories across five cases. With the earlier ones, that is 30 doors knocked. Now we wait for replies."
+  },
+  {
+   "data": "2026-12-23",
+   "pt": "A página narrativa entrou no ar. A operação agora se mostra sozinha, alimentada pelo repositório aberto.",
+   "en": "The narrative page went live. The operation now shows itself, fed by the open repository."
+  },
+  {
+   "data": "2026-12-23",
+   "pt": "Caso 233: reconstruímos o alinhamento entre cérebro e exame de imagem em 234 registros de sono com EEG e ressonância, de 16 participantes. O teste ficou mais duro e mais honesto.",
+   "en": "Case 233: we rebuilt the alignment between brain and imaging exam across 234 sleep runs with EEG and MRI, from 16 participants. The test got harder and more honest."
+  },
+  {
+   "data": "2026-12-22",
+   "pt": "Caso 281: plano de teste publicado depois de uma auditoria que achou uma falha real, com 8 laboratórios abordados no Brasil e fora.",
+   "en": "Case 281: test plan published after an audit found a real flaw, with 8 laboratories approached in Brazil and abroad."
+  },
+  {
+   "data": "2026-12-22",
+   "pt": "Caso 188: nossa própria conta derrubou a estatística bonita. Não era código secreto provado, era contagem que não separava código de cópia.",
+   "en": "Case 188: our own math killed the pretty statistic. It was not a proven secret code, it was a count that could not separate code from copying."
+  },
+  {
+   "data": "2026-12-22",
+   "pt": "Piloto de 12 hipóteses rodado em uma noite, com testes em dado público e IAs diferentes discordando em público.",
+   "en": "Pilot of 12 hypotheses run in one night, with public-data tests and different AIs disagreeing in public."
+  },
+  {
+   "data": "2026-12-22",
+   "pt": "CANSEI publicado. Sete aceites internacionais, nenhum diploma, e a decisão de construir em público a partir de agora.",
+   "en": "I'M DONE published. Seven international acceptances, no degree, and the decision to build in public from now on."
+  }
+ ],
+ "fotografia_publica": "2026-12-28"
+}
