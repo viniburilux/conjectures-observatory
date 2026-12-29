@@ -88,7 +88,7 @@ def main(root: pathlib.Path) -> int:
                       'veredito': rows[cid]['veredito'], 'evidencia': 'tabela-270.csv',
                       'url': f'https://conjectures.claude.com/genome-gazing/{cid}'})
     hub(casos + created_rows + extra, rows, root / 'resultados', stamp, n_pages=len(casos) + len(created))
-    urls = ['', 'institucional/', 'resultados/'] + [f"casos/{c['id']}.html" for c in casos] + [f'casos/{c}.html' for c in created]
+    urls = ['', 'institucional/', 'resultados/', 'resultados/recibo-historico.html'] + [f"casos/{c['id']}.html" for c in casos] + [f'casos/{c}.html' for c in created]
     (root / 'sitemap.xml').write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + '\n'.join(f'<url><loc>{BASE}{u}</loc><lastmod>{stamp}</lastmod></url>' for u in urls)
