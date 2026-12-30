@@ -106,7 +106,7 @@ def enrich(page: pathlib.Path, caso: dict, row: dict) -> bool:
           'isPartOf': {'@type': 'WebSite', 'name': 'Observatório das Conjecturas', 'url': BASE},
           'author': {'@type': 'Person', 'name': 'Vinicius Buri Lux',
                      'url': 'https://viniburilux.github.io/viniburi/'},
-          'dateModified': caso.get('_atualizado', '2026-12-29')}
+          'dateModified': caso.get('_atualizado', '2026-12-30')}
     if ev_url:
         ld['citation'] = ev_url
     head_block = (f'\n{MARK}\n<link rel="canonical" href="{esc(page_url)}">\n'

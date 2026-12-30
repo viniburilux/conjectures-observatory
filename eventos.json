@@ -2,6 +2,44 @@
  "schema": 1,
  "events": [
   {
+   "event": "notas-54-161-250",
+   "kind": "evidencia",
+   "form": "ficha",
+   "case": 250,
+   "day": "2026-12-30",
+   "proof": "reanalises/250-collozoum-dna-rna-2026-12-30.md",
+   "article": "casos/250.html",
+   "pt": {
+    "title": "Três casos saíram de \"sem nota\" para nota pública",
+    "what": "As notas dos casos 54, 161 e 250 saíram com acesso citado: a série de célula única do verme naidídeo não registra qual cultura a originou; o depósito do X11 não liga os BioSamples por registro independente de coleta; e de Collozoum existe RNA, mas não DNA do mesmo indivíduo.",
+    "limit": "Nenhuma das três mede o que a conjectura pede. Todas dizem o dado que falta e quem pode destravá-lo."
+   },
+   "en": {
+    "title": "Three cases moved from \"no note\" to a public note",
+    "what": "The notes for cases 54, 161 and 250 shipped with cited accessions: the naidid worm single-cell series does not record which culture it came from; the X11 deposit does not link its BioSamples through an independent collection record; and Collozoum has RNA but no DNA from the same individual.",
+    "limit": "None of the three measures what the conjecture asks. Each names the missing datum and who can unlock it."
+   }
+  },
+  {
+   "event": "vitrine-dois",
+   "kind": "resultado",
+   "form": "marco",
+   "case": null,
+   "day": "2026-12-30",
+   "proof": "depositos.md",
+   "article": "index.html#registros",
+   "pt": {
+    "title": "A vitrine dos 28 registros com DOI entrou no ar",
+    "what": "Vinte e oito registros citáveis no Zenodo, do panorama da cobertura aos preprints, notas de caso e desenhos de teste. Todos com licença CC BY 4.0, arquivo próprio e um DOI que resolve.",
+    "limit": "Registro citável não é peer review: cada um declara o que mediu e onde termina o que os dados sustentam."
+   },
+   "en": {
+    "title": "The shelf of 28 DOI records is live",
+    "what": "Twenty-eight citable records on Zenodo, from the coverage overview to preprints, case notes and test designs. All under CC BY 4.0, each with its own file and a DOI that resolves.",
+    "limit": "A citable record is not peer review: each states what it measured and where what the data support ends."
+   }
+  },
+  {
    "event": "estrutura-217",
    "kind": "resultado",
    "form": "ficha",

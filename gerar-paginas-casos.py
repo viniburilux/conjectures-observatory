@@ -93,7 +93,7 @@ h1{{font-size:clamp(30px,6vw,48px);line-height:1.12;margin:14px 0}}
 <div class="sw"><button id="bpt" class="on" onclick="setL('pt')">PT</button><button id="ben" onclick="setL('en')">EN</button></div></div></nav>
 <header><div class="wrap"><div class="num">{c['id']}</div>
 <h1><span lang="pt">{e(c['titulo_pt'])}</span><span lang="en">{e(c['titulo_en'])}</span></h1>
-<p class="mut"><span lang="pt">Vini Buri · fotografia pública de 29 de dezembro de 2026</span><span lang="en">Vini Buri · public snapshot dated 29 December 2026</span></p>
+<p class="mut"><span lang="pt">Vini Buri · fotografia pública de 30 de dezembro de 2026</span><span lang="en">Vini Buri · public snapshot dated 30 December 2026</span></p>
 <p class="lead"><span lang="pt">{e(resumo)}</span><span lang="en">{e(c['gancho_en'] or c['resumo_en'] or resumo)}</span></p>
 <div class="chips"><span class="chip"><b><span lang="pt">{e(dpt)}</span><span lang="en">{e(den)}</span></b></span>
 <span class="chip"><span lang="pt">{'já testamos no computador' if c['computacao']=='sim' else 'ainda sem teste no computador'}</span><span lang="en">{'already tested on the computer' if c['computacao']=='sim' else 'no computer test yet'}</span></span>
