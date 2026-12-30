@@ -263,12 +263,12 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 
 ## 217. proteínas de planta PF14476 parentes de SLATT
 
-- Destino: computacional-fila. Estado: ativo.
+- Destino: nulo-informativo. Estado: concluido.
 - Experimento computacional rodado: sim.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
-- Próximo passo: HHpred/Foldseek real instalação/web, metagenômico unidade única, rival duas hélices. Perfil unidade parcial 3/4 direção B.
-- Capacidade necessária: parceiro por capacidade a mapear no dossiê. Saída: dossie-em-formacao.
-- Evidência pública: [reanalises/rodada-2026-12-24-relatorios.md#217-planta-slatt](reanalises/rodada-2026-12-24-relatorios.md)
+- Próximo passo: Rodar perfil-perfil (HHpred) ou TM-align contra A0A5N8WZL5 e as 7 unidades de planta que o acertam.
+- Capacidade necessária: parceiro que compara formato de proteínas. Saída: teste-externo.
+- Evidência pública: [reanalises/217-estrutura-2026-12-29.md](reanalises/217-estrutura-2026-12-29.md)
 - Catálogo: https://conjectures.claude.com/genome-gazing/217
 
 ## 219. nitroplasto, importação de RlmH

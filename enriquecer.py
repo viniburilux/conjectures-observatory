@@ -63,8 +63,8 @@ STATE = {
     'fechado-limite-desenho': ('Fechado por limite de desenho: o desenho não separa as leituras possíveis.',
                                'Closed by design limit: the design does not separate the possible readings.',
                                'fechado por limite de desenho', 'closed by design limit'),
-    'nulo-informativo': ('Nulo informativo: o teste computacional rodou e não sustentou a rota avaliada. Não é refutação.',
-                          'Informative null: the computational test ran and did not support the route evaluated. Not a refutation.',
+    'nulo-informativo': ('Nulo informativo: o teste computacional não sustentou a rota avaliada.',
+                          'Informative null: the computational test did not support the route evaluated.',
                           'nulo informativo', 'informative null'),
     'fechado-teste-proprio': ('Fechado pelo nosso teste: o teste computacional decidiu o recorte.',
                               'Closed by our own test: the computational test decided the slice.',
@@ -106,7 +106,7 @@ def enrich(page: pathlib.Path, caso: dict, row: dict) -> bool:
           'isPartOf': {'@type': 'WebSite', 'name': 'Observatório das Conjecturas', 'url': BASE},
           'author': {'@type': 'Person', 'name': 'Vinicius Buri Lux',
                      'url': 'https://viniburilux.github.io/viniburi/'},
-          'dateModified': caso.get('_atualizado', '2026-12-28')}
+          'dateModified': caso.get('_atualizado', '2026-12-29')}
     if ev_url:
         ld['citation'] = ev_url
     head_block = (f'\n{MARK}\n<link rel="canonical" href="{esc(page_url)}">\n'
@@ -150,6 +150,11 @@ def human(stamp: str) -> str:
         return f'{d} de {MONTHS[m-1]} de {y}'
     except Exception:
         return str(stamp)
+
+def human_en(stamp: str) -> str:
+    import datetime
+    d = datetime.date.fromisoformat(stamp[:10])
+    return f'{d.day} {d.strftime("%B")} {d.year}'
 
 def hub(casos, rows, out: pathlib.Path, stamp: str, n_pages: int = 0):
     items = []
@@ -203,7 +208,7 @@ footer{{padding:24px 0 48px;color:var(--muted);font-size:13px}}
 <p class="lead"><span lang="pt">Cada conjectura do catálogo que já recebeu trabalho público aparece aqui com o estado mais completo: o número, a pergunta, o veredito quando existe e a fonte para conferir. Sem veredito não é nulo, e nulo não é refutação.</span>
 <span lang="en">Every catalogue conjecture with public work appears here with its most complete state: the number, the question, the verdict when there is one, and the source to check. No verdict is not a null, and a null is not a refutation.</span></p>
 <p class="lead" style="font-size:14px;color:var(--muted)"><span lang="pt">Fotografia de {human(stamp)}: {len(items)} conjecturas com estado registrado, sendo {n_pages} com página de caso e {len(items) - n_pages} só com veredito na tabela. O catálogo inteiro está na <a href="../tabela-270.md">tabela dos 270</a>.</span>
-<span lang="en">Snapshot of {human(stamp)}: {len(items)} conjectures with a recorded state, {n_pages} with a case page and {len(items) - n_pages} with a verdict in the table only. The full catalogue is in the <a href="../tabela-270.md">table of all 270</a>.</span></p>
+<span lang="en">Snapshot of {human_en(stamp)}: {len(items)} conjectures with a recorded state, {n_pages} with a case page and {len(items) - n_pages} with a verdict in the table only. The full catalogue is in the <a href="../tabela-270.md">table of all 270</a>.</span></p>
 <p class="lead" style="font-size:14px;color:var(--muted)"><span lang="pt">Escopo honesto: os {len(items) - n_pages} casos que aparecem aqui só com veredito na tabela não têm nota pública nesta fotografia. Motivos: 46, 275, 293 e 308 têm veredito documental cuja base não é pública; 2, 8, 30, 121, 125, 136, 156 e 286 são falta de insumo externo, com a afirmação negativa ainda em revisão; 1, 54, 161 e 250 esperam a segunda passada da checagem documental; 224 está fechada; 164 não tem leitura. Regra: sem base pública linkável, a nota não sai (<a href="recibo-historico.html">o que é um recibo histórico</a>).</span>
 <span lang="en">Honest scope: the {len(items) - n_pages} cases that appear here with a table verdict only have no public note in this snapshot. Reasons: 46, 275, 293 and 308 carry a documentary verdict whose basis is not public; 2, 8, 30, 121, 125, 136, 156 and 286 are missing an external input, with the negative claim still under review; 1, 54, 161 and 250 wait on the second pass of the documentary check; 224 is closed; 164 has no reading. Rule: without a linkable public basis, the note does not ship.</span></p>
 </div></header>

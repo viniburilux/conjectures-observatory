@@ -21,37 +21,6 @@ VERDICT = {
                          'nulo informativo', 'informative null'),
 }
 STATE = {
-    'insumo-externo': ('Sem veredito científico ainda. Falta uma peça externa: documento, depósito ou espécime rastreável.',
-                       'No scientific verdict yet. A missing external piece: document, deposit or traceable specimen.',
-                       'falta insumo externo', 'missing external input'),
-    'fechado-evidencia-externa': ('Fechado por evidência externa: um trabalho publicado testou este recorte. O registro aponta quem testou e onde.',
-                                  'Closed by external evidence: a published study tested this slice. The record points to who tested it and where.',
-                                  'fechado por evidência externa', 'closed by external evidence'),
-    'fechado-elegibilidade': ('Fechado na avaliação de elegibilidade: o número que a conjectura pede não existe em dado público hoje.',
-                              'Closed at eligibility review: the number the conjecture asks for does not exist in public data today.',
-                              'fechado: insumo inexistente', 'closed: missing input'),
-    'fechado-recorte': ('Fechado neste recorte: a fonte já mediu ou uma interpretação concorrente foi publicada.',
-                        'Closed in this slice: the source already measured it or a competing interpretation was published.',
-                        'fechado neste recorte', 'closed in this slice'),
-    'fechado-reabre-documento': ('Fechado: reabre com o manifesto de expedição que liga frasco, filtro e alíquotas.',
-                                 'Closed: reopens with the expedition manifest linking jar, filter and aliquots.',
-                                 'fechado, reabre com documento', 'closed, reopens with a document'),
-    'fechado-limite-desenho': ('Fechado por limite de desenho: sem substituto público para a amostra que faltou.',
-                               'Closed on design limits: no public substitute for the missing sample.',
-                               'fechado por limite de desenho', 'closed on design limits'),
-    'fechado-teste-proprio': ('Fechado pelo nosso teste: o held-out não sustentou a exigência geral. O T24 segue não reproduzido, não refutado.',
-                              'Closed by our own test: the held-out did not support the general requirement. T24 remains unreproduced, not refuted.',
-                              'fechado pelo nosso teste', 'closed by our own test'),
-    'computacional-fila': ('Computacional permitida: a análise roda em dado público, com critério declarado antes.',
-                           'Computation allowed: the analysis runs on public data, with criteria fixed in advance.',
-                           'computacional na fila', 'computation queued'),
-    'computacional-bloqueada': ('Computacional travada: falta o insumo que a análise exige; não é nulo nem refutação.',
-                                'Computation blocked: the input the analysis needs is missing; not a null and not a refutation.',
-                                'computacional travada por insumo', 'computation blocked on input'),
-    'documental': ('Trabalho documental: lê o registro público, não testa a conjectura.',
-                   'Documentary work: reads the public record, does not test the conjecture.',
-                   'documental', 'documentary'),
-
     'proxima-etapa-experimental': ('Sem veredito científico ainda. Desenho de teste publicado, à espera de parceiro de bancada.',
                                    'No scientific verdict yet. Test design published, waiting for a bench partner.',
                                    'pronto para bancada', 'ready for the bench'),
@@ -64,6 +33,9 @@ STATE = {
     'sustentado': ('Sinal de pé no recorte testado; ainda sem veredito final.',
                    'Signal standing in the tested slice; no final verdict yet.',
                    'sinal de pé', 'signal standing'),
+    'fechado-evidencia-externa': ('Fechado por evidência externa: um trabalho publicado decidiu este recorte. Nosso registro aponta a fonte.',
+                                  'Closed by external evidence: a published study decided this slice. Our record points to the source.',
+                                  'fechado por evidência externa', 'closed by external evidence'),
     'avaliacao-elegibilidade': ('Avaliação de elegibilidade: o caso foi lido contra as regras do programa, sem teste novo.',
                                 'Eligibility assessment: the case was read against the programme rules, with no new test.',
                                 'avaliação de elegibilidade', 'eligibility assessment'),
@@ -76,6 +48,33 @@ STATE = {
     'veredito-documental': ('Veredito documental: o registro público foi corrigido. Não é teste de bancada.',
                             'Documentary verdict: the public record was corrected. Not a bench test.',
                             'veredito documental', 'documentary verdict'),
+    'insumo-externo': ('Falta um insumo externo: o caso espera um dado, registro ou material que não está em nossas mãos.',
+                       'Missing an external input: the case waits on a datum, record or material we do not hold.',
+                       'falta insumo externo', 'missing external input'),
+    'fechado-elegibilidade': ('Fechado: insumo inexistente. Lido contra as regras do programa, o caso não tem material para testar.',
+                              'Closed: input does not exist. Read against the programme rules, the case has no material to test.',
+                              'fechado: insumo inexistente', 'closed: input does not exist'),
+    'fechado-recorte': ('Fechado neste recorte: a interpretação concorrente segue de pé, mas não muda o que já se sabe.',
+                        'Closed in this slice: the competing reading stands, but it does not change what is known.',
+                        'fechado neste recorte', 'closed in this slice'),
+    'fechado-reabre-documento': ('Fechado, reabre com documento: falta uma fonte primária para decidir.',
+                                 'Closed, reopens with a document: a primary source is missing to decide.',
+                                 'fechado, reabre com documento', 'closed, reopens with a document'),
+    'fechado-limite-desenho': ('Fechado por limite de desenho: o desenho não separa as leituras possíveis.',
+                               'Closed by design limit: the design does not separate the possible readings.',
+                               'fechado por limite de desenho', 'closed by design limit'),
+    'nulo-informativo': ('Nulo informativo: o teste computacional não sustentou a rota avaliada.',
+                          'Informative null: the computational test did not support the route evaluated.',
+                          'nulo informativo', 'informative null'),
+    'fechado-teste-proprio': ('Fechado pelo nosso teste: o teste computacional decidiu o recorte.',
+                              'Closed by our own test: the computational test decided the slice.',
+                              'fechado pelo nosso teste', 'closed by our own test'),
+    'computacional-fila': ('Computacional na fila: o teste está desenhado e espera execução.',
+                           'Computation queued: the test is designed and waits to run.',
+                           'computacional na fila', 'computation queued'),
+    'computacional-bloqueada': ('Computacional travada por insumo: o teste não roda sem o dado que falta.',
+                                'Computation blocked by an input: the test cannot run without the missing datum.',
+                                'computacional travada por insumo', 'computation blocked by input'),
 }
 DEFAULT = ('Sem veredito científico ainda.', 'No scientific verdict yet.', 'em aberto', 'open')
 
@@ -107,7 +106,7 @@ def enrich(page: pathlib.Path, caso: dict, row: dict) -> bool:
           'isPartOf': {'@type': 'WebSite', 'name': 'Observatório das Conjecturas', 'url': BASE},
           'author': {'@type': 'Person', 'name': 'Vinicius Buri Lux',
                      'url': 'https://viniburilux.github.io/viniburi/'},
-          'dateModified': caso.get('_atualizado', '2026-12-28')}
+          'dateModified': caso.get('_atualizado', '2026-12-29')}
     if ev_url:
         ld['citation'] = ev_url
     head_block = (f'\n{MARK}\n<link rel="canonical" href="{esc(page_url)}">\n'
@@ -152,30 +151,37 @@ def human(stamp: str) -> str:
     except Exception:
         return str(stamp)
 
+def human_en(stamp: str) -> str:
+    import datetime
+    d = datetime.date.fromisoformat(stamp[:10])
+    return f'{d.day} {d.strftime("%B")} {d.year}'
+
 def hub(casos, rows, out: pathlib.Path, stamp: str, n_pages: int = 0):
     items = []
     for c in casos:
         cid = c['id']; row = rows.get(str(cid), {})
         v = (row.get('veredito') or '').strip()
-        vpt, ven, spt, sen = VERDICT.get(v) or STATE.get(c['destino'], DEFAULT)
+        vpt, ven, spt, sen = STATE.get(c['destino']) or VERDICT.get(v) or DEFAULT
         ev = (c.get('evidencia') or '').strip()
         ev_url = ev if ev.startswith('http') else (REPO + ev if ev else '')
         url = c.get('url') or f'../casos/{cid}.html'
-        items.append((cid, c.get('titulo_pt') or c.get('titulo'), c.get('titulo_en') or '', spt, sen, ev_url, url))
+        vs = (VERDICT.get(v) or ('', '', '', ''))[2] if (v and not STATE.get(c['destino'])) else ''
+        items.append((cid, c.get('titulo_pt') or c.get('titulo'), c.get('titulo_en') or '', spt, sen, ev_url, url, vs))
     def source_cell(ev):
         return f'<a href="{esc(ev)}">fonte</a>' if ev else '—'
     tr = '\n'.join(
         f'<tr><td><a href="{esc(url)}">#{cid}</a></td><td><a href="{esc(url)}">{esc(pt)}</a></td>'
-        f'<td><span class="b">{esc(spt)}</span><span class="e">{esc(sen)}</span></td>'
-        f'<td>{source_cell(ev)}</td></tr>'
-        for cid, pt, en, spt, sen, ev, url in items)
+        f'<td><span class="b">{esc(spt)}</span><span class="e">{esc(sen)}</span>'
+        + (f'<span class="e">veredito: {esc(vs)}</span>' if vs else '') +
+        f'</td><td>{source_cell(ev)}</td></tr>'
+        for cid, pt, en, spt, sen, ev, url, vs in items)
     ld = {'@context': 'https://schema.org', '@type': 'ItemList',
           'name': 'Vereditos por conjectura / Verdicts by conjecture',
           'numberOfItems': len(items),
           'itemListElement': [{'@type': 'ListItem', 'position': i + 1,
                                'url': (url if url.startswith('http') else BASE + url.replace('../','')),
                                'name': f'Claude Conjecture #{cid}: {pt}'}
-                              for i, (cid, pt, en, spt, sen, ev, url) in enumerate(items)]}
+                              for i, (cid, pt, en, spt, sen, ev, url, vs) in enumerate(items)]}
     page = f'''<!doctype html><html lang="pt-BR" data-l="pt"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Vereditos por conjectura · Observatório das Conjecturas</title>
@@ -202,7 +208,9 @@ footer{{padding:24px 0 48px;color:var(--muted);font-size:13px}}
 <p class="lead"><span lang="pt">Cada conjectura do catálogo que já recebeu trabalho público aparece aqui com o estado mais completo: o número, a pergunta, o veredito quando existe e a fonte para conferir. Sem veredito não é nulo, e nulo não é refutação.</span>
 <span lang="en">Every catalogue conjecture with public work appears here with its most complete state: the number, the question, the verdict when there is one, and the source to check. No verdict is not a null, and a null is not a refutation.</span></p>
 <p class="lead" style="font-size:14px;color:var(--muted)"><span lang="pt">Fotografia de {human(stamp)}: {len(items)} conjecturas com estado registrado, sendo {n_pages} com página de caso e {len(items) - n_pages} só com veredito na tabela. O catálogo inteiro está na <a href="../tabela-270.md">tabela dos 270</a>.</span>
-<span lang="en">Snapshot of {human(stamp)}: {len(items)} conjectures with a recorded state, {n_pages} with a case page and {len(items) - n_pages} with a verdict in the table only. The full catalogue is in the <a href="../tabela-270.md">table of all 270</a>.</span></p>
+<span lang="en">Snapshot of {human_en(stamp)}: {len(items)} conjectures with a recorded state, {n_pages} with a case page and {len(items) - n_pages} with a verdict in the table only. The full catalogue is in the <a href="../tabela-270.md">table of all 270</a>.</span></p>
+<p class="lead" style="font-size:14px;color:var(--muted)"><span lang="pt">Escopo honesto: os {len(items) - n_pages} casos que aparecem aqui só com veredito na tabela não têm nota pública nesta fotografia. Motivos: 46, 275, 293 e 308 têm veredito documental cuja base não é pública; 2, 8, 30, 121, 125, 136, 156 e 286 são falta de insumo externo, com a afirmação negativa ainda em revisão; 1, 54, 161 e 250 esperam a segunda passada da checagem documental; 224 está fechada; 164 não tem leitura. Regra: sem base pública linkável, a nota não sai (<a href="recibo-historico.html">o que é um recibo histórico</a>).</span>
+<span lang="en">Honest scope: the {len(items) - n_pages} cases that appear here with a table verdict only have no public note in this snapshot. Reasons: 46, 275, 293 and 308 carry a documentary verdict whose basis is not public; 2, 8, 30, 121, 125, 136, 156 and 286 are missing an external input, with the negative claim still under review; 1, 54, 161 and 250 wait on the second pass of the documentary check; 224 is closed; 164 has no reading. Rule: without a linkable public basis, the note does not ship.</span></p>
 </div></header>
 <main class="wrap">
 <table><thead><tr><th>#</th><th><span lang="pt">Conjectura</span><span lang="en">Conjecture</span></th><th><span lang="pt">Estado</span><span lang="en">State</span></th><th><span lang="pt">Fonte</span><span lang="en">Source</span></th></tr></thead>
