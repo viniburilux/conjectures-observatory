@@ -1,176 +1,195 @@
 {
-  "schema": 1,
-  "events": [
-    {
-      "event": "tabela-vocabulario",
-      "kind": "metodo",
-      "form": "marco",
-      "case": null,
-      "day": "2026-12-28",
-      "proof": "tabela-270.md",
-      "article": null,
-      "pt": {
-        "title": "A tabela separou estado de veredito",
-        "what": "Cada uma das 270 linhas agora carrega uma coluna de veredito própria, além do destino: 21 documentais, 5 nulos informativos e 244 sem veredito.",
-        "limit": "Vocabulário novo não é resultado novo. Separar estado de veredito corrige a leitura, não cria evidência."
-      },
-      "en": {
-        "title": "The table split state from verdict",
-        "what": "Each of the 270 rows now carries its own verdict column beside the destination: 21 documentary, 5 informative nulls and 244 with no verdict.",
-        "limit": "A new vocabulary is not a new result. Splitting state from verdict fixes the reading, it does not create evidence."
-      }
-    },
-    {
-      "event": "preprint-322",
-      "kind": "evidencia",
-      "form": "materia",
-      "case": 322,
-      "day": "2026-12-28",
-      "proof": "https://doi.org/10.5281/zenodo.25703492",
-      "article": "casos/322.html",
-      "pt": {
-        "title": "O preprint do MITD1 saiu com DOI",
-        "what": "Recontamos o experimento de descoberta com detector congelado e testamos a exigência geral num conjunto independente. Ela não sobreviveu.",
-        "limit": "O T24 segue não reproduzido, não refutado. O braço genético entre espécies não foi testado aqui."
-      },
-      "en": {
-        "title": "The MITD1 preprint is out with a DOI",
-        "what": "We re-counted the discovery experiment with a frozen detector and tested the general requirement on an independent dataset. It did not survive.",
-        "limit": "T24 remains unreproduced, not refuted. The cross-species genetic leg was not tested here."
-      }
-    },
-    {
-      "event": "correcao-14",
-      "kind": "descoberta",
-      "form": "ficha",
-      "case": 14,
-      "day": "2026-12-28",
-      "proof": "casos/14.html",
-      "article": "casos/14.html",
-      "pt": {
-        "title": "O gene que o mapa dizia perdido está no genoma",
-        "what": "Uma auditoria de mapas projetados em 824 genomas disse que o Jaculus perdeu BTN2A2. No locus, a montagem de referência carrega uma cópia codificadora inteira.",
-        "limit": "Correção sobre o genoma de referência. Não testa expressão, proteína nem os receptores gama-delta, que são a substância da conjectura."
-      },
-      "en": {
-        "title": "The gene the map called lost is in the genome",
-        "what": "An audit of maps projected across 824 mammal genomes said Jaculus lost BTN2A2. At the locus, the reference assembly carries a complete coding copy.",
-        "limit": "A correction about the reference genome. It does not test expression, protein or the gamma-delta receptors that are the substance of the conjecture."
-      }
-    },
-    {
-      "event": "sono-233",
-      "kind": "evidencia",
-      "form": "materia",
-      "case": 233,
-      "day": "2026-12-25",
-      "proof": "https://doi.org/10.5281/zenodo.25621465",
-      "article": "casos/233.html",
-      "pt": {
-        "title": "Quando mais gente não resolve",
-        "what": "No sono, dois fenômenos podem deixar a mesma marca no exame. O estudo mostrou por que recrutar mais pessoas não separa essas explicações.",
-        "limit": "O sinal dos neurônios ainda não foi confirmado."
-      },
-      "en": {
-        "title": "When a larger study won’t answer the question",
-        "what": "During sleep, two phenomena can leave the same trace in a scan. The study showed why recruiting more people cannot tell them apart.",
-        "limit": "The neuronal signal has not been confirmed."
-      }
-    },
-    {
-      "event": "rotulo-229",
-      "kind": "descoberta",
-      "form": "ficha",
-      "case": 229,
-      "day": "2026-12-25",
-      "proof": "reanalises/229-contigs-humanos.md",
-      "article": null,
-      "pt": {
-        "title": "Quando o arquivo conta outra história",
-        "what": "Dois trechos rotulados como genes de rã são compatíveis com DNA humano. O nome do arquivo não resolve de onde veio a evidência.",
-        "limit": "O resultado não diz em que etapa isso aconteceu nem se a rã perdeu os genes."
-      },
-      "en": {
-        "title": "When the file tells a different story",
-        "what": "Two stretches labelled as frog genes are consistent with human DNA. The file label does not settle the origin of the evidence.",
-        "limit": "This does not identify where that happened or show whether the frog lost the genes."
-      }
-    },
-    {
-      "event": "ouvido-273",
-      "kind": "avanco",
-      "form": "atualizacao",
-      "case": 273,
-      "day": "2026-12-25",
-      "proof": "reanalises/273-coorte-idosa.md",
-      "article": "casos/273.html",
-      "pt": {
-        "title": "Uma nova leitura sobre as células do ouvido",
-        "what": "Dados de uma coorte de camundongos idosos reforçaram uma pista sobre onde alguns genes aparecem no ouvido interno.",
-        "limit": "A comparação não mostra o que os genes fazem nem isola um efeito da idade."
-      },
-      "en": {
-        "title": "A new look at the cells of the inner ear",
-        "what": "Data from a cohort of older mice strengthened a clue about where some genes are expressed in the inner ear.",
-        "limit": "The comparison does not show what those genes do or isolate an effect of age."
-      }
-    },
-    {
-      "event": "catalogo-270",
-      "kind": "marco",
-      "form": "marco",
-      "case": null,
-      "day": "2026-12-25",
-      "proof": "tabela-270.md",
-      "article": null,
-      "pt": {
-        "title": "As 270 perguntas ficaram navegáveis",
-        "what": "Agora dá para abrir a lista inteira e ver o que já tem trabalho registrado e o que ainda está aberto.",
-        "limit": "Mapear não é testar."
-      },
-      "en": {
-        "title": "All 270 questions are now traceable",
-        "what": "The complete catalogue shows where work is documented and where questions remain open.",
-        "limit": "Mapping is not testing."
-      }
-    },
-    {
-      "event": "alinhamento-233",
-      "kind": "metodo",
-      "form": "atualizacao",
-      "case": 233,
-      "day": "2026-12-25",
-      "proof": "https://doi.org/10.5281/zenodo.25621465",
-      "article": null,
-      "pt": {
-        "title": "O relógio dos exames virou parte da investigação",
-        "what": "A auditoria reconstruiu o alinhamento de 234 corridas de sono de 16 participantes. Isso mostrou o que precisa ser medido antes de ampliar o estudo.",
-        "limit": "Alinhamento melhor não identifica sozinho de onde vem o sinal."
-      },
-      "en": {
-        "title": "Timing became part of the investigation",
-        "what": "The audit rebuilt the timing alignment for 234 sleep runs from 16 participants. It showed what needs to be measured before scaling the study.",
-        "limit": "Better timing alone cannot identify the source of the signal."
-      }
-    },
-    {
-      "event": "proteina-281",
-      "kind": "colaboracao",
-      "form": "chamada",
-      "case": 281,
-      "day": "2026-12-22",
-      "proof": "casos/281-sarcalumenin-decisive-test.md",
-      "article": "casos/281.html",
-      "pt": {
-        "title": "A proteína do músculo que falta medir",
-        "what": "A análise de DNA e RNA indica o que procurar. O próximo passo pede uma equipe com amostras de músculo humano genotipadas e capacidade de medir a proteína.",
-        "limit": "Desenho de teste pronto não significa que o efeito foi medido."
-      },
-      "en": {
-        "title": "The muscle protein that still needs measuring",
-        "what": "DNA and RNA point to what to look for. The next step needs a team with genotyped human muscle samples and the ability to measure the protein.",
-        "limit": "A test design is not a protein measurement."
-      }
-    }
-  ]
+ "schema": 1,
+ "events": [
+  {
+   "event": "estrutura-217",
+   "kind": "resultado",
+   "form": "ficha",
+   "case": 217,
+   "day": "2026-12-29",
+   "proof": "reanalises/217-estrutura-2026-12-29.md",
+   "article": "casos/217.html",
+   "pt": {
+    "title": "A comparação estrutural da 217 não replicou",
+    "what": "Rodou o critério combinado antes: nenhuma das 196 unidades de planta entrou no top 20, contra zero de 200 e zero de 200 nos controles. Na lista completa de alinhamentos, 7 de 196 acertam um único alvo bacteriano, A0A5N8WZL5, em ranks 215 a 253, e os controles seguem em zero (p = 0,0004).",
+    "limit": "O sinal está abaixo do limiar combinado e fica rotulado como exploratório: não é parentesco provado nem refutação. O próximo passo é perfil-perfil (HHpred) ou TM-align contra A0A5N8WZL5."
+   },
+   "en": {
+    "title": "The structural comparison in case 217 did not replicate",
+    "what": "It ran the criterion fixed in advance: none of the 196 plant units reached the top 20, against zero of 200 and zero of 200 in the controls. In the full alignment list, 7 of 196 hit a single bacterial target, A0A5N8WZL5, at ranks 215 to 253, and the controls stay at zero (p = 0.0004).",
+    "limit": "The signal sits below the combined threshold and stays labelled exploratory: it is neither proven kinship nor a refutation. The next step is profile-profile (HHpred) or TM-align against A0A5N8WZL5."
+   }
+  },
+  {
+   "event": "tabela-vocabulario",
+   "kind": "metodo",
+   "form": "marco",
+   "case": null,
+   "day": "2026-12-28",
+   "proof": "tabela-270.md",
+   "article": null,
+   "pt": {
+    "title": "A tabela separou estado de veredito",
+    "what": "Cada uma das 270 linhas agora carrega uma coluna de veredito própria, além do destino: 21 documentais, 5 nulos informativos e 244 sem veredito.",
+    "limit": "Vocabulário novo não é resultado novo. Separar estado de veredito corrige a leitura, não cria evidência."
+   },
+   "en": {
+    "title": "The table split state from verdict",
+    "what": "Each of the 270 rows now carries its own verdict column beside the destination: 21 documentary, 5 informative nulls and 244 with no verdict.",
+    "limit": "A new vocabulary is not a new result. Splitting state from verdict fixes the reading, it does not create evidence."
+   }
+  },
+  {
+   "event": "preprint-322",
+   "kind": "evidencia",
+   "form": "materia",
+   "case": 322,
+   "day": "2026-12-28",
+   "proof": "https://doi.org/10.5281/zenodo.25703492",
+   "article": "casos/322.html",
+   "pt": {
+    "title": "O preprint do MITD1 saiu com DOI",
+    "what": "Recontamos o experimento de descoberta com detector congelado e testamos a exigência geral num conjunto independente. Ela não sobreviveu.",
+    "limit": "O T24 segue não reproduzido, não refutado. O braço genético entre espécies não foi testado aqui."
+   },
+   "en": {
+    "title": "The MITD1 preprint is out with a DOI",
+    "what": "We re-counted the discovery experiment with a frozen detector and tested the general requirement on an independent dataset. It did not survive.",
+    "limit": "T24 remains unreproduced, not refuted. The cross-species genetic leg was not tested here."
+   }
+  },
+  {
+   "event": "correcao-14",
+   "kind": "descoberta",
+   "form": "ficha",
+   "case": 14,
+   "day": "2026-12-28",
+   "proof": "casos/14.html",
+   "article": "casos/14.html",
+   "pt": {
+    "title": "O gene que o mapa dizia perdido está no genoma",
+    "what": "Uma auditoria de mapas projetados em 824 genomas disse que o Jaculus perdeu BTN2A2. No locus, a montagem de referência carrega uma cópia codificadora inteira.",
+    "limit": "Correção sobre o genoma de referência. Não testa expressão, proteína nem os receptores gama-delta, que são a substância da conjectura."
+   },
+   "en": {
+    "title": "The gene the map called lost is in the genome",
+    "what": "An audit of maps projected across 824 mammal genomes said Jaculus lost BTN2A2. At the locus, the reference assembly carries a complete coding copy.",
+    "limit": "A correction about the reference genome. It does not test expression, protein or the gamma-delta receptors that are the substance of the conjecture."
+   }
+  },
+  {
+   "event": "sono-233",
+   "kind": "evidencia",
+   "form": "materia",
+   "case": 233,
+   "day": "2026-12-25",
+   "proof": "https://doi.org/10.5281/zenodo.25621465",
+   "article": "casos/233.html",
+   "pt": {
+    "title": "Quando mais gente não resolve",
+    "what": "No sono, dois fenômenos podem deixar a mesma marca no exame. O estudo mostrou por que recrutar mais pessoas não separa essas explicações.",
+    "limit": "O sinal dos neurônios ainda não foi confirmado."
+   },
+   "en": {
+    "title": "When a larger study won’t answer the question",
+    "what": "During sleep, two phenomena can leave the same trace in a scan. The study showed why recruiting more people cannot tell them apart.",
+    "limit": "The neuronal signal has not been confirmed."
+   }
+  },
+  {
+   "event": "rotulo-229",
+   "kind": "descoberta",
+   "form": "ficha",
+   "case": 229,
+   "day": "2026-12-25",
+   "proof": "reanalises/229-contigs-humanos.md",
+   "article": null,
+   "pt": {
+    "title": "Quando o arquivo conta outra história",
+    "what": "Dois trechos rotulados como genes de rã são compatíveis com DNA humano. O nome do arquivo não resolve de onde veio a evidência.",
+    "limit": "O resultado não diz em que etapa isso aconteceu nem se a rã perdeu os genes."
+   },
+   "en": {
+    "title": "When the file tells a different story",
+    "what": "Two stretches labelled as frog genes are consistent with human DNA. The file label does not settle the origin of the evidence.",
+    "limit": "This does not identify where that happened or show whether the frog lost the genes."
+   }
+  },
+  {
+   "event": "ouvido-273",
+   "kind": "avanco",
+   "form": "atualizacao",
+   "case": 273,
+   "day": "2026-12-25",
+   "proof": "reanalises/273-coorte-idosa.md",
+   "article": "casos/273.html",
+   "pt": {
+    "title": "Uma nova leitura sobre as células do ouvido",
+    "what": "Dados de uma coorte de camundongos idosos reforçaram uma pista sobre onde alguns genes aparecem no ouvido interno.",
+    "limit": "A comparação não mostra o que os genes fazem nem isola um efeito da idade."
+   },
+   "en": {
+    "title": "A new look at the cells of the inner ear",
+    "what": "Data from a cohort of older mice strengthened a clue about where some genes are expressed in the inner ear.",
+    "limit": "The comparison does not show what those genes do or isolate an effect of age."
+   }
+  },
+  {
+   "event": "catalogo-270",
+   "kind": "marco",
+   "form": "marco",
+   "case": null,
+   "day": "2026-12-25",
+   "proof": "tabela-270.md",
+   "article": null,
+   "pt": {
+    "title": "As 270 perguntas ficaram navegáveis",
+    "what": "Agora dá para abrir a lista inteira e ver o que já tem trabalho registrado e o que ainda está aberto.",
+    "limit": "Mapear não é testar."
+   },
+   "en": {
+    "title": "All 270 questions are now traceable",
+    "what": "The complete catalogue shows where work is documented and where questions remain open.",
+    "limit": "Mapping is not testing."
+   }
+  },
+  {
+   "event": "alinhamento-233",
+   "kind": "metodo",
+   "form": "atualizacao",
+   "case": 233,
+   "day": "2026-12-25",
+   "proof": "https://doi.org/10.5281/zenodo.25621465",
+   "article": null,
+   "pt": {
+    "title": "O relógio dos exames virou parte da investigação",
+    "what": "A auditoria reconstruiu o alinhamento de 234 corridas de sono de 16 participantes. Isso mostrou o que precisa ser medido antes de ampliar o estudo.",
+    "limit": "Alinhamento melhor não identifica sozinho de onde vem o sinal."
+   },
+   "en": {
+    "title": "Timing became part of the investigation",
+    "what": "The audit rebuilt the timing alignment for 234 sleep runs from 16 participants. It showed what needs to be measured before scaling the study.",
+    "limit": "Better timing alone cannot identify the source of the signal."
+   }
+  },
+  {
+   "event": "proteina-281",
+   "kind": "colaboracao",
+   "form": "chamada",
+   "case": 281,
+   "day": "2026-12-22",
+   "proof": "casos/281-sarcalumenin-decisive-test.md",
+   "article": "casos/281.html",
+   "pt": {
+    "title": "A proteína do músculo que falta medir",
+    "what": "A análise de DNA e RNA indica o que procurar. O próximo passo pede uma equipe com amostras de músculo humano genotipadas e capacidade de medir a proteína.",
+    "limit": "Desenho de teste pronto não significa que o efeito foi medido."
+   },
+   "en": {
+    "title": "The muscle protein that still needs measuring",
+    "what": "DNA and RNA point to what to look for. The next step needs a team with genotyped human muscle samples and the ability to measure the protein.",
+    "limit": "A test design is not a protein measurement."
+   }
+  }
+ ]
 }
