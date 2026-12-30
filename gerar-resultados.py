@@ -53,6 +53,9 @@ footer{{padding:20px 0 44px;color:var(--muted);font-size:13px;border-top:1px sol
 
 OVERRIDE = {
     '139': 'Falta insumo externo: o projeto é público, mas não registra o sítio de coleta de cada amostra nem qual das duas plantas sustenta cada rizosfera.',
+    '54': 'Falta insumo externo: a série pública não registra qual cultura ou linhagem clonal deu origem às células.',
+    '161': 'Falta insumo externo: o depósito não liga os BioSamples por registro independente de coleta ou de alíquota.',
+    '250': 'Falta insumo externo: existe RNA de Collozoum, mas não DNA do mesmo indivíduo para comparar.',
 }
 
 def main(root: pathlib.Path) -> int:
