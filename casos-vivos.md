@@ -169,6 +169,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 - Experimento computacional rodado: sim.
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Medir tRNA carregado e produto +1 na mesma condição entra como insumo de abordagem; sem repetir RNA.
+- Evidência pública: [reanalises/109-frameshift-stage-null-2026-12-29.md](reanalises/109-frameshift-stage-null-2026-12-29.md)
 - Capacidade necessária: instituições e financiadores que avaliam capacidade de poda. Saída: prova-de-metodo.
 - Catálogo: https://conjectures.claude.com/genome-gazing/109
 
@@ -198,7 +199,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Pareamento acesso a acesso e pacote de correção para mantenedores GTDB, contato só após autorização explícita.
 - Capacidade necessária: mantenedores da base ou grupo da área. Saída: correcao-ou-validacao.
-- Evidência pública: [reanalises/rodada-2026-12-24-noite.md](reanalises/rodada-2026-12-24-noite.md)
+- Evidência pública: [reanalises/143-annotation-audit-note-2026-12-29.md](reanalises/143-annotation-audit-note-2026-12-29.md)
 - Catálogo: https://conjectures.claude.com/genome-gazing/143
 
 ## 144. HSP70 trans-splicing
@@ -228,7 +229,7 @@ Atualizado em 2026-12-25 a partir do estado reconciliado. Cada card diz destino,
 - Canais abordados: 0. Respostas substantivas: 0. Propostas conjuntas: 0.
 - Próximo passo: Abordagem a grupo que cultiva diatomácea só após autorização explícita; sem contato, buscar RNA público de segunda cultura.
 - Capacidade necessária: laboratório com capacidade e liderança institucional. Saída: colaboracao-financiada.
-- Evidência pública: [reanalises/rodada-2026-12-24-noite.md](reanalises/rodada-2026-12-24-noite.md)
+- Evidência pública: [reanalises/153-diatom-ta-depletion-2026-12-24.md](reanalises/153-diatom-ta-depletion-2026-12-24.md)
 - Catálogo: https://conjectures.claude.com/genome-gazing/153
 
 ## 163. YgiC/YjfC ligases E. coli
