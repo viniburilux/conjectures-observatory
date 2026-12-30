@@ -98,7 +98,7 @@ id,versao_catalogo,cobertura,destino_observatorio,rota,experimento_computacional
 110,3,nao_reaberto_por_rota_ou_trabalho_anterior,computacional-bloqueada,dados-reanalise,false,0,,https://conjectures.claude.com/genome-gazing/110,
 111,3,fora_escopo,sem-veredito,fora-do-recorte-da-passagem-documental,false,0,,https://conjectures.claude.com/genome-gazing/111,
 112,3,nao_reaberto_por_rota_ou_trabalho_anterior,nulo-informativo,dados-reanalise,true,0,https://github.com/viniburilux/conjectures-observatory/blob/main/reanalises/rodada-2026-12-24-relatorios.md#112-cavalo-mimetismo-de-iga,https://conjectures.claude.com/genome-gazing/112,nulo-informativo
-113,3,fora_escopo,sem-veredito,fora-do-recorte-da-passagem-documental,false,0,,https://conjectures.claude.com/genome-gazing/113,
+113,3,fora_escopo,documental,fora-do-recorte-da-passagem-documental,false,0,,https://conjectures.claude.com/genome-gazing/113,veredito-documental
 114,3,fora_escopo,sem-veredito,fora-do-recorte-da-passagem-documental,false,0,,https://conjectures.claude.com/genome-gazing/114,
 115,4,revisar_escopo,sem-veredito,revisar-recorte,false,0,,https://conjectures.claude.com/genome-gazing/115,
 117,3,fora_escopo,sem-veredito,fora-do-recorte-da-passagem-documental,false,0,,https://conjectures.claude.com/genome-gazing/117,

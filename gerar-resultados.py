@@ -56,6 +56,7 @@ OVERRIDE = {
     '54': 'Falta insumo externo: a série pública não registra qual cultura ou linhagem clonal deu origem às células.',
     '161': 'Falta insumo externo: o depósito não liga os BioSamples por registro independente de coleta ou de alíquota.',
     '250': 'Falta insumo externo: existe RNA de Collozoum, mas não DNA do mesmo indivíduo para comparar.',
+    '113': 'Inventário documental: os componentes do spliceossomo em N. agilis aparecem reduzidos contra P. laevis. Não é teste de bancada.',
 }
 
 def main(root: pathlib.Path) -> int:
