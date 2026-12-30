@@ -11,13 +11,89 @@ license: "CC-BY-4.0"
 # Documentation and data: CC BY 4.0. Code: MIT. See LICENSE.
 references:
   - type: article
-    title: "Case 233 preprint"
+    title: "Conjectures Observatory — coverage of all 270 Claude Conjectures, snapshot of 30 December 2026"
+    doi: "10.5281/zenodo.25779417"
+  - type: article
+    title: "Case 233 preprint: the alignment of 234 sleep runs"
     doi: "10.5281/zenodo.25621465"
   - type: article
-    title: "Motif-specific mRNA excision in human cells: an independent recount, a held-out test, and how much of the MITD1 proposal the evidence carries"
+    title: "Case 322 preprint: recount of mRNA excision and a held-out MITD1 test"
     doi: "10.5281/zenodo.25703492"
-version: "2026-12-25"
-date-released: "2026-12-25"
+  - type: article
+    title: "Case 166 — Gasdermin detection in moss proteomes and the limit of the caspase search"
+    doi: "10.5281/zenodo.25729798"
+  - type: article
+    title: "Case 260 — Excised junctions of the Loki group II intron: not detected above 4.9e-6"
+    doi: "10.5281/zenodo.25779189"
+  - type: article
+    title: "Case 113 — Spliceosome inventory in Neoechinorhynchus agilis: reduced against P. laevis"
+    doi: "10.5281/zenodo.25779294"
+  - type: article
+    title: "Case 143 — Annotation audit: the 5S label is not a reliable record of permuted genes"
+    doi: "10.5281/zenodo.25779625"
+  - type: article
+    title: "Case 152 — Insertion density is not hotspot membership: a method check"
+    doi: "10.5281/zenodo.25779506"
+  - type: article
+    title: "Case 217 — Structural comparison of PF14476 against SLATT: no replication"
+    doi: "10.5281/zenodo.25779476"
+  - type: article
+    title: "Case 188 — A one-to-one pairing code against duplication and composition"
+    doi: "10.5281/zenodo.25779496"
+  - type: article
+    title: "Case 290 — K and L carry traceable positive calls, not a diagnostic panel"
+    doi: "10.5281/zenodo.25779485"
+  - type: article
+    title: "Case 292 — FOXRED2: four checks on direction, scale and cohort coverage"
+    doi: "10.5281/zenodo.25779584"
+  - type: article
+    title: "Case 22 — Two shark annotations label the same GPR139 ID"
+    doi: "10.5281/zenodo.25779687"
+  - type: article
+    title: "Case 36 — Three protein records span two assemblies of one BioSample"
+    doi: "10.5281/zenodo.25779780"
+  - type: article
+    title: "Case 235 — Assembly quality does not establish absence at a locus"
+    doi: "10.5281/zenodo.25779859"
+  - type: article
+    title: "Case 273 — Detection in adult inner-ear matrices, not cell-type enrichment"
+    doi: "10.5281/zenodo.25779821"
+  - type: article
+    title: "Case 139 — Xylose O-glucosylation in acidobacteria: what the public record supports"
+    doi: "10.5281/zenodo.25779730"
+  - type: article
+    title: "Case 296 — Translocated genes with a deficit at chromosome ends: a null that informs"
+    doi: "10.5281/zenodo.25779750"
+  - type: article
+    title: "Case 229 — Two stretches labelled as frog genes are compatible with human DNA"
+    doi: "10.5281/zenodo.25780049"
+  - type: article
+    title: "Case 101 — Toxoplasma: held-out target scan, round of 24/12/2026"
+    doi: "10.5281/zenodo.25780111"
+  - type: article
+    title: "Case 112 — Exact equine IgA/pIgR windows in MAGs against controls"
+    doi: "10.5281/zenodo.25780131"
+  - type: article
+    title: "Case 163 — YgiC/YjfC: re-search of public spectra in a held-out set"
+    doi: "10.5281/zenodo.25780169"
+  - type: article
+    title: "Case 26 — RNase L: deletion-junction detector across three laboratories"
+    doi: "10.5281/zenodo.25780214"
+  - type: article
+    title: "Case 153 — TA depletion in the diatom: what the single public library supports"
+    doi: "10.5281/zenodo.25780311"
+  - type: article
+    title: "Case 25 — Decisive test for the hidden peptide in LINC03112"
+    doi: "10.5281/zenodo.25780355"
+  - type: article
+    title: "Case 239 — Decisive test for telomere-tipped T-DNA in fungi"
+    doi: "10.5281/zenodo.25780648"
+  - type: article
+    title: "Case 324 — Decisive test for Tetraneura cassette RNA in root cells"
+    doi: "10.5281/zenodo.25780680"
+
+version: "2026-12-30"
+date-released: "2026-12-30"
 keywords:
   - "Claude Conjectures"
   - "negative triage"
