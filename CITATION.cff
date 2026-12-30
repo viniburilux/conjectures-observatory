@@ -83,6 +83,9 @@ references:
     title: "Case 153 — TA depletion in the diatom: what the single public library supports"
     doi: "10.5281/zenodo.25780311"
   - type: article
+    title: "Case 109 — A one-letter skip in reading, tested stage by stage: informative null"
+    doi: "10.5281/zenodo.25780522"
+  - type: article
     title: "Case 25 — Decisive test for the hidden peptide in LINC03112"
     doi: "10.5281/zenodo.25780355"
   - type: article

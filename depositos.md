@@ -4,7 +4,7 @@ Todos os registros abaixo estão publicados no Zenodo, com licença CC BY 4.0 e 
 
 | Caso / Case | Tipo / Type | O que é / What it is | DOI |
 |---|---|---|---|
-| — | Panorama / Overview | Cobertura dos 270 casos, fotografia de 30/12/2026 / Coverage of all 270 cases, snapshot of 30/12/2026 | [10.5281/zenodo.25779417](https://doi.org/10.5281/zenodo.25779417) |
+| — | Panorama / Overview | Cobertura dos 270 casos: tabela de 25/12, publicada em 30/12/2026 / Coverage of all 270 cases: table of 25/12, published 30/12/2026 | [10.5281/zenodo.25779417](https://doi.org/10.5281/zenodo.25779417) |
 | [#233](https://conjectures.claude.com/genome-gazing/233) | Preprint / Preprint | Preprint do caso 233: o alinhamento de 234 registros de sono / Case 233 preprint: the alignment of 234 sleep runs | [10.5281/zenodo.25621465](https://doi.org/10.5281/zenodo.25621465) |
 | [#322](https://conjectures.claude.com/genome-gazing/322) | Preprint / Preprint | Preprint do caso 322: recontagem da excisão de mRNA e teste held-out do MITD1 / Case 322 preprint: recount of mRNA excision and a held-out MITD1 test | [10.5281/zenodo.25703492](https://doi.org/10.5281/zenodo.25703492) |
 | [#166](https://conjectures.claude.com/genome-gazing/166) | Nota / Note | Detecção de gasdermina em proteomas de musgo e o limite da busca por caspase / Gasdermin detection in moss proteomes and the limit of the caspase search | [10.5281/zenodo.25729798](https://doi.org/10.5281/zenodo.25729798) |
@@ -28,8 +28,9 @@ Todos os registros abaixo estão publicados no Zenodo, com licença CC BY 4.0 e 
 | [#163](https://conjectures.claude.com/genome-gazing/163) | Relatório / Report | YgiC/YjfC: re-busca de espectros públicos num conjunto held-out / YgiC/YjfC: re-search of public spectra in a held-out set | [10.5281/zenodo.25780169](https://doi.org/10.5281/zenodo.25780169) |
 | [#26](https://conjectures.claude.com/genome-gazing/26) | Relatório / Report | RNase L: detector de junções de deleção em três laboratórios / RNase L: deletion-junction detector across three laboratories | [10.5281/zenodo.25780214](https://doi.org/10.5281/zenodo.25780214) |
 | [#153](https://conjectures.claude.com/genome-gazing/153) | Nota / Note | Depleção de TA na diatomácea: o que a única biblioteca pública sustenta / TA depletion in the diatom: what the single public library supports | [10.5281/zenodo.25780311](https://doi.org/10.5281/zenodo.25780311) |
+| [#109](https://conjectures.claude.com/genome-gazing/109) | Nota / Note | Um pulo de letra na leitura, testado por estágio: nulo informativo / A one-letter skip in reading, tested stage by stage: informative null | [10.5281/zenodo.25780522](https://doi.org/10.5281/zenodo.25780522) |
 | [#25](https://conjectures.claude.com/genome-gazing/25) | Desenho / Design | Teste decisivo para o peptídeo oculto no LINC03112 / Decisive test for the hidden peptide in LINC03112 | [10.5281/zenodo.25780355](https://doi.org/10.5281/zenodo.25780355) |
 | [#239](https://conjectures.claude.com/genome-gazing/239) | Desenho / Design | Teste decisivo para T-DNA com ponta de telômero em fungos / Decisive test for telomere-tipped T-DNA in fungi | [10.5281/zenodo.25780648](https://doi.org/10.5281/zenodo.25780648) |
 | [#324](https://conjectures.claude.com/genome-gazing/324) | Desenho / Design | Teste decisivo para o RNA de cassete de Tetraneura em raiz / Decisive test for Tetraneura cassette RNA in root cells | [10.5281/zenodo.25780680](https://doi.org/10.5281/zenodo.25780680) |
 
-Total: 27 registros. Nenhum deles é peer review; cada um declara o limite do que mediu. / 27 records. None is peer review; each states the limit of what it measured.
+Total: 28 registros. Nenhum deles é peer review; cada um declara o limite do que mediu. / 28 records. None is peer review; each states the limit of what it measured.

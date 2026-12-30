@@ -14,7 +14,7 @@ The 270 Anthropic Claude Conjectures are the test field for a larger scientific 
 - [dados.json](dados.json) is the single source for aggregate numbers used by the narrative page, the institutional page and this README. Public snapshot dated 28 December 2026: 47 public cases, 23 of those 47 with a recorded computational experiment, 43 experiments marked across the full 270 table including eight dossiers outside the snapshot, 30 laboratory or institution channels approached, 0 substantive replies and 0 joint proposals so far. The public layer is an editorial snapshot, not a real-time mirror of private work.
 - [casos-vivos.md](casos-vivos.md): one card per public snapshot case, destination, next executable step and partner capability required.
 - [reanalises/dossies-laterais-2026-12-24.md](reanalises/dossies-laterais-2026-12-24.md): eight investigated dossiers beyond the 47-case snapshot.
-- [depositos.md](depositos.md): all 27 public records with a DOI, one row each, with type and what each one reports. Every record is CC BY 4.0 and states the limit of what it measured.
+- [depositos.md](depositos.md): all 28 public records with a DOI, one row each, with type and what each one reports. Every record is CC BY 4.0 and states the limit of what it measured.
 - [o-que-erramos.md](o-que-erramos.md): public corrections, including 188 and 233.
 - [LICENSE](LICENSE) and [CITATION.cff](CITATION.cff): reuse and citation terms.
 
