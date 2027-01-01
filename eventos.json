@@ -2,6 +2,25 @@
  "schema": 1,
  "events": [
   {
+   "event": "recibo-evometer-322",
+   "kind": "resultado",
+   "form": "ficha",
+   "case": 322,
+   "day": "2026-12-31",
+   "proof": "reanalises/322-recibo-evoMeter-2026-12-31.md",
+   "article": "casos/322.html",
+   "pt": {
+    "title": "O recibo do EvoMeter para a 322 saiu, e é provisório",
+    "what": "O formato de seis campos está entregue: proveniência com filtros congelados, rival com predição distinta, nulo informativo com réplicas, número de divergência e causa, veredito e experimento decisivo. O placar provisório é 2 de 5.",
+    "limit": "Não é teste fechado. O quinto campo segue provisório enquanto o run de tolerância zero não roda, e esse run está bloqueado por compute. A exigência geral aparece refutada naquele formato, mas a descoberta do T24 continua não reproduzida, não refutada."
+   },
+   "en": {
+    "title": "The EvoMeter receipt for case 322 is out, and it is provisional",
+    "what": "The six-field format is delivered: provenance with frozen filters, a rival with a distinct prediction, an informative null with replicates, the divergence number and its cause, a verdict and the decisive experiment. The provisional score is 2 of 5.",
+    "limit": "This is not a closed test. The fifth field stays provisional while the zero-tolerance run has not run, and that run is blocked on compute. The general requirement is refuted in that form, but the T24 discovery remains unreproduced, not refuted."
+   }
+  },
+  {
    "event": "notas-54-161-250",
    "kind": "evidencia",
    "form": "ficha",

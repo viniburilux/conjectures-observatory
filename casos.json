@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-30",
+ "atualizado": "2026-12-31",
  "fonte": "casos-vivos.md + dados.json",
  "casos": [
   {
@@ -1331,8 +1331,8 @@
    "proximo": "Rodar o mesmo detector, sem mudar a régua, num conjunto público da maquinaria parceira de corte.",
    "capacidade": "Quem avalia nossa capacidade de podar ilusão com nulo honesto.",
    "saida": "prova-de-metodo",
-   "evidencia": "reanalises/322-recibo-evoMeter-2026-12-31.md",
-   "evidencia_label": "reanalises/322-recibo-evoMeter-2026-12-31.md",
+   "evidencia": "reanalises/rodada-2026-12-24-relatorios.md",
+   "evidencia_label": "reanalises/rodada-2026-12-24-relatorios.md#322-mitd1",
    "catalogo": "https://conjectures.claude.com/genome-gazing/322",
    "pagina": "casos/322.html"
   },
