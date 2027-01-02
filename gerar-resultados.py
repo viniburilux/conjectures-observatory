@@ -59,6 +59,8 @@ OVERRIDE = {
     '113': 'Inventário documental: os componentes do spliceossomo em N. agilis aparecem reduzidos contra P. laevis. Não é teste de bancada.',
 }
 
+REGISTRO = ['4', '43']
+
 def main(root: pathlib.Path) -> int:
     casos_doc = json.loads((root / 'casos.json').read_text(encoding='utf-8'))
     rows = {r['id']: r for r in csv.DictReader((root / 'tabela-270.csv').open(encoding='utf-8'))}
@@ -91,8 +93,20 @@ def main(root: pathlib.Path) -> int:
                       'titulo_en': '', 'destino': rows[cid]['destino_observatorio'],
                       'veredito': rows[cid]['veredito'], 'evidencia': 'tabela-270.csv',
                       'url': f'https://conjectures.claude.com/genome-gazing/{cid}'})
-    hub(casos + created_rows + extra, rows, root / 'resultados', stamp, n_pages=len(casos) + len(created))
-    urls = ['', 'institucional/', 'resultados/', 'resultados/recibo-historico.html'] + [f"casos/{c['id']}.html" for c in casos] + [f'casos/{c}.html' for c in created]
+    registro_rows = []
+    for rid in REGISTRO:
+        page = root / 'casos' / f'{rid}.html'
+        if not page.exists():
+            continue
+        html = page.read_text(encoding='utf-8')
+        h1 = re.search(r'<h1>(.*?)</h1>', html, re.S)
+        title = re.sub(r'<[^>]+>', '', h1.group(1)).split('<')[0].strip() if h1 else f'Caso {rid}'
+        registro_rows.append({'id': int(rid), 'titulo_pt': title, 'titulo_en': '',
+                              'destino': 'sem-leitura', 'veredito': '',
+                              'evidencia': f'casos/{rid}.html', 'url': f'../casos/{rid}.html'})
+    hub(casos + created_rows + registro_rows + extra, rows, root / 'resultados', stamp,
+        n_pages=len(casos) + len(created) + len(registro_rows))
+    urls = ['', 'institucional/', 'resultados/', 'resultados/recibo-historico.html'] + [f"casos/{c['id']}.html" for c in casos] + [f'casos/{c}.html' for c in created] + [f'casos/{r}.html' for r in REGISTRO if (root / 'casos' / f'{r}.html').exists()]
     (root / 'sitemap.xml').write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         + '\n'.join(f'<url><loc>{BASE}{u}</loc><lastmod>{stamp}</lastmod></url>' for u in urls)

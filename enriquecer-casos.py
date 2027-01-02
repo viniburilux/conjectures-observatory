@@ -63,6 +63,9 @@ STATE = {
     'fechado-limite-desenho': ('Fechado por limite de desenho: o desenho não separa as leituras possíveis.',
                                'Closed by design limit: the design does not separate the possible readings.',
                                'fechado por limite de desenho', 'closed by design limit'),
+    'sem-leitura': ('Sem leitura nossa: o caso está fora do recorte da nossa passagem documental, e a página existe para dar endereço público e data.',
+                    'No reading of ours: the case sits outside our documentary pass, and the page exists to give it a public address and a date.',
+                    'sem leitura nossa', 'no reading of ours'),
     'nulo-informativo': ('Nulo informativo: o teste computacional não sustentou a rota avaliada.',
                           'Informative null: the computational test did not support the route evaluated.',
                           'nulo informativo', 'informative null'),
@@ -205,8 +208,8 @@ footer{{padding:24px 0 48px;color:var(--muted);font-size:13px}}
 <header><div class="wrap">
 <p class="eyebrow"><span lang="pt">Observatório das Conjecturas</span><span lang="en">Conjectures Observatory</span></p>
 <h1><span lang="pt">Vereditos por conjectura</span><span lang="en">Verdicts by conjecture</span></h1>
-<p class="lead"><span lang="pt">Cada conjectura do catálogo que já recebeu trabalho público aparece aqui com o estado mais completo: o número, a pergunta, o veredito quando existe e a fonte para conferir. Sem veredito não é nulo, e nulo não é refutação.</span>
-<span lang="en">Every catalogue conjecture with public work appears here with its most complete state: the number, the question, the verdict when there is one, and the source to check. No verdict is not a null, and a null is not a refutation.</span></p>
+<p class="lead"><span lang="pt">Cada conjectura do catálogo que tem página pública aparece aqui com o estado mais completo: o número, a pergunta, o veredito quando existe e a fonte para conferir. Sem veredito não é nulo, e nulo não é refutação.</span>
+<span lang="en">Every catalogue conjecture with a public page appears here with its most complete state: the number, the question, the verdict when there is one, and the source to check. No verdict is not a null, and a null is not a refutation.</span></p>
 <p class="lead" style="font-size:14px;color:var(--muted)"><span lang="pt">Fotografia de {human(stamp)}: {len(items)} conjecturas com estado registrado, sendo {n_pages} com página de caso e {len(items) - n_pages} só com veredito na tabela. O catálogo inteiro está na <a href="../tabela-270.md">tabela dos 270</a>.</span>
 <span lang="en">Snapshot of {human_en(stamp)}: {len(items)} conjectures with a recorded state, {n_pages} with a case page and {len(items) - n_pages} with a verdict in the table only. The full catalogue is in the <a href="../tabela-270.md">table of all 270</a>.</span></p>
 <p class="lead" style="font-size:14px;color:var(--muted)"><span lang="pt">Escopo honesto: os {len(items) - n_pages} casos que aparecem aqui só com veredito na tabela não têm nota pública nesta fotografia. Motivos: 46, 275, 293 e 308 têm veredito documental cuja base não é pública; 2, 8, 30, 121, 125, 136, 156 e 286 são falta de insumo externo, com a afirmação negativa ainda em revisão; 1 espera a segunda passada da checagem documental; 224 está fechada; 164 não tem leitura. Regra: sem base pública linkável, a nota não sai (<a href="recibo-historico.html">o que é um recibo histórico</a>).</span>
